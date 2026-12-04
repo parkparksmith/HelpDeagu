@@ -1,12 +1,22 @@
 {
-  "created_date": "2026-12-04 11:30:05",
+  "created_date": "2026-12-04 21:00:06",
   "list": [
     {
-      "No": 15052380,
-      "Title": "지마켓 오뚜기 쿠폰 받으세유",
-      "ViewCount": 6701,
-      "LikeCount": 74,
-      "WroteDate": "2026-12-04T00:06:00",
+      "No": 15053773,
+      "Title": "톡딜)동원 참치 라이트 85g 16캔 + 마일드 90g 4캔 22,860원",
+      "ViewCount": 4849,
+      "LikeCount": 147,
+      "WroteDate": "2026-12-04T17:07:00",
+      "GetUrl": "https://store.kakao.com/dongwonfnb/products/71615031?ref=SHARE",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052836,
+      "Title": "이마트앱) 포켓몬카드 30주년 기념팩 69,900원",
+      "ViewCount": 6255,
+      "LikeCount": 86,
+      "WroteDate": "2026-12-04T10:19:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
@@ -14,9 +24,19 @@
     {
       "No": 15052383,
       "Title": "토스) 배민 룰렛 돌려보세요",
-      "ViewCount": 5672,
-      "LikeCount": 80,
+      "ViewCount": 5811,
+      "LikeCount": 84,
       "WroteDate": "2026-12-04T00:08:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052380,
+      "Title": "지마켓 오뚜기 쿠폰 받으세유",
+      "ViewCount": 6782,
+      "LikeCount": 74,
+      "WroteDate": "2026-12-04T00:06:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
@@ -24,17 +44,27 @@
     {
       "No": 15052412,
       "Title": "카카오페이 편의점 2100원이상 2천원 할인쿠폰 (타겟)",
-      "ViewCount": 4168,
-      "LikeCount": 94,
+      "ViewCount": 4360,
+      "LikeCount": 96,
       "WroteDate": "2026-12-04T00:38:00",
       "GetUrl": "https://play.google.com/store/apps/details?id=com.kakaopay.app",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
+      "No": 15052525,
+      "Title": "쿠팡) 해피콜 체인지 다이아몬드 IH 프라이팬 11,900원",
+      "ViewCount": 5324,
+      "LikeCount": 79,
+      "WroteDate": "2026-12-04T07:38:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8903775187&itemId=26001944577&vendorItemId=92984097229&traceid=V0-153-7d79db2f6ef1a3a1&requestid=20261204090454145251003459&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
       "No": 15052370,
       "Title": "우체국쇼핑)착한나물 곤드레 5봉 6,750원",
-      "ViewCount": 2813,
+      "ViewCount": 2872,
       "LikeCount": 88,
       "WroteDate": "2026-12-04T00:01:00",
       "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1019266&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025385&ctgryCd=104207302",
@@ -42,20 +72,30 @@
       "ShortenUrl": null
     },
     {
-      "No": 15052525,
-      "Title": "쿠팡) 해피콜 체인지 다이아몬드 IH 프라이팬 11,900원",
-      "ViewCount": 4373,
-      "LikeCount": 65,
-      "WroteDate": "2026-12-04T07:38:00",
+      "No": 15053299,
+      "Title": "쿠팡프레시) 곰곰 설향딸기, 500g(M), 1팩 8,990원",
+      "ViewCount": 6315,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-04T13:23:00",
       "GetUrl": null,
       "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8903775187&itemId=26001944577&vendorItemId=92984097229&traceid=V0-153-7d79db2f6ef1a3a1&requestid=20261204090454145251003459&token=31850C%7CGM&pt=0&slot=1"
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053215,
+      "Title": "다이소) 수납케이스로 애들약 보관함 만들기 1,500원",
+      "ViewCount": 4847,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-04T12:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
     },
     {
       "No": 15052787,
-      "Title": "카카오톡딜) 더주 말랑컷팅 장족 100g 2900원",
-      "ViewCount": 3253,
-      "LikeCount": 55,
+      "Title": "끝) 카카오톡딜) 더주 말랑컷팅 장족 100g 2900원",
+      "ViewCount": 4454,
+      "LikeCount": 57,
       "WroteDate": "2026-12-04T10:00:00",
       "GetUrl": null,
       "ProfitLink": null,
@@ -64,40 +104,200 @@
     {
       "No": 15052571,
       "Title": "이마트 오프)(재고점바점) 레고 최대 40%할인(52%할인도 보임ㅋㅋ)",
-      "ViewCount": 3151,
-      "LikeCount": 36,
+      "ViewCount": 4425,
+      "LikeCount": 54,
       "WroteDate": "2026-12-04T08:14:00",
       "GetUrl": "https://emart.kr/14ZzC",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15052555,
-      "Title": "이마트 오프) 포트메리온 직사각접시 36*17cm 9900원",
-      "ViewCount": 2816,
-      "LikeCount": 37,
-      "WroteDate": "2026-12-04T08:05:00",
-      "GetUrl": "https://emart.kr/167hJ",
+      "No": 15053934,
+      "Title": "현대자동차 디스플레이테마 무료구매하세요(평생이용가능)",
+      "ViewCount": 2723,
+      "LikeCount": 67,
+      "WroteDate": "2026-12-04T18:34:00",
+      "GetUrl": "https://commerce.hyundai.com/kr/ko/commerce/fod/product?productCode=SS261130001",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053908,
+      "Title": "퓨어그램 제주 녹차 시카 폼클렌징 200ml 체감가 2400원 네멤무배",
+      "ViewCount": 3289,
+      "LikeCount": 61,
+      "WroteDate": "2026-12-04T18:21:00",
+      "GetUrl": "https://shopping.naver.com/event/6ae922e1a231930f2ae0c826\r\nhttps://m.brand.naver.com/puregram/products/13909425149",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053318,
+      "Title": "롯데온X땡겨요) 3천원 할인쿠폰 받으세요",
+      "ViewCount": 2787,
+      "LikeCount": 64,
+      "WroteDate": "2026-12-04T13:36:00",
+      "GetUrl": "https://on.lotteon.com/ryxxt5j",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=lotteon&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fon.lotteon.com%2Fryxxt5j",
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053553,
+      "Title": "네이버쇼핑) N멤버십 슈퍼적립 10% 20% 쿠폰 받으셔요~",
+      "ViewCount": 4280,
+      "LikeCount": 47,
+      "WroteDate": "2026-12-04T15:22:00",
+      "GetUrl": "https://naver.me/IgMlMMbB",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052715,
+      "Title": "쿠팡)메종 도자기 큰라면 컵라면 면기뚜껑찬기세트, 8850원",
+      "ViewCount": 4935,
+      "LikeCount": 38,
+      "WroteDate": "2026-12-04T09:38:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jcaSsr7lhQ"
+    },
+    {
+      "No": 15052662,
+      "Title": "쿠팡) 야마하 소프라노 리코더 저먼식 5,910원",
+      "ViewCount": 2915,
+      "LikeCount": 57,
+      "WroteDate": "2026-12-04T09:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053051,
+      "Title": "홈앤쇼핑)기본에 지퍼백4종 9900원(적립금4천 사용시 5900원/적립금타겟)",
+      "ViewCount": 3075,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-04T11:30:00",
+      "GetUrl": "https://m.hnsmall.com/goods/view/54528945?trackingarea=60000016^8000825^1442670",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052649,
+      "Title": "트레이더스) 내셔널지오그래픽 전동 그라인더 2P 9840원",
+      "ViewCount": 4446,
+      "LikeCount": 40,
+      "WroteDate": "2026-12-04T09:07:00",
+      "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
       "No": 15052530,
       "Title": "쿠팡)바세린 립밤 10개 10340원",
-      "ViewCount": 3066,
-      "LikeCount": 33,
+      "ViewCount": 3794,
+      "LikeCount": 44,
       "WroteDate": "2026-12-04T07:46:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15052476,
-      "Title": "카톡딜) 크로커다일 덕다운 숏패딩 51,800원",
-      "ViewCount": 2947,
-      "LikeCount": 31,
-      "WroteDate": "2026-12-04T06:11:00",
-      "GetUrl": "https://store.kakao.com/fashionplus/products/820196624",
+      "No": 15052555,
+      "Title": "이마트 오프) 포트메리온 직사각접시 36*17cm 9900원",
+      "ViewCount": 3767,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-04T08:05:00",
+      "GetUrl": "https://emart.kr/167hJ",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053193,
+      "Title": "쿠팡)곰도리 온열안대 오리지널 케어 플러스, 40개입, 1세트 6,200원",
+      "ViewCount": 3694,
+      "LikeCount": 42,
+      "WroteDate": "2026-12-04T12:32:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052636,
+      "Title": "쿠팡와우) 미떼 핫초코 10개X2박스 7100원",
+      "ViewCount": 2737,
+      "LikeCount": 49,
+      "WroteDate": "2026-12-04T09:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7092292932&itemId=29145980285&vendorItemId=96269468435&traceid=V0-153-8787f33fb74a0228&requestid=20261204092317299210162371&token=31850C%7CGM&tcsa-1&pt=1&slot=1"
+    },
+    {
+      "No": 15053314,
+      "Title": "지)바세린 바디로션 1000ml 2개 대용량 고보습 바디크림 11,700원(개당5850원)",
+      "ViewCount": 2172,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-04T13:34:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053655,
+      "Title": "이마트 오프) 갭 키즈 양말 10족+10족 10,900원",
+      "ViewCount": 2977,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-04T16:12:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052912,
+      "Title": "맛뜰무안몰)도담 표고버섯 1kg 5,070원/다진마늘 1kg 5,785원",
+      "ViewCount": 2032,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-04T10:41:00",
+      "GetUrl": "https://muanshop.com/product/%EB%8F%84%EB%8B%B4-%EC%B2%AD%EC%A0%95%EB%AC%B4%EC%95%88%EC%9D%98-%EC%9E%90%EC%97%B0%EC%9D%84-%EB%8B%B4%EC%9D%80-%ED%91%9C%EA%B3%A0%EB%B2%84%EC%84%AF-1kg/266/category/55/display/1/\r\nhttps://muanshop.com/product/%EC%98%81%ED%9D%A5%EB%86%8D%EC%82%B0-%EC%85%B0%ED%94%84%EC%9D%98-%ED%85%83%EB%B0%AD-%EC%A0%95%EC%84%B1%EC%8A%A4%EB%A0%88-%EB%8B%A4%EC%A7%84%EB%A7%88%EB%8A%98-1kg/505/category/55/display/1/\r\nhttps://muanshop.com/product/%EC%98%81%ED%9D%A5%EB%86%8D%EC%82%B0-gap-%EA%B9%90%EB%A7%88%EB%8A%98-%EB%8C%80%EC%84%9C%EB%A7%88%EB%8A%98-%EC%86%8C%EB%8C%80%EF%BC%8F1kg5kg/233/category/55/display/1/",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053507,
+      "Title": "GS 홈쇼핑)와이드 밴딩팬츠 2장세트 쿠폰시 13900원",
+      "ViewCount": 3220,
+      "LikeCount": 41,
+      "WroteDate": "2026-12-04T15:05:00",
+      "GetUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1116806736&shareType=url_copy",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gseshop&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gsshop.com%2Fprd%2Fprd.gs%3Fprdid%3D1116806736%26shareType%3Durl_copy",
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053591,
+      "Title": "쿠팡)화장품 파우치 4종 세트 4900원",
+      "ViewCount": 4144,
+      "LikeCount": 28,
+      "WroteDate": "2026-12-04T15:37:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15052526,
+      "Title": "쿠팡)이니스프리 그린티 세라마이드 밀크 크림세트 12,050원",
+      "ViewCount": 3484,
+      "LikeCount": 32,
+      "WroteDate": "2026-12-04T07:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15053579,
+      "Title": "쿠팡)카드 명함 사원증 홀더 키링 3500원",
+      "ViewCount": 3330,
+      "LikeCount": 33,
+      "WroteDate": "2026-12-04T15:34:00",
+      "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
     }
