@@ -1,11 +1,11 @@
 {
-  "created_date": "2026-12-11 11:30:03",
+  "created_date": "2026-12-11 21:00:04",
   "list": [
     {
       "No": 15066547,
       "Title": "네이버페이)스타벅스 제조음료 20%할인쿠폰/머니 포인트 결제 20%적립",
-      "ViewCount": 4040,
-      "LikeCount": 307,
+      "ViewCount": 4085,
+      "LikeCount": 311,
       "WroteDate": "2026-12-11T00:31:00",
       "GetUrl": "https://point.pay.naver.com/coupon/home/offline?tab=FOOD&usageSeq=2281",
       "ProfitLink": null,
@@ -32,14 +32,44 @@
       "ShortenUrl": null
     },
     {
+      "No": 15067568,
+      "Title": "쿠팡)초핫딜 삼성전자 일반 306L 2도어 냉장고 방문설치 306190원",
+      "ViewCount": 11000,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-11T13:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8310955737&itemId=23981484529&vendorItemId=91002647588&traceid=V0-153-1aeade99a0c3e981&requestid=20261211133324014248388646&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
       "No": 15066584,
       "Title": "쿠팡 나이키 고학년책가방 필통세트25160원 3가지색",
-      "ViewCount": 6414,
-      "LikeCount": 86,
+      "ViewCount": 6555,
+      "LikeCount": 87,
       "WroteDate": "2026-12-11T00:52:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9744215379&itemId=29168615037&vendorItemId=96090322570&traceid=V0-153-0ac12a0815a9258d&requestid=20261211084948179294013304&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15066762,
+      "Title": "카카페 굿딜 일부커피 100원쿠폰 못받으신분들 받으세요(대상자확인)",
+      "ViewCount": 4972,
+      "LikeCount": 73,
+      "WroteDate": "2026-12-11T08:09:00",
+      "GetUrl": "https://link.kakaopay.com/__/eaKJTSD",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066984,
+      "Title": "품절 톡딜 쇼핑탭 욜로부로 어묵탕 2팩 2900원",
+      "ViewCount": 4942,
+      "LikeCount": 66,
+      "WroteDate": "2026-12-11T10:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
     },
     {
       "No": 15066519,
@@ -52,29 +82,39 @@
       "ShortenUrl": null
     },
     {
-      "No": 15066762,
-      "Title": "카카페 굿딜 일부커피 100원쿠폰 못받으신분들 받으세요(대상자확인)",
-      "ViewCount": 4167,
+      "No": 15067069,
+      "Title": "카카오페이)스벅 블글라 1 +1 쿠폰 받으세요",
+      "ViewCount": 4031,
       "LikeCount": 64,
-      "WroteDate": "2026-12-11T08:09:00",
-      "GetUrl": "https://link.kakaopay.com/__/eaKJTSD",
+      "WroteDate": "2026-12-11T10:31:00",
+      "GetUrl": "https://view.shoppinglive.naver.com/lives/2118127",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15066984,
-      "Title": "품절 톡딜 쇼핑탭 욜로부로 어묵탕 2팩 2900원",
-      "ViewCount": 4013,
-      "LikeCount": 60,
-      "WroteDate": "2026-12-11T10:00:00",
-      "GetUrl": null,
+      "No": 15067177,
+      "Title": "네이버) 주말배송 10%쿠폰 받으세요",
+      "ViewCount": 4713,
+      "LikeCount": 57,
+      "WroteDate": "2026-12-11T11:06:00",
+      "GetUrl": "https://naver.me/xHEdd6cY",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15067240,
+      "Title": "포크밸리한돈) 포크밸리 한돈 통등갈비 폭립 바베큐용 1kg 18,700원",
+      "ViewCount": 2998,
+      "LikeCount": 68,
+      "WroteDate": "2026-12-11T11:22:00",
+      "GetUrl": "https://naver.me/xnO7fEKB\r\nhttps://naver.me/517XtWdJ",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
       "No": 15066528,
       "Title": "네이버 메가MGC커피 공식스토어) 엠지씨네 컵어묵탕 2,640원",
-      "ViewCount": 3396,
+      "ViewCount": 3420,
       "LikeCount": 63,
       "WroteDate": "2026-12-11T00:18:00",
       "GetUrl": "https://naver.me/xllagrfc",
@@ -82,23 +122,183 @@
       "ShortenUrl": null
     },
     {
+      "No": 15067039,
+      "Title": "품절.빌리프 배송비딜(라운지전용) 2,500원(24일까지 평일 10시오픈)",
+      "ViewCount": 2874,
+      "LikeCount": 67,
+      "WroteDate": "2026-12-11T10:19:00",
+      "GetUrl": "https://naver.me/xONpnzPo",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
       "No": 15066691,
       "Title": "플랙/공식홈)패딩 39000원 유료배송",
-      "ViewCount": 3135,
-      "LikeCount": 56,
+      "ViewCount": 3401,
+      "LikeCount": 59,
       "WroteDate": "2026-12-11T06:44:00",
       "GetUrl": "https://plac-official.com/product/%EB%94%94%ED%85%8C%EC%B3%90%EB%B8%94-%ED%9B%84%EB%93%9C-%EB%AF%B8%EB%94%94-%EB%8B%A4%EC%9A%B4-%EC%A0%90%ED%8D%BC-%EB%B2%A0%EC%9D%B4%EC%A7%80/9877/category/2116/display/1/",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
+      "No": 15066774,
+      "Title": "쿠팡) 스타벅스 홀리데이 카페모먼트 미니컵 세트 (12개) 13,230원",
+      "ViewCount": 6530,
+      "LikeCount": 26,
+      "WroteDate": "2026-12-11T08:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9525148865&itemId=29557205561&vendorItemId=96223838417&traceid=V0-153-1847aeef66b1511e&requestid=20261211084950385294013782&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15066664,
+      "Title": "쿠팡) 삼성전자 Bespoke AI 905L 4도어 냉장고 방문설치 카할 995,100원 오름!!!",
+      "ViewCount": 4345,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-11T03:48:00",
+      "GetUrl": "https://onesto.re/0001011564",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15067502,
+      "Title": "ㅋㅍ)나이키 미니백팩 15,700원",
+      "ViewCount": 5266,
+      "LikeCount": 30,
+      "WroteDate": "2026-12-11T13:01:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7048515849&itemId=17448129238&vendorItemId=95102935341&traceid=V0-153-d9fb4463532f3744&requestid=20261211130313620268552704&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15066690,
+      "Title": "쿠팡)핫딜홀리데이미니컵2.7980원",
+      "ViewCount": 5137,
+      "LikeCount": 29,
+      "WroteDate": "2026-12-11T06:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9525148865&itemId=29321441149&vendorItemId=96235989023&traceid=V0-153-1847aeef66b1511e&requestid=20261211084949322100298925&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15068311,
+      "Title": "톡딜 도드람한돈 칼집 삼겹살 1kg 17780원",
+      "ViewCount": 2178,
+      "LikeCount": 58,
+      "WroteDate": "2026-12-11T19:53:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066964,
+      "Title": "gs25.먼작귀 캘린더 9천원/5천원",
+      "ViewCount": 4274,
+      "LikeCount": 36,
+      "WroteDate": "2026-12-11T09:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
       "No": 15066534,
       "Title": "11번가+티멤)어가찬 진미채 800g 11,980원",
-      "ViewCount": 1504,
+      "ViewCount": 1514,
       "LikeCount": 63,
       "WroteDate": "2026-12-11T00:24:00",
       "GetUrl": "http://www.11st.co.kr/products/2838023969/share",
       "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2838023969%2Fshare",
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066641,
+      "Title": "쿠팡) 삼성 비스포크 AI 905L 4도어 냉장고 940,380(와우,kb,삼카 할인)",
+      "ViewCount": 2669,
+      "LikeCount": 51,
+      "WroteDate": "2026-12-11T02:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jnIX8lLc0y"
+    },
+    {
+      "No": 15067713,
+      "Title": "품절 롯데스위트몰 크리스마스 온팩 클리커 세트 17010원",
+      "ViewCount": 4609,
+      "LikeCount": 30,
+      "WroteDate": "2026-12-11T14:42:00",
+      "GetUrl": "https://m.lottesweetmall.com/product/detail.html?product_no=5628",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15068212,
+      "Title": "본죽+카카오선물)방문포장시 진전복죽 10900원",
+      "ViewCount": 1678,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-11T18:49:00",
+      "GetUrl": "https://kko.to/achOeEZMM4",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066860,
+      "Title": "토스) 사리원 소불고기, 500g, 4팩 12900원 (깜짝50프로쿠폰있으신분만)",
+      "ViewCount": 2968,
+      "LikeCount": 40,
+      "WroteDate": "2026-12-11T09:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066755,
+      "Title": "쿠팡) 바세린 립 테라피 립밤 8개 11,200원",
+      "ViewCount": 3053,
+      "LikeCount": 39,
+      "WroteDate": "2026-12-11T08:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066511,
+      "Title": "재입고/우체국쇼핑)나린뜰 구운 계란 60개 8,820원",
+      "ViewCount": 2512,
+      "LikeCount": 43,
+      "WroteDate": "2026-12-11T00:01:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1015329&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025392&ctgryCd=103203303",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15066577,
+      "Title": "쿠팡)잔스포츠 하프백팩 미니 20,000",
+      "ViewCount": 4068,
+      "LikeCount": 25,
+      "WroteDate": "2026-12-11T00:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9814980169&itemId=29395299235&vendorItemId=96464423139&traceid=V0-153-549738d83834ccab&requestid=20261211084948024193765101&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15066531,
+      "Title": "쿠팡)삼성전자 비스포크 852L 2도어 양문형 냉장고 방문설치 카할 753300원",
+      "ViewCount": 2325,
+      "LikeCount": 42,
+      "WroteDate": "2026-12-11T00:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15067829,
+      "Title": "쿠팡) 도블 겨울왕국 2 보드게임 7,650원",
+      "ViewCount": 3390,
+      "LikeCount": 29,
+      "WroteDate": "2026-12-11T15:33:00",
+      "GetUrl": null,
+      "ProfitLink": null,
       "ShortenUrl": null
     }
   ]
