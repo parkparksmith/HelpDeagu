@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:57:36",
+  "created_date": "2026-12-13 15:57:41",
   "list": [
     {
       "No": 15070888,
@@ -228,6 +228,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:57:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070411?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15070355,
+      "Title": "토스쇼핑) 못난이 모짜렐라치즈 1kg 7,870원(50%쿠폰 있는분만)",
+      "ViewCount": 4043,
+      "LikeCount": 54,
+      "WroteDate": "2026-12-13T09:03:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:41",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070355?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
