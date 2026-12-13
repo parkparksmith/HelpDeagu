@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 21:21:04",
+  "created_date": "2026-12-13 21:21:06",
   "list": [
     {
       "No": 15070888,
@@ -396,6 +396,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9013130368&itemId=24927872121&vendorItemId=91934080314&traceid=V0-153-ef871c487fc811d3&requestid=20261213210116622123005355&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-13T21:21:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071320?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071322,
+      "Title": "[기타] 맛있는 두유 GT 검은콩 / 190ml x 24입 2개 / 16,160원",
+      "ViewCount": 617,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-13T21:00:00",
+      "GetUrl": "https://naver.me/5RAeoGes?tc=shared_link",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T21:21:04",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071322?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
