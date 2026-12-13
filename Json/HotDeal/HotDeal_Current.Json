@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 16:00:53",
+  "created_date": "2026-12-13 16:00:59",
   "list": [
     {
       "No": 15070888,
@@ -684,6 +684,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T16:00:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15068732?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15068728,
+      "Title": "토스)사조대림 마일드참치 85g 10개 7950원(50프로 쿠폰 적용)",
+      "ViewCount": 3511,
+      "LikeCount": 60,
+      "WroteDate": "2026-12-12T00:52:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T16:00:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15068728?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
