@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:57:25",
+  "created_date": "2026-12-13 15:57:31",
   "list": [
     {
       "No": 15070888,
@@ -204,6 +204,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:57:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070476?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15070457,
+      "Title": "톡딜) 바겐슈타이거 정밀한 컬러 디자인 컷팅 나이프 1+1 (S size+ L size) 8,900원!!",
+      "ViewCount": 4203,
+      "LikeCount": 98,
+      "WroteDate": "2026-12-13T10:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070457?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
