@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 16:00:06",
+  "created_date": "2026-12-13 16:00:10",
   "list": [
     {
       "No": 15070888,
@@ -576,6 +576,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T16:00:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069001?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15068877,
+      "Title": "토스) 하림 치킨너겟2 1kg 2개 11,700원 (타켓 쿠폰)",
+      "ViewCount": 2549,
+      "LikeCount": 30,
+      "WroteDate": "2026-12-12T08:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T16:00:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15068877?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
