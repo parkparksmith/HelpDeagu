@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 16:16:07",
+  "created_date": "2026-12-13 16:26:09",
   "list": [
     {
       "No": 15070888,
@@ -768,6 +768,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T16:16:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069931?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15070945,
+      "Title": "[쿠팡] 닌텐도 스위치 OLED 본체 네온 + 스포츠타이틀 + 필름 + 레그스트랩 / 49만원",
+      "ViewCount": 1305,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-13T16:17:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jrznRjJJxk",
+      "SentDate": "2026-12-13T16:26:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070945?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
