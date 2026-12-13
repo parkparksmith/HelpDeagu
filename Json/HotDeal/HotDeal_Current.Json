@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:57:31",
+  "created_date": "2026-12-13 15:57:36",
   "list": [
     {
       "No": 15070888,
@@ -216,6 +216,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:57:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070457?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15070411,
+      "Title": "토스)루카스나인 시그니처 바닐라라떼 30p+ 쁘띠마일드10p 5985원",
+      "ViewCount": 1487,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-13T09:36:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070411?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
