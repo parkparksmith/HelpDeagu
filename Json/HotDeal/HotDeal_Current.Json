@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:57:16",
+  "created_date": "2026-12-13 15:57:21",
   "list": [
     {
       "No": 15070888,
@@ -180,6 +180,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:57:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070537?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15070495,
+      "Title": "오늘도 11시.배민 파바 소시지빵 1+1 3,700원",
+      "ViewCount": 2459,
+      "LikeCount": 28,
+      "WroteDate": "2026-12-13T10:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070495?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
