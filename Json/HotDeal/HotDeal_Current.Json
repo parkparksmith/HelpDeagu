@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 16:00:10",
+  "created_date": "2026-12-13 16:00:15",
   "list": [
     {
       "No": 15070888,
@@ -588,6 +588,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T16:00:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15068877?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15068856,
+      "Title": "쿠팡)대용량 밴드 일반형 100개입, 2개 4780원",
+      "ViewCount": 2228,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-12T08:10:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jrxw8bScx2",
+      "SentDate": "2026-12-13T16:00:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15068856?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
