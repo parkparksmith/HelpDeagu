@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 20:51:06",
+  "created_date": "2026-12-13 21:11:13",
   "list": [
     {
       "No": 15070888,
@@ -372,6 +372,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jrxPOo05q8",
       "SentDate": "2026-12-13T20:51:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070336?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15071323,
+      "Title": "[쿠팡] 포트메리온 보타닉가든 스케치북 쿠페 / 8090원",
+      "ViewCount": 803,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-13T21:01:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9013109121&itemId=24927872035&vendorItemId=91934080252&traceid=V0-153-733ba20056d31efb&requestid=20261213211114787249085010&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-13T21:11:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071323?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
