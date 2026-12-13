@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 20:21:06",
+  "created_date": "2026-12-13 20:41:05",
   "list": [
     {
       "No": 15070888,
@@ -336,6 +336,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jrPsUs5R81",
       "SentDate": "2026-12-13T20:21:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071252?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15070814,
+      "Title": "네이버쁘띠엘린)립프로그 아이스크림카트 디럭스 한영버젼 체감 70,055원",
+      "ViewCount": 682,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-13T14:29:00",
+      "GetUrl": "https://naver.me/FRoKMrem",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T20:41:05",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070814?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
