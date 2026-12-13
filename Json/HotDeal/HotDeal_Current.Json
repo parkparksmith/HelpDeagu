@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 00:11:13",
+  "created_date": "2026-12-14 00:11:17",
   "list": [
     {
       "No": 15070888,
@@ -468,6 +468,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T00:11:13",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071661?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071660,
+      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
+      "ViewCount": 801,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-14T00:07:00",
+      "GetUrl": "https://get.toss.im/_m/ZDY6KNS4\r\nhttps://toss.im/_m/ZDY6KNS4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T00:11:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071660?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
