@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:59:41",
+  "created_date": "2026-12-13 15:59:46",
   "list": [
     {
       "No": 15070888,
@@ -528,6 +528,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:59:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069138?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15069064,
+      "Title": "트레이더스 오프) 브라운베어 에어벌룬 장식 19800원",
+      "ViewCount": 5022,
+      "LikeCount": 27,
+      "WroteDate": "2026-12-12T10:56:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:59:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069064?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
