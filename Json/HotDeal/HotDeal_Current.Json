@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 17:19:48",
+  "created_date": "2026-12-13 19:31:05",
   "list": [
     {
       "No": 15070888,
@@ -288,6 +288,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jrxPOUSMDJ",
       "SentDate": "2026-12-13T17:19:47",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070208?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15071160,
+      "Title": "[기타] 찍먹 나쵸 치폴레 / 14봉 / 15,580원",
+      "ViewCount": 685,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-13T19:03:00",
+      "GetUrl": "https://link.gmarket.co.kr/Wb0PXVJXti",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FWb0PXVJXti",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T19:31:04",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071160?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
