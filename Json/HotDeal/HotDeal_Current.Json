@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:58:43",
+  "created_date": "2026-12-13 15:58:47",
   "list": [
     {
       "No": 15070888,
@@ -384,6 +384,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:58:42",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069880?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15069853,
+      "Title": "토스50%) 마니커 리얼통살치킨너겟300g×4개 7,950원",
+      "ViewCount": 1916,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-12T21:01:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:58:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069853?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
