@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:58:38",
+  "created_date": "2026-12-13 15:58:43",
   "list": [
     {
       "No": 15070888,
@@ -372,6 +372,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jrxpY8m9Wm",
       "SentDate": "2026-12-13T15:58:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069892?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15069880,
+      "Title": "쿠팡)반품 상품 실내화 1440원~",
+      "ViewCount": 5497,
+      "LikeCount": 62,
+      "WroteDate": "2026-12-12T21:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:58:42",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069880?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
