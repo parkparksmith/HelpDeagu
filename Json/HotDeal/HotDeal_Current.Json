@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:59:02",
+  "created_date": "2026-12-13 15:59:07",
   "list": [
     {
       "No": 15070888,
@@ -432,6 +432,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jrxrIRZOOy",
       "SentDate": "2026-12-13T15:59:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069610?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15069590,
+      "Title": "토스)컬리 1만원 쿠폰. 타겟주의",
+      "ViewCount": 5537,
+      "LikeCount": 62,
+      "WroteDate": "2026-12-12T17:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:59:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069590?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
