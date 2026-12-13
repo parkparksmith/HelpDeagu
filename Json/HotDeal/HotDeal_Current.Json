@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:56:57",
+  "created_date": "2026-12-13 15:57:02",
   "list": [
     {
       "No": 15070888,
@@ -132,6 +132,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:56:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070657?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15070573,
+      "Title": "토스+50%쿠폰) 서울우유 멸균 1000ml 10개 13,900원",
+      "ViewCount": 2041,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-13T11:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070573?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
