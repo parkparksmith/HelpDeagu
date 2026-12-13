@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:57:02",
+  "created_date": "2026-12-13 15:57:07",
   "list": [
     {
       "No": 15070888,
@@ -144,6 +144,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:57:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070573?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15070562,
+      "Title": "토스+타겟쿠폰) 남양 멸균우유 200ml *24 6995원",
+      "ViewCount": 1661,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-13T11:11:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:57:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070562?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
