@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-13 15:59:07",
+  "created_date": "2026-12-13 15:59:12",
   "list": [
     {
       "No": 15070888,
@@ -444,6 +444,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-13T15:59:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069590?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15069433,
+      "Title": "롯마 통큰블럭 27965원",
+      "ViewCount": 2039,
+      "LikeCount": 22,
+      "WroteDate": "2026-12-12T15:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-13T15:59:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15069433?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
