@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 00:15:35",
+  "created_date": "2026-12-15 00:15:36",
   "list": [
-    {
-      "No": 15071674,
-      "Title": "켈로그 공식몰 프링글스 110g 9개 11900원",
-      "ViewCount": 3253,
-      "LikeCount": 61,
-      "WroteDate": "2026-12-14T00:15:00",
-      "GetUrl": "https://naver.me/F4WqreWl\r\nhttps://naver.me/IMZ1xctY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:10:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071674?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
-    },
     {
       "No": 15072159,
       "Title": "목우촌 주부9단 프랑크 소시지 500g 3개 11450원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T00:15:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074081?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074040,
+      "Title": "[쿠팡] 조선호텔 포기김치 프레시 / 4kg / 1개 / 25,280원",
+      "ViewCount": 960,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-14T23:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jtK9GWVYI0",
+      "SentDate": "2026-12-15T00:15:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074040?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
