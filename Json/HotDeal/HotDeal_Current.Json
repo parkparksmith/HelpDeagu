@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:07:07",
+  "created_date": "2026-12-14 10:07:12",
   "list": [
     {
       "No": 15070888,
@@ -624,6 +624,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:07:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071943?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071916,
+      "Title": "[CGV 무료영화] 12시<폭설>,14시<아기상어 크리스마스스페셜>",
+      "ViewCount": 2253,
+      "LikeCount": 107,
+      "WroteDate": "2026-12-14T08:39:00",
+      "GetUrl": "https://cgv.co.kr/mShrtU/jA57oH1YfS\r\nhttps://cgv.co.kr/mShrtU/iF0Sj1d2Ck",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:07:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071916?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
