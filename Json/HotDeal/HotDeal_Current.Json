@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:09:45",
+  "created_date": "2026-12-14 10:09:49",
   "list": [
     {
       "No": 15070888,
@@ -912,6 +912,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:09:44",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071714?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15071708,
+      "Title": "이니스프리) 오픈알람신청 적립금 1000포인트",
+      "ViewCount": 713,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-14T00:32:00",
+      "GetUrl": "https://m.innisfree.com/kr/ko/ca/event/106916",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:09:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071708?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
