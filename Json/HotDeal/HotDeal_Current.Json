@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:06:41",
+  "created_date": "2026-12-14 10:06:46",
   "list": [
     {
       "No": 15070888,
@@ -576,6 +576,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:06:41",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071995?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071981,
+      "Title": "[네이버] 푸드페스타 10시 선착순 쿠폰 받으세요",
+      "ViewCount": 2373,
+      "LikeCount": 103,
+      "WroteDate": "2026-12-14T09:15:00",
+      "GetUrl": "https://naver.me/5c8cZ7vc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:06:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071981?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
