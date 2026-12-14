@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:45:38",
+  "created_date": "2026-12-14 10:45:40",
   "list": [
     {
       "No": 15070888,
@@ -1104,6 +1104,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8436908531&itemId=24408036365&vendorItemId=91422742625&traceid=V0-153-eab7cb278d4127ee&requestid=20261214103745276099951159&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T10:45:37",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072204?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071840,
+      "Title": "[쿠팡] 애플워치 SE3 알루미늄 케이스 / 269,000원",
+      "ViewCount": 1305,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-14T07:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9729220370&itemId=29114651316&vendorItemId=96039240834&traceid=V0-153-497ed9b2b1e9d36e&requestid=20261214101238684104785112&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-14T10:45:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071840?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
