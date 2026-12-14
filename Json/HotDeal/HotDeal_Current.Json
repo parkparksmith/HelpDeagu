@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 11:05:45",
+  "created_date": "2026-12-14 11:15:37",
   "list": [
     {
       "No": 15070888,
@@ -1164,6 +1164,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T11:05:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072305?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072316,
+      "Title": "[기타] 유혜광 수제통등심돈까스 / 260g 8개 / 10,640원",
+      "ViewCount": 573,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-14T11:03:00",
+      "GetUrl": "https://naver.me/GM3dqfGw\r\nhttps://naver.me/5CCGLcEb",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T11:15:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072316?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
