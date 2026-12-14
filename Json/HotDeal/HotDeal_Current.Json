@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:10:07",
+  "created_date": "2026-12-14 10:10:21",
   "list": [
     {
       "No": 15070888,
@@ -960,6 +960,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:10:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071692?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15071680,
+      "Title": "이디야커피 선물하기) 걱정 와그작 행복 쏙쏙 8970원 무배",
+      "ViewCount": 1417,
+      "LikeCount": 55,
+      "WroteDate": "2026-12-14T00:16:00",
+      "GetUrl": "https://naver.me/5NeIFvik",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:10:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071680?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
