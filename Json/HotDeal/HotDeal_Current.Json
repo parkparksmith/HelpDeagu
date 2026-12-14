@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 08:11:36",
+  "created_date": "2026-12-15 08:11:45",
   "list": [
-    {
-      "No": 15072397,
-      "Title": "[네이버] 매일유업 직영스토어 매일두유 99.9 서리태 / 190ml / 48팩 / 22,900원",
-      "ViewCount": 582,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-14T11:26:00",
-      "GetUrl": "https://brand.naver.com/maeil/products/13940114905\r\nhttps://naver.me/FyAcNm7S",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T11:45:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072397?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15071768,
       "Title": "쿠팡) 한촌 설렁탕집 설렁탕, 500g, 6개 18900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T08:11:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074156?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15074144,
+      "Title": "[하이클래스앱] 제니튼 치약 닥터제니1450 딸기향 6개+칫솔2개 / 26,900원",
+      "ViewCount": 739,
+      "LikeCount": 21,
+      "WroteDate": "2026-12-15T00:47:00",
+      "GetUrl": "https://hi-store.co.kr/goods/detail/11145935",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T08:11:44",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074144?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
