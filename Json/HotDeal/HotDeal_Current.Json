@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 15:55:42",
+  "created_date": "2026-12-14 16:05:37",
   "list": [
-    {
-      "No": 15070814,
-      "Title": "네이버쁘띠엘린)립프로그 아이스크림카트 디럭스 한영버젼 체감 70,055원",
-      "ViewCount": 682,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-13T14:29:00",
-      "GetUrl": "https://naver.me/FRoKMrem",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-13T20:41:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070814?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15071275,
       "Title": "[쿠팡] 도블 보드게임 / 6,200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T15:55:42",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073070?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072997,
+      "Title": "[쿠팡] 포렌코즈 타투 끌레르 벨벳 틴트 / 12 자브레 / 2,420원 / 품절",
+      "ViewCount": 833,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-14T15:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7275701126&itemId=18565540885&vendorItemId=93371568004&traceid=V0-153-4ec76b2bd88d71f8&requestid=20261214152551298285846098&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-14T16:05:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072997?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
