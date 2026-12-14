@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:09:49",
+  "created_date": "2026-12-14 10:09:55",
   "list": [
     {
       "No": 15070888,
@@ -924,6 +924,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:09:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071708?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15071707,
+      "Title": "지마켓)대건명가 돼지국밥 630g 5팩 17,390원",
+      "ViewCount": 2739,
+      "LikeCount": 105,
+      "WroteDate": "2026-12-14T00:31:00",
+      "GetUrl": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=F296290528\r\nhttps://m.gmarket.co.kr/vi/product/4492514952\r\nhttps://mobile.auction.co.kr/ego.aspx?t=vp&#38;p=F296290528",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=auction&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF296290528",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071707?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
