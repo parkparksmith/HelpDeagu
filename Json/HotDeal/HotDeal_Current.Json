@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:05:57",
+  "created_date": "2026-12-14 10:05:59",
   "list": [
     {
       "No": 15070888,
@@ -492,6 +492,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:05:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071652?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15071644,
+      "Title": "요기요) 새로운 400포 받으세요",
+      "ViewCount": 1150,
+      "LikeCount": 27,
+      "WroteDate": "2026-12-14T00:00:00",
+      "GetUrl": "https://ws.yogiyo.co.kr/ae1zoyz",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:05:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071644?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
