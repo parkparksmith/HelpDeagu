@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:07:51",
+  "created_date": "2026-12-14 10:08:00",
   "list": [
     {
       "No": 15070888,
@@ -732,6 +732,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jsNfQ9RsxU",
       "SentDate": "2026-12-14T10:07:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071858?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071848,
+      "Title": "[쿠팡] 바세린 립 테라피 립밤 8개 / 11,120원",
+      "ViewCount": 1614,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-14T07:29:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jsNgwBPoDA",
+      "SentDate": "2026-12-14T10:08:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071848?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
