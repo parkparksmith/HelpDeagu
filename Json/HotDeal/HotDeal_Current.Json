@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:10:21",
+  "created_date": "2026-12-14 10:10:26",
   "list": [
     {
       "No": 15070888,
@@ -972,6 +972,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:10:20",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071680?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15071674,
+      "Title": "켈로그 공식몰 프링글스 110g 9개 11900원",
+      "ViewCount": 3253,
+      "LikeCount": 61,
+      "WroteDate": "2026-12-14T00:15:00",
+      "GetUrl": "https://naver.me/F4WqreWl\r\nhttps://naver.me/IMZ1xctY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:10:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071674?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
