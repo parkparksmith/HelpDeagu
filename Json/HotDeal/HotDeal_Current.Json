@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:06:37",
+  "created_date": "2026-12-14 10:06:41",
   "list": [
     {
       "No": 15070888,
@@ -564,6 +564,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:06:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071998?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071995,
+      "Title": "[SKINFOOD] 스킨푸드 균일가 / 8800원",
+      "ViewCount": 597,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-14T09:19:00",
+      "GetUrl": "https://naver.me/5Jqb3psv\r\nhttps://naver.me/Fae9AgGF?tc=shared_link",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:06:41",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071995?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
