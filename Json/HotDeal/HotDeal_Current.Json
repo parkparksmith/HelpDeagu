@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 17:45:37",
+  "created_date": "2026-12-14 17:55:35",
   "list": [
-    {
-      "No": 15071661,
-      "Title": "[네이버] 쿠폰팩",
-      "ViewCount": 1361,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-14T00:07:00",
-      "GetUrl": "https://naver.me/F4WqreWl",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T00:11:13",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071661?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15071660,
       "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9128852925&itemId=26858933844&vendorItemId=93828641534&traceid=V0-153-8a4fbf804734933b&requestid=20261214161558609284478660&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T17:45:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073090?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15073344,
+      "Title": "[쿠팡] 빼빼로 크런키 / 140g / 5개 / 15,050원",
+      "ViewCount": 695,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-14T17:43:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jtjY17tmfI",
+      "SentDate": "2026-12-14T17:55:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073344?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
