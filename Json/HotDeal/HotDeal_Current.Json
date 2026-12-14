@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:07:12",
+  "created_date": "2026-12-14 10:07:16",
   "list": [
     {
       "No": 15070888,
@@ -636,6 +636,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:07:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071916?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071908,
+      "Title": "[T멤버십] vip 아모레몰 1만이상 6천원 할인쿠폰 등 (T데이)",
+      "ViewCount": 1639,
+      "LikeCount": 50,
+      "WroteDate": "2026-12-14T08:34:00",
+      "GetUrl": "https://m.sktmembership.co.kr/l/eBUHQr\r\nhttps://m.sktmembership.co.kr/l/MBUHQr",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:07:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071908?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
