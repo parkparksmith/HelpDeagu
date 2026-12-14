@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:15:41",
+  "created_date": "2026-12-14 10:15:47",
   "list": [
     {
       "No": 15070888,
@@ -996,6 +996,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:15:41",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072159?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072145,
+      "Title": "화려한우) 육회 400g 소스미포함 15,910원(+ 적립금 4천원정도)",
+      "ViewCount": 724,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-14T10:08:00",
+      "GetUrl": "https://naver.me/GFsPTFdc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:15:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072145?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
