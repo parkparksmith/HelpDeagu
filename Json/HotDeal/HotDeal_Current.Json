@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 13:45:35",
+  "created_date": "2026-12-14 14:05:36",
   "list": [
-    {
-      "No": 15070285,
-      "Title": "쿠팡)케라시스 두피 비듬케어 딥클린 쿨링 단백질 샴푸, 750ml, 2개 6,500원",
-      "ViewCount": 2255,
-      "LikeCount": 26,
-      "WroteDate": "2026-12-13T06:46:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jrxmNSM8OW",
-      "SentDate": "2026-12-13T15:57:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070285?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15069892,
       "Title": "오름/쿠팡)루나 컨실팟 7g 5,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T13:45:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072507?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15072772,
+      "Title": "[지마켓] 데체코 엑스트라버진 올리브 오일 / 1L 2병 / 24,800원",
+      "ViewCount": 680,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-14T13:54:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/4742260281",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4742260281",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T14:05:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072772?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
