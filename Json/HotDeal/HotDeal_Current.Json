@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:07:30",
+  "created_date": "2026-12-14 10:07:35",
   "list": [
     {
       "No": 15070888,
@@ -684,6 +684,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jsNejXQAge",
       "SentDate": "2026-12-14T10:07:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071880?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071879,
+      "Title": "[기타] 12월 1차 퀴즈 / 1,000원 / - 10시 전에 받아두세요",
+      "ViewCount": 1836,
+      "LikeCount": 42,
+      "WroteDate": "2026-12-14T08:12:00",
+      "GetUrl": "https://aladin.kr/ei/gFrVa",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:07:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071879?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
