@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 08:19:56",
+  "created_date": "2026-12-15 08:20:01",
   "list": [
-    {
-      "No": 15072413,
-      "Title": "[기타] 존쿡 델리미트 사각잠봉 / 200g / 3입 / 4180원",
-      "ViewCount": 840,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-14T11:31:00",
-      "GetUrl": "https://emart.kr/1067B",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T12:15:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072413?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072405,
       "Title": "[쿠팡] 피지오겔 데일리 모이스처 테라피 마일드 립밥 / 5,200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T08:19:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074300?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074287,
+      "Title": "쿠팡) 스피세프 데일리 여성 트레이닝바지 와이드팬츠 9,900",
+      "ViewCount": 1877,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-15T07:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9028426309&itemId=26481318395&vendorItemId=96006353988&traceid=V0-153-0dabfc48414d542d&requestid=20261215082001719051157053&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-15T08:20:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074287?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
