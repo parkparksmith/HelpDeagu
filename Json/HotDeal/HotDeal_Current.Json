@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 15:55:37",
+  "created_date": "2026-12-14 15:55:42",
   "list": [
-    {
-      "No": 15071252,
-      "Title": "[쿠팡] 빼빼로 크런키 / 140g / 5개 / 15,120원",
-      "ViewCount": 1023,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-13T20:10:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jrPsUs5R81",
-      "SentDate": "2026-12-13T20:21:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071252?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15070814,
       "Title": "네이버쁘띠엘린)립프로그 아이스크림카트 디럭스 한영버젼 체감 70,055원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jtbpnx7dpA",
       "SentDate": "2026-12-14T15:55:37",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073047?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073070,
+      "Title": "[지마켓] 키즈 플라워 크록스 15910 유배 / 15,910원",
+      "ViewCount": 833,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-14T15:49:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4857453418",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4857453418",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T15:55:42",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073070?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
