@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:10:26",
+  "created_date": "2026-12-14 10:15:41",
   "list": [
     {
       "No": 15070888,
@@ -984,6 +984,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:10:26",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071674?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15072159,
+      "Title": "목우촌 주부9단 프랑크 소시지 500g 3개 11450원",
+      "ViewCount": 909,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-14T10:11:00",
+      "GetUrl": "https://naver.me/G3vNLjQO",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:15:41",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072159?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
