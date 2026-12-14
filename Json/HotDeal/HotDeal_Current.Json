@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:08:39",
+  "created_date": "2026-12-14 10:08:49",
   "list": [
     {
       "No": 15070888,
@@ -828,6 +828,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:08:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071780?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15071770,
+      "Title": "농협목우촌) 목우촌 주부9단 로스구이 250g, 4개 8,000원",
+      "ViewCount": 2086,
+      "LikeCount": 37,
+      "WroteDate": "2026-12-14T01:52:00",
+      "GetUrl": "https://naver.me/5WObipYB",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:08:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071770?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
