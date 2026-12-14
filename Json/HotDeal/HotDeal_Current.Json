@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 19:25:37",
+  "created_date": "2026-12-14 19:45:35",
   "list": [
-    {
-      "No": 15071908,
-      "Title": "[T멤버십] vip 아모레몰 1만이상 6천원 할인쿠폰 등 (T데이)",
-      "ViewCount": 1639,
-      "LikeCount": 50,
-      "WroteDate": "2026-12-14T08:34:00",
-      "GetUrl": "https://m.sktmembership.co.kr/l/eBUHQr\r\nhttps://m.sktmembership.co.kr/l/MBUHQr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:07:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071908?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15071896,
       "Title": "[쿠팡] 쿠쿠다스 케이크 과자 77g 15개 / 16,660원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T19:25:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073378?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073525,
+      "Title": "[기타] 유니버설 스튜디오 재팬 1일 스튜디오패스(입장권) / 1+1 / 96,800원",
+      "ViewCount": 377,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-14T19:28:00",
+      "GetUrl": "https://www.klook.com/ko/activity/46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry/?spm=SearchStart.TopicListing_LIST&clickId=c54e67a126\r\nhttps://www.klook.com/ko/activity/46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry/?spm=SearchStart.TopicListing_LIST&#38;clickId=c54e67a126\r\nhttps://www.klook.com",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=klook&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.klook.com%2Fko%2Factivity%2F46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry%2F%3Fspm%3DSearchStart.TopicListing_LIST%26clickId%3Dc54e67a126",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T19:45:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073525?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
