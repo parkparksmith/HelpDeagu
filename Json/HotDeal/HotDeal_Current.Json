@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 11:15:37",
+  "created_date": "2026-12-14 11:25:34",
   "list": [
     {
       "No": 15070888,
@@ -1176,6 +1176,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T11:15:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072316?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072295,
+      "Title": "카톡선물하기) 파리바게뜨 위싱트리 케이크 39000원 -> 30200원 무배",
+      "ViewCount": 620,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-14T10:57:00",
+      "GetUrl": "https://kko.to/w-dU9TTpbC",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T11:25:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072295?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
