@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:15:47",
+  "created_date": "2026-12-14 10:16:26",
   "list": [
     {
       "No": 15070888,
@@ -1008,6 +1008,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:15:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072145?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071731,
+      "Title": "지마켓)소문난오부자 재래도시락김 54봉 15.390",
+      "ViewCount": 1144,
+      "LikeCount": 49,
+      "WroteDate": "2026-12-14T00:54:00",
+      "GetUrl": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=B811837702",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=auction&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DB811837702",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:16:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071731?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
