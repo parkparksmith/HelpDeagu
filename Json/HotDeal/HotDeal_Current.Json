@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 19:25:35",
+  "created_date": "2026-12-14 19:25:37",
   "list": [
-    {
-      "No": 15071916,
-      "Title": "[CGV 무료영화] 12시<폭설>,14시<아기상어 크리스마스스페셜>",
-      "ViewCount": 2253,
-      "LikeCount": 107,
-      "WroteDate": "2026-12-14T08:39:00",
-      "GetUrl": "https://cgv.co.kr/mShrtU/jA57oH1YfS\r\nhttps://cgv.co.kr/mShrtU/iF0Sj1d2Ck",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:07:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071916?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15071908,
       "Title": "[T멤버십] vip 아모레몰 1만이상 6천원 할인쿠폰 등 (T데이)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T19:25:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073465?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073378,
+      "Title": "[기타] 떠리몰 로투스 벨기에와플 10개 오리지널 / 5900원",
+      "ViewCount": 743,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-14T17:55:00",
+      "GetUrl": "https://thirtymall.com/detail?id=138769368",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D138769368",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T19:25:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073378?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
