@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:09:55",
+  "created_date": "2026-12-14 10:10:00",
   "list": [
     {
       "No": 15070888,
@@ -936,6 +936,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:09:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071707?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15071693,
+      "Title": "쿠팡)카누 스모키 다크 로스트 네스프레소 호환 캡슐커피 60개 18550원",
+      "ViewCount": 1280,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-14T00:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jsNpnbFHOu",
+      "SentDate": "2026-12-14T10:09:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071693?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
