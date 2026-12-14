@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:08:00",
+  "created_date": "2026-12-14 10:08:09",
   "list": [
     {
       "No": 15070888,
@@ -744,6 +744,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jsNgwBPoDA",
       "SentDate": "2026-12-14T10:08:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071848?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071842,
+      "Title": "[쿠팡] 삼육오점이사 전자레인지용 팝콘 달콤한맛 6개 / 8,570원 / 오리지날 6,840원",
+      "ViewCount": 1494,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-14T07:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jsNhaFcD7I",
+      "SentDate": "2026-12-14T10:08:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071842?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
