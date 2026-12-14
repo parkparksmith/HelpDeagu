@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:55:35",
+  "created_date": "2026-12-14 10:55:40",
   "list": [
     {
       "No": 15070888,
@@ -1128,6 +1128,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:55:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072219?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072258,
+      "Title": "[알라딘] 적립금 & 책소개 / <마음버스> 외 10,300원 무료배송",
+      "ViewCount": 603,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-14T10:45:00",
+      "GetUrl": "https://aladin.kr/p/mfWYy\r\nhttps://aladin.kr/p/ZzYLJ\r\nhttps://aladin.kr/p/ZEGWQ\r\nhttps://naver.me/5JqbPF0f?tc=shared_link\r\nhttps://naver.me/FAAiBvb7?tc=shared_link\r\nhttps://naver.me/FridvN1t?tc=shared_link\r\nhttps://aladin.kr/ei/gFrVa\r\nhttps://aladin.kr/ei/5Frt9\r\nhttps://aladin.kr/ei/mFrXM\r\nhttps://aladin.kr/ei/CFrtY\r\nhttps://aladin.kr/ei/rFrVZ\r\nhttp://alad\r\nhttps://aladin.kr/p/EhgSZ\r\nhttps://aladin.kr/p/Hhwnf\r\nhttps://aladin.kr/p/TCqJe\r\nhttps://aladin.kr/p/zhjUZ\r\nhttps://aladin.kr/p/7hjUH\r\nhttps://aladin.kr/p/3hv87\r\nhttps://aladin.kr/p/JhVge",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:55:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072258?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
