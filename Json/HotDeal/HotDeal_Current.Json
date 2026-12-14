@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 23:05:34",
+  "created_date": "2026-12-14 23:25:35",
   "list": [
-    {
-      "No": 15071708,
-      "Title": "이니스프리) 오픈알람신청 적립금 1000포인트",
-      "ViewCount": 713,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-14T00:32:00",
-      "GetUrl": "https://m.innisfree.com/kr/ko/ca/event/106916",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:09:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071708?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15071707,
       "Title": "지마켓)대건명가 돼지국밥 630g 5팩 17,390원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T23:05:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073866?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073979,
+      "Title": "[네이버] 스타벅스 아메2잔 /  / 8,460원 / (1+1쿠폰)",
+      "ViewCount": 941,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-14T23:09:00",
+      "GetUrl": "https://naver.me/GNJV5kpk",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T23:25:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073979?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
