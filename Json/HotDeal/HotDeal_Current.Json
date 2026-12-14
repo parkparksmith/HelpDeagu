@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 12:55:34",
+  "created_date": "2026-12-14 13:15:40",
   "list": [
-    {
-      "No": 15070723,
-      "Title": "지마켓)세타필 로션 473ml 3개 +증정 24610원",
-      "ViewCount": 1019,
-      "LikeCount": 22,
-      "WroteDate": "2026-12-13T13:12:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3108637509",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3108637509",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-13T15:56:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15070723?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15070657,
       "Title": "지마켓) 세타필 베이비 데일리 로션 400ml (8,920원)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T12:55:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072603?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072673,
+      "Title": "[네이버] 한양식품 숏다리 파지 / 500g / 12000원",
+      "ViewCount": 823,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-14T13:07:00",
+      "GetUrl": "https://naver.me/x6JcABP3\r\nhttps://naver.me/x52i8AV7",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T13:15:39",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072673?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
