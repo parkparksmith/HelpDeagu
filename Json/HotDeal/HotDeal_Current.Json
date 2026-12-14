@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 20:45:37",
+  "created_date": "2026-12-14 20:55:36",
   "list": [
-    {
-      "No": 15071869,
-      "Title": "뚜레쥬르 E쿠폰)홀리데이 스트로베리 퀸 26,330원",
-      "ViewCount": 2543,
-      "LikeCount": 79,
-      "WroteDate": "2026-12-14T07:53:00",
-      "GetUrl": "https://naver.me/xrzJhMpd\r\nhttps://naver.me/xbKuwVlz\r\nhttps://naver.me/IIDiqagP",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:07:42",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071869?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15071860,
       "Title": "[쿠팡] 풀무원 토이쿠키 만들기 크리스마스 에디션 (냉동) / 5,970원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7285439215&itemId=9899663807&vendorItemId=77182991359&traceid=V0-153-a8b29009784b009e&requestid=20261214200552410306850931&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T20:45:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073580?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073588,
+      "Title": "[쿠팡] 수려한 연 실크 립 루즈 립스틱, 딥레드 / 1개 / 10660원",
+      "ViewCount": 954,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-14T20:02:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=335782859&itemId=19635439585&vendorItemId=88520177810&traceid=V0-153-4ef23e443f49b9e8&requestid=20261214200552282222365064&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-14T20:55:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073588?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
