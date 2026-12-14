@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:08:49",
+  "created_date": "2026-12-14 10:08:58",
   "list": [
     {
       "No": 15070888,
@@ -840,6 +840,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:08:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071770?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15071757,
+      "Title": "롯데온) 롯데리아 디저트팩 3900원",
+      "ViewCount": 4097,
+      "LikeCount": 133,
+      "WroteDate": "2026-12-14T01:24:00",
+      "GetUrl": "https://on.lotteon.com/vmnbljz\r\nhttps://lotteon.com/vmnbljz\r\nhttps://on.lotteon.com/klzmtg9\r\nhttps://lotteon.com/klzmtg9",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=lotteon&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fon.lotteon.com%2Fvmnbljz",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:08:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071757?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
