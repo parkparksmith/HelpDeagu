@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 11:05:42",
+  "created_date": "2026-12-14 11:05:45",
   "list": [
     {
       "No": 15070888,
@@ -1152,6 +1152,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T11:05:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072308?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072305,
+      "Title": "[기타] 스파클생수 / 1L, 24개 / 7640원 / 무배",
+      "ViewCount": 107,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-14T11:00:00",
+      "GetUrl": "https://naver.me/GsBNaKWi",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T11:05:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072305?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
