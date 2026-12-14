@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 18:15:48",
+  "created_date": "2026-12-14 18:25:36",
   "list": [
-    {
-      "No": 15072102,
-      "Title": "[기타] kb국민은행 감사제 룰렛",
-      "ViewCount": 2311,
-      "LikeCount": 31,
-      "WroteDate": "2026-12-14T09:54:00",
-      "GetUrl": "https://obank.kbstar.com/quics?page=C041244&scheme=kbbank&pageid=D001352&urlparam=이벤트일련번호:353865\r\nhttps://obank.kbstar.com/quics?page=C041244&scheme=kbbank&pageid=D001352&urlparam=%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%9D%BC%EB%A0%A8%EB%B2%88%ED%98%B8:353865\r\nhttps://obank.kbstar.com/quics?page=C041244&#38;scheme=kbbank&#38;pageid=D001352&#38;urlparam=이벤트일련번호:353865",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:06:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072102?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072062,
       "Title": "[쿠팡] 오레오 치즈케이크 (냉동), 210g, 2개 / 와우쿠폰14,010원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8391213436&itemId=26643124815&vendorItemId=93615798187&traceid=V0-153-1bf34cdbc1bb8d0c&requestid=20261214161558448226014473&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T18:15:37",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073110?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15073372,
+      "Title": "[기타] 랩노쉬 단백쿠키 믹스 / 400g / 30개 / 15,990원",
+      "ViewCount": 411,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-14T17:53:00",
+      "GetUrl": "https://thirtymall.com/detail?id=138769013",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D138769013",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T18:25:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073372?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
