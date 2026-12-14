@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:05:59",
+  "created_date": "2026-12-14 10:06:09",
   "list": [
     {
       "No": 15070888,
@@ -504,6 +504,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:05:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071644?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
+    },
+    {
+      "No": 15072102,
+      "Title": "[기타] kb국민은행 감사제 룰렛",
+      "ViewCount": 2311,
+      "LikeCount": 31,
+      "WroteDate": "2026-12-14T09:54:00",
+      "GetUrl": "https://obank.kbstar.com/quics?page=C041244&scheme=kbbank&pageid=D001352&urlparam=이벤트일련번호:353865\r\nhttps://obank.kbstar.com/quics?page=C041244&scheme=kbbank&pageid=D001352&urlparam=%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%9D%BC%EB%A0%A8%EB%B2%88%ED%98%B8:353865\r\nhttps://obank.kbstar.com/quics?page=C041244&#38;scheme=kbbank&#38;pageid=D001352&#38;urlparam=이벤트일련번호:353865",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:06:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072102?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
