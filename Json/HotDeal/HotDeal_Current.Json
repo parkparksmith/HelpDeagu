@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 08:10:24",
+  "created_date": "2026-12-15 08:10:29",
   "list": [
-    {
-      "No": 15071840,
-      "Title": "[쿠팡] 애플워치 SE3 알루미늄 케이스 / 269,000원",
-      "ViewCount": 1305,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-14T07:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9729220370&itemId=29114651316&vendorItemId=96039240834&traceid=V0-153-497ed9b2b1e9d36e&requestid=20261214101238684104785112&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T10:45:37",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071840?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15072219,
       "Title": "[기타] 유혜광 수제 통 등심 돈까스 / 10장(총5팩) / 13,940원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jujLulZY1k",
       "SentDate": "2026-12-15T08:10:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074265?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074264,
+      "Title": "[쿠팡] 크라운 소복소복소보로 비스킷, 60g / 6개 / 3,400원",
+      "ViewCount": 861,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-15T07:27:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jujLRYw5Aa",
+      "SentDate": "2026-12-15T08:10:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074264?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
