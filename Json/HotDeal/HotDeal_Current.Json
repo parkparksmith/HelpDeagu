@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 00:15:39",
+  "created_date": "2026-12-15 00:25:37",
   "list": [
-    {
-      "No": 15072145,
-      "Title": "화려한우) 육회 400g 소스미포함 15,910원(+ 적립금 4천원정도)",
-      "ViewCount": 724,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-14T10:08:00",
-      "GetUrl": "https://naver.me/GFsPTFdc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T10:15:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072145?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15071731,
       "Title": "지마켓)소문난오부자 재래도시락김 54봉 15.390",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T00:15:39",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074084?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074091,
+      "Title": "[지마켓] 고메 함박 스테이크 152g X 10봉 / 10봉 / 16,390원",
+      "ViewCount": 629,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-15T00:10:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/4502326993",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4502326993",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T00:25:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074091?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
