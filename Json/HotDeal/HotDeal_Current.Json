@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:07:03",
+  "created_date": "2026-12-14 10:07:07",
   "list": [
     {
       "No": 15070888,
@@ -612,6 +612,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jsNcjNiQEe",
       "SentDate": "2026-12-14T10:07:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071950?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15071943,
+      "Title": "[트레이더스] 테팔 무선청소기 XPERT 7.60 / 94000원",
+      "ViewCount": 1580,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-14T08:53:00",
+      "GetUrl": "https://emart.kr/13ZDf",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:07:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071943?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
