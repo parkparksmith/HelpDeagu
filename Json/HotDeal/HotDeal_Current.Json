@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 21:15:35",
+  "created_date": "2026-12-14 21:25:42",
   "list": [
-    {
-      "No": 15071848,
-      "Title": "[쿠팡] 바세린 립 테라피 립밤 8개 / 11,120원",
-      "ViewCount": 1614,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-14T07:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jsNgwBPoDA",
-      "SentDate": "2026-12-14T10:08:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071848?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15071842,
       "Title": "[쿠팡] 삼육오점이사 전자레인지용 팝콘 달콤한맛 6개 / 8,570원 / 오리지날 6,840원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8316126949&itemId=29084128680&vendorItemId=96009858753&traceid=V0-153-505a56b25e23be5a&requestid=20261214201601648152227302&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T21:15:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073603?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073739,
+      "Title": "[쿠팡] 와이드뷰 FHD QLED TV 81cm(32인치) 스마트티비 / 254410원 / 카드별상이",
+      "ViewCount": 662,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-14T21:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8591108061&itemId=24910178771&vendorItemId=91916612535&traceid=V0-153-93c8e1f25583ae5e&requestid=20261214212545533302507607&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-14T21:25:42",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073739?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
