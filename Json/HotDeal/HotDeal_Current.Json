@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:16:26",
+  "created_date": "2026-12-14 10:25:35",
   "list": [
     {
       "No": 15070888,
@@ -1020,6 +1020,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:16:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071731?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15072156,
+      "Title": "주식회사하림)크런치킹 치킨너겟 1kg 2봉 12,520원",
+      "ViewCount": 941,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-14T10:11:00",
+      "GetUrl": "https://naver.me/FgEhtIFY\r\nhttps://naver.me/574oNEFB",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:25:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072156?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
