@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 00:11:17",
+  "created_date": "2026-12-14 10:05:57",
   "list": [
     {
       "No": 15070888,
@@ -480,6 +480,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T00:11:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071660?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15071652,
+      "Title": "[스팜] skinfood 전제품 / 8800원",
+      "ViewCount": 1323,
+      "LikeCount": 26,
+      "WroteDate": "2026-12-14T00:04:00",
+      "GetUrl": "https://naver.me/GP2Zwcsi",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T10:05:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071652?boardtype=L&menuid=2&referrerAllArticles=false&page=6"
     }
   ]
 }
