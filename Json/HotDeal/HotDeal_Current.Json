@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-14 21:55:37",
+  "created_date": "2026-12-14 22:05:41",
   "list": [
-    {
-      "No": 15071785,
-      "Title": "쿠팡) 스탠리 카페 투 고 트래블 머그, 시폼, 236ml, 1개 신농삼 19250원",
-      "ViewCount": 4605,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-14T02:59:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jsNiKqOX7Y",
-      "SentDate": "2026-12-14T10:08:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15071785?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15071784,
       "Title": "쿠팡) 크록스 공용 바야밴드 클로그 블랙 260만 28890원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7376161525&itemId=19038509284&vendorItemId=86158962286&traceid=V0-153-0e3a161c9dbd59c9&requestid=20261214201601392222366710&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-14T21:55:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073614?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15073811,
+      "Title": "W컨셉 )던스트 캐시미어코트 132.620원",
+      "ViewCount": 747,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-14T21:55:00",
+      "GetUrl": "https://al.wconcept.co.kr/goxe4fr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=wconcept&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fal.wconcept.co.kr%2Fgoxe4fr",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T22:05:41",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073811?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
