@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:55:40",
+  "created_date": "2026-12-14 11:05:42",
   "list": [
     {
       "No": 15070888,
@@ -1140,6 +1140,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:55:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072258?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072308,
+      "Title": "[기타] 블랜딩 콤부차 새콤 / 40스틱 / 2,000원",
+      "ViewCount": 502,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-14T11:01:00",
+      "GetUrl": "https://naver.me/x0OdG7NK",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-14T11:05:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072308?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
