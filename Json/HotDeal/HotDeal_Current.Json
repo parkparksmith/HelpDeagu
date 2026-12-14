@@ -1,5 +1,5 @@
 {
-  "created_date": "2026-12-14 10:35:41",
+  "created_date": "2026-12-14 10:45:38",
   "list": [
     {
       "No": 15070888,
@@ -1092,6 +1092,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-14T10:35:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072206?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15072204,
+      "Title": "[쿠팡] KitKat 산타 초콜릿 / 116g, 2개 / 11300원",
+      "ViewCount": 1017,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-14T10:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8436908531&itemId=24408036365&vendorItemId=91422742625&traceid=V0-153-eab7cb278d4127ee&requestid=20261214103745276099951159&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-14T10:45:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072204?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
