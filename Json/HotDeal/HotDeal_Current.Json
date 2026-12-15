@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 22:09:54",
+  "created_date": "2026-12-15 22:09:56",
   "list": [
-    {
-      "No": 15074265,
-      "Title": "[쿠팡] 초코무초 쿠키앤크림 10p / 3개 / 8,990원",
-      "ViewCount": 1181,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-15T07:27:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jujLulZY1k",
-      "SentDate": "2026-12-15T08:10:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074265?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074264,
       "Title": "[쿠팡] 크라운 소복소복소보로 비스킷, 60g / 6개 / 3,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T22:09:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076128?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076112,
+      "Title": "[기타] 트레이더스 의정부점)(유압식) 높이조절 사이드테이블 / 39800원",
+      "ViewCount": 889,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-15T21:32:00",
+      "GetUrl": "https://emart.kr/1nJuE\r\nhttp://ssg.li/nH66VvvpYa",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T22:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076112?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
