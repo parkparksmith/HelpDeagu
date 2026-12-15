@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-15 10:49:56",
+  "created_date": "2026-12-15 10:49:59",
   "list": [
-    {
-      "No": 15072861,
-      "Title": "[쿠팡] 바겐슈타이거 연마제 없는 드레인 스텐 박스 3종 세트 / 대 1세트 / 17,920원",
-      "ViewCount": 1046,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-14T14:31:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9003299417&itemId=27923648097&vendorItemId=94882157160&traceid=V0-153-6fb5aff428c58f9b&requestid=20261214143551564308441832&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T14:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072861?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15072751,
-      "Title": "[쿠팡] 달팽이리빙 퀴진드마망 실리콘 씽크대 물막이, 크림화이트 / 6,900원",
-      "ViewCount": 748,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T13:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6542739738&itemId=14573958705&vendorItemId=81816101821&traceid=V0-153-412cbbb1928665a7&requestid=20261214134551351091283799&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T14:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072751?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072651,
       "Title": "[쿠팡] 목우촌 살코기햄 / 840g / 4개 / 25880원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": "https://link.coupang.com/a/jutN3Otr7Q",
       "SentDate": "2026-12-15T10:49:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074659?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074645,
+      "Title": "[쿠팡] 남아용 런닝 5p / 8560원",
+      "ViewCount": 472,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-15T10:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jutN5CaV3s",
+      "SentDate": "2026-12-15T10:49:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074645?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074594,
+      "Title": "[기타] 스카비올 글로우 랩 겔 마스크 / 2매 / 3천원 / 포토리뷰시 0원",
+      "ViewCount": 386,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-15T10:12:00",
+      "GetUrl": "https://naver.me/5LQOLZVj",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T10:49:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074594?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
