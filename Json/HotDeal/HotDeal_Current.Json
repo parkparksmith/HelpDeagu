@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 13:29:58",
+  "created_date": "2026-12-15 13:39:55",
   "list": [
-    {
-      "No": 15073431,
-      "Title": "[쿠팡] 120 130 가능 2개 세트 / 23900원",
-      "ViewCount": 760,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T18:24:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtmRstp1mm",
-      "SentDate": "2026-12-14T18:35:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073431?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073420,
       "Title": "[쿠팡] 곱창머리끈 5p / 3990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T13:29:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075085?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075038,
+      "Title": "[기타] LED 레트로 TV 오르골 / 9,800원",
+      "ViewCount": 1094,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-15T13:00:00",
+      "GetUrl": "https://youtube.com/shorts/hOelrDzyWn4?si=Hr_IXw8h0xe2UxJG",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T13:39:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075038?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
