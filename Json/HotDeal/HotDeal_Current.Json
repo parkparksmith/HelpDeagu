@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 15:39:57",
+  "created_date": "2026-12-15 15:40:02",
   "list": [
-    {
-      "No": 15073641,
-      "Title": "[쿠팡] 핸드크림 플로럴 머스크 / 75ml 3개 / 9,660원",
-      "ViewCount": 689,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T20:25:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtvqVDTKoe",
-      "SentDate": "2026-12-14T20:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073641?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073580,
       "Title": "[쿠팡] 수려한 연 실크 립밤, 핑크 / 3.5g, 2개 / 17480원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T15:39:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075302?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075425,
+      "Title": "[지마켓] 남의편 클래식 크록스 라인드 / 24880",
+      "ViewCount": 330,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-15T15:37:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4936670116",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936670116",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T15:40:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075425?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
