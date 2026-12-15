@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 10:59:57",
+  "created_date": "2026-12-15 11:00:03",
   "list": [
-    {
-      "No": 15072764,
-      "Title": "[쿠팡] 핸드투마인드 넘버블록스 미니 피규어팩 IN97863 / 35,120원",
-      "ViewCount": 942,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-14T13:49:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9699345341&itemId=29014024571&vendorItemId=95942051452&traceid=V0-153-8550f5c9b2b4a7da&requestid=20261214135555954170520401&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T14:55:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072764?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072741,
       "Title": "[쿠팡] 트리오 베이킹소다 주방세제 퓨어담은향 / 1.2L / 1920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T10:59:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074592?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15074735,
+      "Title": "[지마켓] 오리온 다이제 크리스마스 DIY 디저트 / 4,900원 / 쿠폰타겟",
+      "ViewCount": 570,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-15T10:52:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4922358183",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4922358183",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T11:00:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074735?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
