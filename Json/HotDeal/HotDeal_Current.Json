@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 11:29:57",
+  "created_date": "2026-12-15 11:29:59",
   "list": [
-    {
-      "No": 15073017,
-      "Title": "[지마켓] 크록스 키즈 레고 크록스 / 17100유배",
-      "ViewCount": 763,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-14T15:31:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4857452725",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4857452725",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T15:35:48",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073017?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072811,
       "Title": "[쿠팡] 르샤트라1802 스타일러시트 피오니부케 본품, 20매 / 1개 / 4,390 / 2개 8,960",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T11:29:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074766?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074719,
+      "Title": "[쿠팡] 피지오겔 레드 수딩 에이아이 리페어 에센스 / 50ml / 2개 / 6680원",
+      "ViewCount": 554,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-15T10:49:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8717519625&itemId=25825039531&vendorItemId=92811877007&traceid=V0-153-d9da1caada28931f&requestid=20261215105039282124144552&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-15T11:29:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074719?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
