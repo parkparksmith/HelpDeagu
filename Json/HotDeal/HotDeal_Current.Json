@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 17:59:58",
+  "created_date": "2026-12-15 18:29:56",
   "list": [
-    {
-      "No": 15073777,
-      "Title": "[네이버] 로얄라이프 휴지 / 30M 30롤 / 8900원",
-      "ViewCount": 528,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-14T21:39:00",
-      "GetUrl": "https://naver.me/x6JcetoM",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073777?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073929,
       "Title": "[지마켓] lg식세기14인용+인덕션3구 / 1,837,750원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T17:59:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075443?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15075749,
+      "Title": "[11번가] 남의편 기모 골덴 밴딩 팬츠 3종 / 36080원",
+      "ViewCount": 571,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-15T18:07:00",
+      "GetUrl": "http://www.11st.co.kr/products/9795163912/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9795163912%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T18:29:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075749?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
