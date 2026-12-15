@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 16:39:58",
+  "created_date": "2026-12-15 16:49:56",
   "list": [
-    {
-      "No": 15073811,
-      "Title": "W컨셉 )던스트 캐시미어코트 132.620원",
-      "ViewCount": 747,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T21:55:00",
-      "GetUrl": "https://al.wconcept.co.kr/goxe4fr",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=wconcept&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fal.wconcept.co.kr%2Fgoxe4fr",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:05:41",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073811?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073798,
       "Title": "[쿠팡] 닌텐도 스위치 마인크래프트 한글판 / 29,970원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T16:39:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075544?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075569,
+      "Title": "[기타] 마니커에프엔지 크런치팝 / 320g 3봉 / 9810원 / 품절",
+      "ViewCount": 1265,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-15T16:39:00",
+      "GetUrl": "https://naver.me/F05yVtOQ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T16:49:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075569?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
