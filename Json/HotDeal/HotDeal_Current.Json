@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 09:09:55",
+  "created_date": "2026-12-15 09:09:57",
   "list": [
-    {
-      "No": 15072603,
-      "Title": "네이버 메가커피) 메가MGC커피 (HOT)아메리카노 1,360원, 아이스 아메리카노 1,600원 딸기라떼 2,880원",
-      "ViewCount": 773,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-14T12:43:00",
-      "GetUrl": "https://naver.me/IIDifKCn\r\nhttps://naver.me/GntaB4s6\r\nhttps://naver.me/5dhHq89l",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T12:55:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072603?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072673,
       "Title": "[네이버] 한양식품 숏다리 파지 / 500g / 12000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/juletRsIQm",
       "SentDate": "2026-12-15T09:09:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074325?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074244,
+      "Title": "[쿠팡] 세타필 모이스춰라이징 로션, 591ml / 1개 / 9,290원",
+      "ViewCount": 723,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-15T06:59:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7164345502&itemId=17686805619&vendorItemId=80519514876&traceid=V0-153-051d9c49d2040dfe&requestid=20261215081235793308448751&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-15T09:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074244?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
