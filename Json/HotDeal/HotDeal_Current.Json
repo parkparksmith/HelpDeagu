@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 14:29:59",
+  "created_date": "2026-12-15 14:49:54",
   "list": [
-    {
-      "No": 15073378,
-      "Title": "[기타] 떠리몰 로투스 벨기에와플 10개 오리지널 / 5900원",
-      "ViewCount": 743,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T17:55:00",
-      "GetUrl": "https://thirtymall.com/detail?id=138769368",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D138769368",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T19:25:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073378?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073525,
       "Title": "[기타] 유니버설 스튜디오 재팬 1일 스튜디오패스(입장권) / 1+1 / 96,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T14:29:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075258?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075239,
+      "Title": "[기타] 아트박스 먼작귀 이것저것 / 10~20%할인중 신규가입 2만원 무배",
+      "ViewCount": 493,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-15T14:21:00",
+      "GetUrl": "https://www.poom.co.kr/search/totalSearch.action?search_kwd=%EB%A8%BC%EC%9E%91%EA%B7%80&stock_exist_yn=Y#vir_vend_no=&deli_cost_poli_no=&disp_type_cd_dq=&mall_no=&search_kwd=%EB%A8%BC%EC%9E%91%EA%B7%80&keyword_ctg=&artbox_deliv_yn=&free_deliv_yn=&goods_eval_yn=&stock_exist_yn=Y&deliMore=&disp_ctg_no=&brand_ctg_no=&brand_no=&low_price=&high_price=&goods_eval_score=&re_search_kwd=&page_size=100&page_idx=1&totalCount=141&sort_type=sale&cateL=&cateLM=&cateLMS=&cateLMSD=&cateLMSALL=&cateLMSDALL=&historyYn=\r\nhttps://www.poom.co.kr/search/totalSearch.action?search_kwd=%EB%A8%BC%EC%9E%91%EA%B7%80&#38;stock_exist_yn=Y#vir_vend_no=&#38;deli_cost_poli_no=&#38;disp_type_cd_dq=&#38;mall_no=&#38;search_kwd=%EB%A8%BC%EC%9E%91%EA%B7%80&#38;keyword_ctg=&#38;artbox_deliv_yn=&#38;free_deliv_yn=&#38;goods_eval_yn=&#38;stock_exist_yn=Y&#38;deliMore=&#38;disp_ctg_no=&#38;brand_ctg_no=&#38;brand_no=&#38;low_price=&#38;high_price=&#38;goods_eval_score=&#38;re_search_kwd=&#38;page_size=100&#38;page_idx=1&#38;totalCount=141&#38;sort_type=sale&#38;cateL=&#38;cateLM=&#38;cateLMS=&#38;cateLMSD=&#38;cateLMSALL=&#38;cateLMSDALL=&#38;historyYn=\r\nhttps://www.poom.co.kr",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T14:49:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075239?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
