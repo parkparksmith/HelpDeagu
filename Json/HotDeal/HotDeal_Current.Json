@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 18:29:56",
+  "created_date": "2026-12-15 18:49:55",
   "list": [
-    {
-      "No": 15073929,
-      "Title": "[지마켓] lg식세기14인용+인덕션3구 / 1,837,750원",
-      "ViewCount": 97,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-14T22:44:00",
-      "GetUrl": "https://link.gmarket.co.kr/7yjA8vtp0",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2F7yjA8vtp0",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:45:41",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073929?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073866,
       "Title": "[11번가] 던킨 찰리브라운 츄이링+아메리카노 / 5550원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T18:29:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075749?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075731,
+      "Title": "[기타] 시크릿 쿠폰 들어왔는지 확인해보세요. / 3천원/5천원! / 타겟주의",
+      "ViewCount": 633,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-15T17:57:00",
+      "GetUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1016723685&shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1114894412&shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1026013364&shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1082518309&shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1016723685&#38;shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1114894412&#38;shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1026013364&#38;shareType=url_copy\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=1082518309&#38;shareType=url_copy",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gseshop&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gsshop.com%2Fprd%2Fprd.gs%3Fprdid%3D1016723685%26shareType%3Durl_copy",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T18:49:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075731?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
