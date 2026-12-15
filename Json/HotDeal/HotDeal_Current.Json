@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 12:29:57",
+  "created_date": "2026-12-15 12:30:00",
   "list": [
-    {
-      "No": 15073254,
-      "Title": "[기타] 윈터분패세 카드지갑 5만원부터",
-      "ViewCount": 830,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T16:55:00",
-      "GetUrl": "https://m.vunque.com/product/detail.html?product_no=3524&cate_no=173&display_group=1\r\nhttps://m.vunque.com/product/detail.html?product_no=3277&cate_no=172",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T17:35:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073254?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073093,
       "Title": "[기타] 마마스초이스 상하이 황치즈 버터떡 / 40g x 10개 (2개이상 구매가능) / 19,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T12:29:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074792?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15074992,
+      "Title": "[지마켓] 글리터 토들러 크록스 / 19680유배",
+      "ViewCount": 194,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-15T12:28:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4857625877",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4857625877",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T12:30:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074992?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
