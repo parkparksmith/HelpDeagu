@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 13:50:08",
+  "created_date": "2026-12-15 14:00:02",
   "list": [
-    {
-      "No": 15073353,
-      "Title": "[쿠팡] 오버핏 해피 티셔츠 / s / 4050원",
-      "ViewCount": 1023,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-14T17:45:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtjY0xIthI",
-      "SentDate": "2026-12-14T19:05:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073353?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073479,
       "Title": "[지마켓] 스파클생수 / 500ml / 100병 / 13,990원 / 시크릿12% 중복쿠폰필요함",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T13:50:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075151?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075171,
+      "Title": "[쿠팡] 오리온 다이제 초코 미니 / 240g / 5개 / 10,710원",
+      "ViewCount": 874,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-15T13:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/juIKDOKf2y",
+      "SentDate": "2026-12-15T14:00:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075171?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
