@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 10:09:54",
+  "created_date": "2026-12-15 10:19:58",
   "list": [
-    {
-      "No": 15072643,
-      "Title": "[지마켓] 올반 찰핫도그 80gX30봉 / 80g / 30봉 / 18,960원",
-      "ViewCount": 464,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-14T12:54:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2237053510",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2237053510",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T13:35:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072643?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072507,
       "Title": "[네이버] 만전김 / 100매 / 18810원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T10:09:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074503?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074579,
+      "Title": "[기타] 알부자집 무항생제 계란 대란 / 60구 / 10,000원",
+      "ViewCount": 797,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-15T10:07:00",
+      "GetUrl": "https://naver.me/5GcCTONj",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T10:19:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074579?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
