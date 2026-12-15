@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 15:19:54",
+  "created_date": "2026-12-15 15:39:57",
   "list": [
-    {
-      "No": 15073347,
-      "Title": "[쿠팡] 모먼트 배색 티셔츠 / 6900원",
-      "ViewCount": 734,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T17:43:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtjY1b46sm",
-      "SentDate": "2026-12-14T20:25:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073347?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15073641,
       "Title": "[쿠팡] 핸드크림 플로럴 머스크 / 75ml 3개 / 9,660원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T15:19:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075295?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075302,
+      "Title": "[기타] 플레이모빌 xxl 산타 / 87,920원",
+      "ViewCount": 830,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-15T14:48:00",
+      "GetUrl": "http://ssg.li/qxKGSQ9YWz",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T15:39:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075302?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
