@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 10:40:00",
+  "created_date": "2026-12-15 10:40:09",
   "list": [
-    {
-      "No": 15072752,
-      "Title": "[쿠팡] 순수한면 슈퍼가드 생리대 날개형, 대형 / 14개입, 4개 / 7,670원",
-      "ViewCount": 833,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T13:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/js2PB50PRI",
-      "SentDate": "2026-12-14T14:05:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072752?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072757,
       "Title": "[쿠팡] 르샤트라1802 섬유유연제 쁘띠피치향 리필, 2.6L, 1개 / 7,620원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T10:39:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074628?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074662,
+      "Title": "[기타] 국내산 냉장 닭다리 / 2kg 북채 / 13,940원",
+      "ViewCount": 811,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-15T10:30:00",
+      "GetUrl": "https://naver.me/GKIsZkuc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T10:40:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074662?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
