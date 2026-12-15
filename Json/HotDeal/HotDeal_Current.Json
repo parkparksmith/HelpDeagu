@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 14:00:02",
+  "created_date": "2026-12-15 14:09:55",
   "list": [
-    {
-      "No": 15073479,
-      "Title": "[지마켓] 스파클생수 / 500ml / 100병 / 13,990원 / 시크릿12% 중복쿠폰필요함",
-      "ViewCount": 101,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-14T19:01:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2584905546",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2584905546",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T19:05:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073479?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073449,
       "Title": "[쿠팡] 하리보 스타믹스 젤리 / 1kg / 1개 / 10520원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/juIKDOKf2y",
       "SentDate": "2026-12-15T14:00:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075171?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075062,
+      "Title": "[기타] 브라운베어 에어벌룬 장식 / 9,980원",
+      "ViewCount": 800,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-15T13:09:00",
+      "GetUrl": "https://emart.kr/1nIfD",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T14:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075062?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
