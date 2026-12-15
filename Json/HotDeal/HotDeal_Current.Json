@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 13:40:06",
+  "created_date": "2026-12-15 13:49:59",
   "list": [
-    {
-      "No": 15073427,
-      "Title": "[쿠팡] 130 140 가능 점퍼 / 9900원",
-      "ViewCount": 915,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T18:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtmRtB58Kq",
-      "SentDate": "2026-12-14T18:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073427?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073079,
       "Title": "[쿠팡] 바세린 립 테라피 더마 프로텍션 립밤, 무색 / 3g / 5개 / 16,350원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T13:40:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075124?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075013,
+      "Title": "[기타] 크린랩 막대걸레용 극세사패드 /  / 1,000원 /",
+      "ViewCount": 644,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-15T12:41:00",
+      "GetUrl": "https://emart.kr/1cm3G",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T13:49:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075013?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
