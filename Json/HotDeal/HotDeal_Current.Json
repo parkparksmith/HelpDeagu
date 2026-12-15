@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-15 20:29:55",
+  "created_date": "2026-12-15 20:29:57",
   "list": [
-    {
-      "No": 15074076,
-      "Title": "[기타] 부드러운 채담카레 / 5+5+추가증정2(새우1+퍼플레드1) / 12310원 / 무배",
-      "ViewCount": 586,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-15T00:03:00",
-      "GetUrl": "https://mall.epost.go.kr/mo/event/2026/40thEvent.do?throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1040281&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025396&ctgryCd=104206303\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1040281&#38;pavlnDivCd=02&#38;goodsDispTypeCd=03&#38;goodsDispTypeDtlCd=10025396&#38;ctgryCd=104206303",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T00:25:37",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074076?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15074111,
-      "Title": "[기타] 홀리데이 기프트 와츄원 / 트윙클 베리 트리 / 36000원 / 네멤 25960원 무배",
-      "ViewCount": 663,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-15T00:20:00",
-      "GetUrl": "https://naver.me/xPYoRa0A\r\nhttps://naver.me/GKIsrcE8\r\nhttps://naver.me/FnsQpLT0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T00:35:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074111?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074106,
       "Title": "[지마켓] 메가MGC커피 (ICE)아메리카노 / 1600원 / 무배",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8436908531&itemId=24408036365&vendorItemId=91422742625&traceid=V0-153-eab7cb278d4127ee&requestid=20261215201009540316043509&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-15T20:29:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075946?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075711,
+      "Title": "[쿠팡] 일회용밴드 일반형 / 12개입 72 x 18 mm 8개 / 2440원",
+      "ViewCount": 864,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-15T17:44:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/juZbwAvaiy",
+      "SentDate": "2026-12-15T20:29:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075711?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15075965,
+      "Title": "[지마켓] 팝 행어스 캔디 / 840g / 5960원",
+      "ViewCount": 678,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-15T20:09:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4921775331",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921775331",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T20:29:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075965?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
