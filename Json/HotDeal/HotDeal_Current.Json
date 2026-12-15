@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 13:29:56",
+  "created_date": "2026-12-15 13:29:58",
   "list": [
-    {
-      "No": 15073367,
-      "Title": "[쿠팡] 머리끈 / 4종 세트 / 4,490원",
-      "ViewCount": 817,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T17:50:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtkHdjB48a",
-      "SentDate": "2026-12-14T18:25:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073367?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073431,
       "Title": "[쿠팡] 120 130 가능 2개 세트 / 23900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T13:29:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075086?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075085,
+      "Title": "[기타] 숏다리 다리 파지 / 12000원",
+      "ViewCount": 824,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-15T13:17:00",
+      "GetUrl": "https://naver.me/Fc6hjjqJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T13:29:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075085?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
