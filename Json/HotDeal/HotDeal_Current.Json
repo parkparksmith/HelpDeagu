@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 12:59:57",
+  "created_date": "2026-12-15 13:20:01",
   "list": [
-    {
-      "No": 15073110,
-      "Title": "[쿠팡] 구달 비타C 토닝 클렌징밤 트래블키트 / 42ml (14개) 2세트 / 13,600원",
-      "ViewCount": 732,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T16:04:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8391213436&itemId=26643124815&vendorItemId=93615798187&traceid=V0-153-1bf34cdbc1bb8d0c&requestid=20261214161558448226014473&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T18:15:37",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073110?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15073372,
       "Title": "[기타] 랩노쉬 단백쿠키 믹스 / 400g / 30개 / 15,990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T12:59:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075025?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075055,
+      "Title": "[네이버] 숏다리 족살 파지 / 만원",
+      "ViewCount": 926,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-15T13:06:00",
+      "GetUrl": "https://m.smartstore.naver.com/oceanfd/products/11946191891?NaPm=ct%3Dmxo6vfrp%7Cci%3Dcheckout%7Ctr%3Dco%7Ctrx%3Dnull%7Chk%3Dd1dfe888f61b32802fc5d45a6b2d2792b3e18e74",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T13:20:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075055?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
