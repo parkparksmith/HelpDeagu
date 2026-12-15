@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 14:49:56",
+  "created_date": "2026-12-15 15:19:54",
   "list": [
-    {
-      "No": 15073548,
-      "Title": "[쿠팡] 비닐 쇼핑백, 혼합색상 / 15 x 20 cm / 50개 / 2900원",
-      "ViewCount": 1049,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T19:42:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jtsx36pkCi",
-      "SentDate": "2026-12-14T19:55:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073548?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073347,
       "Title": "[쿠팡] 모먼트 배색 티셔츠 / 6900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T14:49:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074995?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15075295,
+      "Title": "[기타] 지플리시 (남편옷) 티셔츠, 아우터, 셔츠, 니트, 바지 / 15,000부터",
+      "ViewCount": 691,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-15T14:44:00",
+      "GetUrl": "https://zplish.com/product/list.html?cate_no=130",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T15:19:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075295?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
