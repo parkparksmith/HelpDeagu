@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 11:09:56",
+  "created_date": "2026-12-15 11:09:58",
   "list": [
-    {
-      "No": 15072923,
-      "Title": "[쿠팡] 리츠 샌드위치 크래커 치즈 / 96g 6개 / 6030원",
-      "ViewCount": 553,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-14T14:55:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8169416991&itemId=11930414938&vendorItemId=85130084631&traceid=V0-153-8ffdf845ebc2c88f&requestid=20261214145547156004379410&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T15:15:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072923?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072951,
       "Title": "[기타] 더마콜라겐 탱탱 젤리스틱 / 12포, 1개 / 0원 / 네멤무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/juuwiYNCHQ",
       "SentDate": "2026-12-15T11:09:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074693?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15074676,
+      "Title": "[쿠팡] 화장품 파우치 / 5000원",
+      "ViewCount": 679,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-15T10:36:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/juuwjUZom4",
+      "SentDate": "2026-12-15T11:09:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074676?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
