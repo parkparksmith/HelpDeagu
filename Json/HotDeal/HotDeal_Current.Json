@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-15 16:09:55",
+  "created_date": "2026-12-15 16:09:57",
   "list": [
-    {
-      "No": 15073603,
-      "Title": "[쿠팡] 프로티원 곡물맛 / 4통 / 68,860원 / (통당 17,215원)",
-      "ViewCount": 507,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-14T20:10:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8316126949&itemId=29084128680&vendorItemId=96009858753&traceid=V0-153-505a56b25e23be5a&requestid=20261214201601648152227302&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T21:15:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073603?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15073739,
-      "Title": "[쿠팡] 와이드뷰 FHD QLED TV 81cm(32인치) 스마트티비 / 254410원 / 카드별상이",
-      "ViewCount": 662,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-14T21:16:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8591108061&itemId=24910178771&vendorItemId=91916612535&traceid=V0-153-93c8e1f25583ae5e&requestid=20261214212545533302507607&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T21:25:42",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073739?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15073688,
-      "Title": "[기타] 바비브라운 인텐시브 스킨 세럼 쿠션 체감 / 70900원 / 리필증정",
-      "ViewCount": 639,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-14T20:45:00",
-      "GetUrl": "https://naver.me/x3cQYdTa",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T21:35:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073688?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073754,
       "Title": "[쿠팡] 바디로션 전용 장갑 / 5900원",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T16:09:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075476?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075448,
+      "Title": "[네이버] 정관장 에브리타임 샷 스트롱 / 20ml 3병 / 5,500원 / 무배 체험딜",
+      "ViewCount": 626,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-15T15:45:00",
+      "GetUrl": "https://naver.me/xWIPk3IA\r\nhttps://brand.naver.com/kgcshop/search?q=%EC%B2%B4%ED%97%98%EB%94%9C&st=POPULAR&dt=IMAGE&page=1&size=40\r\nhttps://brand.naver.com/kgcshop/search?q=%EC%B2%B4%ED%97%98%EB%94%9C&#38;st=POPULAR&#38;dt=IMAGE&#38;page=1&#38;size=40",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T16:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075448?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075436,
+      "Title": "[쿠팡] 하리보 웜즈 사우어 젤리 / 80g 4개 / 4,800원",
+      "ViewCount": 761,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-15T15:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9335298176&itemId=20174425669&vendorItemId=86533354188&traceid=V0-153-7446f21ec677217c&requestid=20261215155024779293044967&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-15T16:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075436?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075275,
+      "Title": "[기타] 고르곤졸라 DOP 피칸테 / 150g / 2입 / 4940원",
+      "ViewCount": 796,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-15T14:35:00",
+      "GetUrl": "https://emart.kr/1mkDa",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T16:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075275?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
