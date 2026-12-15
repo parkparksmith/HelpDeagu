@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 16:49:58",
+  "created_date": "2026-12-15 17:09:56",
   "list": [
-    {
-      "No": 15073848,
-      "Title": "[기타] 나에게선물하기 투썸교환권 / 32150원 / 25400원",
-      "ViewCount": 643,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-14T22:14:00",
-      "GetUrl": "https://kko.to/jvF_4Zt_aH",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:25:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073848?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073829,
       "Title": "[네이버] 프롭스 22.5w 10000mAh / 12,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/juOt8DSuXI",
       "SentDate": "2026-12-15T16:49:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075366?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15075584,
+      "Title": "[네이버] 랄라 폴딩카트 / 23,900원 / 32,500원",
+      "ViewCount": 1057,
+      "LikeCount": 36,
+      "WroteDate": "2026-12-15T16:48:00",
+      "GetUrl": "https://m.brand.naver.com/lalla/products/4939028830",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T17:09:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075584?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
