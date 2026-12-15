@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 17:09:56",
+  "created_date": "2026-12-15 17:19:59",
   "list": [
-    {
-      "No": 15073829,
-      "Title": "[네이버] 프롭스 22.5w 10000mAh / 12,900원",
-      "ViewCount": 760,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-14T22:04:00",
-      "GetUrl": "https://naver.me/GwfidafR",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:25:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073829?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073892,
       "Title": "[쿠팡] 크리스마스 비즈 체인 트리장식 다용도 데코, 실버 / 5m / 610원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T17:09:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075584?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075613,
+      "Title": "[기타] 재고조회 안되는 핫딜",
+      "ViewCount": 1649,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-15T17:00:00",
+      "GetUrl": "https://emart.kr/1jbYa",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T17:19:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075613?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
