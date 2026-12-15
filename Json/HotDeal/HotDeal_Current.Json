@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 12:00:02",
+  "created_date": "2026-12-15 12:00:06",
   "list": [
-    {
-      "No": 15073087,
-      "Title": "[기타] 맘스터치 싸이버거 + 불고기버거 / 6,900원",
-      "ViewCount": 1136,
-      "LikeCount": 33,
-      "WroteDate": "2026-12-14T15:56:00",
-      "GetUrl": "https://momstouch.co.kr/m/home.php",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T16:05:41",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073087?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073124,
       "Title": "[지마켓] 비비고 사골곰탕 / 500g / 18개 / 15,500원 / 히든쿠폰필요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T12:00:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074923?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074903,
+      "Title": "[기타] 투썸 스초생 100원딜 응모 (체크카드 전용)",
+      "ViewCount": 597,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-15T11:50:00",
+      "GetUrl": "https://mkbpay.kbcard.com/CMCCOB1?screenId=kbp_life_003&moveUrl=/CMCPDB1?lfspShpnPdSno=100000005879560&lfspShpnCgrySno=\r\nhttps://mkbpay.kbcard.com/CMCCOB1?screenId=kbp_life_003&#38;moveUrl=/CMCPDB1?lfspShpnPdSno=100000005879560&#38;lfspShpnCgrySno=",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T12:00:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074903?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
