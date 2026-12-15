@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 15:59:54",
+  "created_date": "2026-12-15 16:09:55",
   "list": [
-    {
-      "No": 15073632,
-      "Title": "[쿠팡] 유해물질없는 빅사이즈 수면양말 / 3개 / 5,900원",
-      "ViewCount": 653,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-14T20:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9732669915&itemId=29125125419&vendorItemId=96049321342&traceid=V0-153-35dbccf358cfcb5c&requestid=20261214202605994203142896&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T21:05:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073632?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073603,
       "Title": "[쿠팡] 프로티원 곡물맛 / 4통 / 68,860원 / (통당 17,215원)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T15:59:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075136?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15075476,
+      "Title": "[지마켓] 엄마 라인 클래식 라인드 클로그 / 27,280원",
+      "ViewCount": 654,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-15T15:57:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4871892147",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4871892147",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T16:09:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075476?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
