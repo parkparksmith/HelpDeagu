@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 11:10:02",
+  "created_date": "2026-12-15 11:20:03",
   "list": [
-    {
-      "No": 15072576,
-      "Title": "[쿠팡] 닥터지 레드 블레미쉬 오일 컨트롤 페이퍼 / 70매입 / 2개 / 4000원",
-      "ViewCount": 690,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T12:30:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=2156485851&itemId=19167892996&vendorItemId=86286194726&traceid=V0-153-7aa1403434efa829&requestid=20261214123553671303992714&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T15:25:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072576?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15072987,
       "Title": "[지마켓] 키즈 크록스 / 유배 175~ / 16950원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T11:10:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074760?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074793,
+      "Title": "[네이버] 고등어밥상 네이버라벨 / 330g (3미) / 8,800원",
+      "ViewCount": 712,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-15T11:13:00",
+      "GetUrl": "https://naver.me/GYD1aTW1",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T11:20:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074793?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
