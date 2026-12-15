@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 17:40:01",
+  "created_date": "2026-12-15 17:59:55",
   "list": [
-    {
-      "No": 15073875,
-      "Title": "[11번가] 던킨 스누피 바바리안+스누피초코(S) / 6300원 / 무배",
-      "ViewCount": 747,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-14T22:23:00",
-      "GetUrl": "http://www.11st.co.kr/products/9818241419/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9818241419%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T22:45:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073875?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073871,
       "Title": "[쿠팡] 오리엔탈무드 골드 하트 메탈 트레이 / 1230원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T17:40:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075674?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15075640,
+      "Title": "[네이버] 헥사카매트 운전석+보조석+뒷좌석 / 69,900원",
+      "ViewCount": 647,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-15T17:12:00",
+      "GetUrl": "https://naver.me/xdMyNGVl",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T17:59:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075640?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
