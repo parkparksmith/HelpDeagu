@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 11:00:03",
+  "created_date": "2026-12-15 11:09:56",
   "list": [
-    {
-      "No": 15072741,
-      "Title": "[쿠팡] 트리오 베이킹소다 주방세제 퓨어담은향 / 1.2L / 1920원",
-      "ViewCount": 664,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-14T13:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8333660781&itemId=24061975770&vendorItemId=91081846894&traceid=V0-153-73e953ecd48e9261&requestid=20261214134551494303996198&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-14T15:05:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15072741?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15072923,
       "Title": "[쿠팡] 리츠 샌드위치 크래커 치즈 / 96g 6개 / 6030원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T11:00:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074735?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074693,
+      "Title": "[쿠팡] m 2xl 가능 티셔츠 / 5640원",
+      "ViewCount": 1103,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-15T10:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/juuwiYNCHQ",
+      "SentDate": "2026-12-15T11:09:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074693?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
