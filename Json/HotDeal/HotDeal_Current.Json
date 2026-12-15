@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-15 12:29:55",
+  "created_date": "2026-12-15 12:29:57",
   "list": [
-    {
-      "No": 15073282,
-      "Title": "[지마켓] 명장 김치찌개김치찜 / 10개 / 18360원",
-      "ViewCount": 441,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-14T17:06:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3912444095",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3912444095",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-14T17:15:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15073282?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15073254,
       "Title": "[기타] 윈터분패세 카드지갑 5만원부터",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-15T12:29:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074845?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15074792,
+      "Title": "[네이버] 김정문 알로에 하이드라 토너&에멀젼 / 20ml + 1매 / 2,500원 무배",
+      "ViewCount": 461,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-15T11:12:00",
+      "GetUrl": "https://naver.me/5K6Jkmsn\r\nhttps://naver.me/5K6Jkms",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-15T12:29:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074792?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
