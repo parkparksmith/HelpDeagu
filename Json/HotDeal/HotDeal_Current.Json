@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:38:57",
+  "created_date": "2026-12-17 08:48:58",
   "list": [
-    {
-      "No": 15076409,
-      "Title": "쿠팡)가뿐한끼 오뚜기 100% 현미로 지은 부드러운 현미밥 130g 30개 21,340원",
-      "ViewCount": 1837,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-16T00:32:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jv3nXCyPBY",
-      "SentDate": "2026-12-16T09:16:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076409?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076376,
       "Title": "에이블리) 로로샤 아동용 후리스집업 5200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T08:38:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078583?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15078821,
+      "Title": "[기타] 한돈삼겹살 / 1kg / 14,940원",
+      "ViewCount": 951,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-17T08:39:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/event/2026/40thEvent.do?throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=G2203297&pavlnDivCd=05&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=103202301\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=G2203297&#38;pavlnDivCd=05&#38;goodsDispTypeCd=&#38;goodsDispTypeDtlCd=&#38;ctgryCd=103202301",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:48:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078821?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
