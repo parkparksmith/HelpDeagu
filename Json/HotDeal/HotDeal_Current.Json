@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 10:24:21",
+  "created_date": "2026-12-16 10:34:16",
   "list": [
-    {
-      "No": 15074793,
-      "Title": "[네이버] 고등어밥상 네이버라벨 / 330g (3미) / 8,800원",
-      "ViewCount": 712,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-15T11:13:00",
-      "GetUrl": "https://naver.me/GYD1aTW1",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T11:20:03",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074793?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074766,
       "Title": "[카톡선물하기] CGV 싱글세트 (팝콘L 1개 + 탄산M 1개) / 6000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T10:24:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076846?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076752,
+      "Title": "[쿠팡] 곱창밴드 4종 세트 / 4900원",
+      "ViewCount": 741,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-16T09:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jv58KcHVUi",
+      "SentDate": "2026-12-16T10:34:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076752?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
