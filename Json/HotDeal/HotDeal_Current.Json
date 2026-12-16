@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 22:54:15",
+  "created_date": "2026-12-16 23:04:16",
   "list": [
-    {
-      "No": 15075829,
-      "Title": "[동원홈푸드 비셰프] 갈비만두 / 1kg×2개 / 10,900원",
-      "ViewCount": 400,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-15T18:45:00",
-      "GetUrl": "https://naver.me/I5wGd1ug",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T19:19:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075829?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075812,
       "Title": "[쿠팡] 칸쵸 / 196g / 4개 / 6990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jwY7VaIwdE",
       "SentDate": "2026-12-16T22:54:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078404?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078417,
+      "Title": "[쿠팡] 농심 튀김우동 큰사발면 / 111g 32개 / 26260원 / 와우무배",
+      "ViewCount": 1060,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-16T22:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8190963644&itemId=18794518235&vendorItemId=85320457233&traceid=V0-153-f30a2a6d974c8633&requestid=20261216225429345082073836&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-16T23:04:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078417?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
