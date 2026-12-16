@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:30:20",
+  "created_date": "2026-12-17 08:30:25",
   "list": [
-    {
-      "No": 15076011,
-      "Title": "[이마트] 려 함빛/청아 샴푸기획 / 480ml+112ml / 4000원",
-      "ViewCount": 652,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T20:37:00",
-      "GetUrl": "https://emart.kr/1nBub\r\nhttps://emart.kr/1nkjl",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T23:29:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076011?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076312,
       "Title": "[쿠팡] 일본 롯데 SASHA 사샤 초콜릿 / 69g, 69g, 10개 / 26400원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jxEZUpvUei",
       "SentDate": "2026-12-17T08:30:20",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078641?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15078640,
+      "Title": "[쿠팡] 다향 1등급 훈제 오리 슬라이스 / 600g / 2개 / 13,760원",
+      "ViewCount": 1390,
+      "LikeCount": 26,
+      "WroteDate": "2026-12-17T01:56:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jxE0hMWXfg",
+      "SentDate": "2026-12-17T08:30:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078640?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
