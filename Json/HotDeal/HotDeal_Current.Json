@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 22:24:19",
+  "created_date": "2026-12-16 22:54:15",
   "list": [
-    {
-      "No": 15075860,
-      "Title": "[네이버] 네멤 크리스마스 블록 리본 트리 오르골 / 683pcs / 7,210원",
-      "ViewCount": 120,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-15T19:08:00",
-      "GetUrl": "https://m.brand.naver.com/modernhouse/products/13807658617",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T19:10:02",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075860?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075829,
       "Title": "[동원홈푸드 비셰프] 갈비만두 / 1kg×2개 / 10,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T22:24:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078376?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078404,
+      "Title": "[쿠팡] 손목 고무장갑 / 5개 / 4870원",
+      "ViewCount": 549,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-16T22:42:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jwY7VaIwdE",
+      "SentDate": "2026-12-16T22:54:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078404?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
