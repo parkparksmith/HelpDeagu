@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 23:04:16",
+  "created_date": "2026-12-16 23:04:18",
   "list": [
-    {
-      "No": 15075812,
-      "Title": "[쿠팡] 칸쵸 / 196g / 4개 / 6990원",
-      "ViewCount": 895,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-15T18:37:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9355738365&itemId=29534653818&vendorItemId=84994376310&traceid=V0-153-72f187e4082ccc75&requestid=20261215184009938130043810&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-15T19:19:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075812?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075841,
       "Title": "[쿠팡] 에이지투웨니스 비타민씨 스킨케어 톤업 베이스 SPF50+ PA++++ / 30ml, 2개 / 11180원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8190963644&itemId=18794518235&vendorItemId=85320457233&traceid=V0-153-f30a2a6d974c8633&requestid=20261216225429345082073836&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-16T23:04:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078417?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078394,
+      "Title": "[지마켓] 카레여왕(즉석) 구운마늘양파5개+비프5개 / 5개+5개 / 12,510원 / 10% 결제할인",
+      "ViewCount": 605,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-16T22:35:00",
+      "GetUrl": "https://link.gmarket.co.kr/T8fZgWpT6",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FT8fZgWpT6",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T23:04:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078394?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
