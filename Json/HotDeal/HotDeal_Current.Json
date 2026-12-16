@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 20:54:17",
+  "created_date": "2026-12-16 21:04:15",
   "list": [
-    {
-      "No": 15075569,
-      "Title": "[기타] 마니커에프엔지 크런치팝 / 320g 3봉 / 9810원 / 품절",
-      "ViewCount": 1265,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-15T16:39:00",
-      "GetUrl": "https://naver.me/F05yVtOQ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T16:49:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075569?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075366,
       "Title": "[쿠팡] 닥터지 블랙 스네일 콜라겐 투 미스트 세럼 / 100ml / 2개 2세트 / 25500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8248049594&itemId=24387609393&vendorItemId=91402616624&traceid=V0-153-ff3c3bef4143bc56&requestid=20261216193430601094345310&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-16T20:54:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078113?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078220,
+      "Title": "[쿠팡] 미떼 핫초코 오리지날 / 30g×10개입×2개 / 7,120원 / (쿠폰적용시)",
+      "ViewCount": 585,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-16T20:44:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7092292932&itemId=18171520045&vendorItemId=85320868295&traceid=V0-153-8787f33fb74a0228&requestid=20261216205431562108157117&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-16T21:04:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078220?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
