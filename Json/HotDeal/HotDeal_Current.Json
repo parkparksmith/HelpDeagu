@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 09:44:17",
+  "created_date": "2026-12-16 09:54:17",
   "list": [
-    {
-      "No": 15074594,
-      "Title": "[기타] 스카비올 글로우 랩 겔 마스크 / 2매 / 3천원 / 포토리뷰시 0원",
-      "ViewCount": 386,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-15T10:12:00",
-      "GetUrl": "https://naver.me/5LQOLZVj",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T10:49:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074594?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15074701,
       "Title": "[쿠팡] 다용도 똑딱 파우치 / 3개 / 5900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T09:44:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076667?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076602,
+      "Title": "[기타] 일리 클래식 로스트 드립백 미디움 / 5입 / 3000원",
+      "ViewCount": 728,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-16T08:46:00",
+      "GetUrl": "https://emart.kr/1lJ2s",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T09:54:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076602?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
