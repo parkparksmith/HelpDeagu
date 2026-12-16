@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:30:44",
+  "created_date": "2026-12-17 08:30:48",
   "list": [
-    {
-      "No": 15076541,
-      "Title": "[쿠팡] 바닐라코 클렌징밤 180m 2개 + 트래블 키트 16p 48ml × 3세트 / 30620원",
-      "ViewCount": 1290,
-      "LikeCount": 20,
-      "WroteDate": "2026-12-16T07:56:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8869283317&itemId=25873030821&vendorItemId=92859144081&traceid=V0-153-85e5fb460948afa9&requestid=20261216091500698274520279&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T09:15:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076541?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076504,
       "Title": "[쿠팡] 폰즈 브라이트 클렌징폼 150ml 2개 / 5,090원(농카)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T08:30:43",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078621?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15078616,
+      "Title": "[기타] 북앤라이프 5만원권 / 5만원권 / 46,350원",
+      "ViewCount": 695,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-17T01:04:00",
+      "GetUrl": "https://naver.me/5Jqbwbp2",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:30:48",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078616?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
