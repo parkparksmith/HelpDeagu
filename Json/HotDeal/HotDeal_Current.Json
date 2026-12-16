@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 12:24:22",
+  "created_date": "2026-12-16 12:34:26",
   "list": [
-    {
-      "No": 15075086,
-      "Title": "[기타] 오레오 화이트크림 / 1kg 1개 / 8,460원 / 네멤무배",
-      "ViewCount": 1110,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-15T13:18:00",
-      "GetUrl": "https://naver.me/F4WqreWl\r\nhttps://naver.me/GdTtU1By",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T13:29:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075086?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075085,
       "Title": "[기타] 숏다리 다리 파지 / 12000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T12:24:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077194?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15077207,
+      "Title": "[지마켓] 동원 인포켓치즈 오리지널 / 200g / 3개 / 15,980원",
+      "ViewCount": 557,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-16T12:19:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4498694608",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4498694608",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T12:34:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077207?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
