@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 21:34:15",
+  "created_date": "2026-12-16 21:34:19",
   "list": [
-    {
-      "No": 15075443,
-      "Title": "[네이버] 가베가족 넘버블럭스 히어로세트 / 143,220원 / 홀리데이쿠폰적용시",
-      "ViewCount": 729,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T15:43:00",
-      "GetUrl": "https://naver.me/GsBNV7Ca\r\nhttps://naver.me/5bC9i9ur",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T17:59:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075443?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15075749,
       "Title": "[11번가] 남의편 기모 골덴 밴딩 팬츠 3종 / 36080원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T21:34:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078275?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078295,
+      "Title": "[지마켓] 스타배송 삼양 삼양라면 / 20입(5입x4개) / 9,900원",
+      "ViewCount": 72,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-16T21:31:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1597993547",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1597993547",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T21:34:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078295?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
