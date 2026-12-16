@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 00:34:17",
+  "created_date": "2026-12-17 00:34:20",
   "list": [
-    {
-      "No": 15075965,
-      "Title": "[지마켓] 팝 행어스 캔디 / 840g / 5960원",
-      "ViewCount": 678,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-15T20:09:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4921775331",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4921775331",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T20:29:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075965?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076021,
       "Title": "[지마켓] 메가커피 엠지씨네 컵어묵탕 20% / 2,640원 / !",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T00:34:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078559?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078578,
+      "Title": "[기타] 푸디버디 하양라면 / 80g / 12개 / 4000원 / 100원",
+      "ViewCount": 142,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-17T00:31:00",
+      "GetUrl": "https://naver.me/5CCtcYYR",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T00:34:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078578?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
