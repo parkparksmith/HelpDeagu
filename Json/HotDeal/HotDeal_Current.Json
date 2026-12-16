@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:29:23",
+  "created_date": "2026-12-17 08:29:33",
   "list": [
-    {
-      "No": 15076128,
-      "Title": "[지마켓] 엄마네한우 한돈 목살 / 500g+500g / 15,150원",
-      "ViewCount": 511,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-15T21:39:00",
-      "GetUrl": "https://mitem.gmarket.co.kr/Item?goodscode=4680528955",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fmitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4680528955",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T22:09:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076128?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076112,
       "Title": "[기타] 트레이더스 의정부점)(유압식) 높이조절 사이드테이블 / 39800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T08:29:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078779?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078775,
+      "Title": "[이마트] 베베숲 핸드워시 클린 솝 / 250ml / 1,000원 (재고점바점)",
+      "ViewCount": 677,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T08:07:00",
+      "GetUrl": "https://emart.kr/1nVtJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:29:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078775?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
