@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:31:06",
+  "created_date": "2026-12-17 08:31:10",
   "list": [
-    {
-      "No": 15076481,
-      "Title": "[쿠팡] 바겐슈타이거 스텐 행 레이들 홀더 / 5,930원",
-      "ViewCount": 5483,
-      "LikeCount": 31,
-      "WroteDate": "2026-12-16T06:13:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jv3kG2gTeL",
-      "SentDate": "2026-12-16T09:15:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076481?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076474,
       "Title": "[쿠팡] 서울우유 1급A우유, 2.3L, 2개 / 7,990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7788250442&itemId=21064630047&vendorItemId=85072687587&traceid=V0-153-e9b5387695ed8555&requestid=20261217083107023131876356&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-17T08:31:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078584?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15078582,
+      "Title": "[네이버] 쏭레브 광채 톤업크림 / 3개 / 26,600원",
+      "ViewCount": 710,
+      "LikeCount": 24,
+      "WroteDate": "2026-12-17T00:36:00",
+      "GetUrl": "https://naver.me/FhuewLge",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:31:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078582?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
