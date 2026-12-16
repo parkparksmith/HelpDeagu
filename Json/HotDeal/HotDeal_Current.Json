@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 15:24:18",
+  "created_date": "2026-12-16 15:24:20",
   "list": [
-    {
-      "No": 15075295,
-      "Title": "[기타] 지플리시 (남편옷) 티셔츠, 아우터, 셔츠, 니트, 바지 / 15,000부터",
-      "ViewCount": 691,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T14:44:00",
-      "GetUrl": "https://zplish.com/product/list.html?cate_no=130",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T15:19:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075295?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075302,
       "Title": "[기타] 플레이모빌 xxl 산타 / 87,920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T15:24:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077607?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15077605,
+      "Title": "[쿠팡] 어퓨 과즙팡 틴트 BE01 무심결에무화과 / 3.5g x 1개 / 3310원 / 와우무배",
+      "ViewCount": 639,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-16T15:08:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6627270840&itemId=15093621421&vendorItemId=3945516842&traceid=V0-153-ec01db590991deeb&requestid=20261216151438404132696000&token=31850C%7CGM&pt=0&slot=2",
+      "SentDate": "2026-12-16T15:24:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077605?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
