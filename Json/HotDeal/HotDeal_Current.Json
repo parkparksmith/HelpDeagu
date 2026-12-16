@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 00:24:20",
+  "created_date": "2026-12-17 00:34:17",
   "list": [
-    {
-      "No": 15075711,
-      "Title": "[쿠팡] 일회용밴드 일반형 / 12개입 72 x 18 mm 8개 / 2440원",
-      "ViewCount": 864,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-15T17:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/juZbwAvaiy",
-      "SentDate": "2026-12-15T20:29:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075711?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15075965,
       "Title": "[지마켓] 팝 행어스 캔디 / 840g / 5960원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T00:24:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078552?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078559,
+      "Title": "[기타] 동원 통그릴 비엔나 / 1kg, 2개 / 15920원 / 무배",
+      "ViewCount": 460,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-17T00:19:00",
+      "GetUrl": "https://naver.me/5FDukhAv\r\nhttps://naver.me/F6QKueeq",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T00:34:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078559?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
