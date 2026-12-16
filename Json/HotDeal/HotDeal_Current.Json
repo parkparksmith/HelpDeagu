@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:30:25",
+  "created_date": "2026-12-17 08:30:29",
   "list": [
-    {
-      "No": 15076312,
-      "Title": "[쿠팡] 일본 롯데 SASHA 사샤 초콜릿 / 69g, 69g, 10개 / 26400원 / 와우무배",
-      "ViewCount": 740,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-15T23:25:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6384624706&itemId=25530786765&vendorItemId=91498104932&traceid=V0-153-5f619528c6c7f7df&requestid=20261215233007338124142218&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-15T23:39:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076312?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076304,
       "Title": "[쿠팡] 벨킨 쉐어포스 아이폰 17프로 마그네틱 케이스 / 5210원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jxE0hMWXfg",
       "SentDate": "2026-12-17T08:30:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078640?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15078631,
+      "Title": "[지마켓] 폰타나 수프 7종 / 5+5개 골라담기+증정 / 13,120원",
+      "ViewCount": 930,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-17T01:33:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4589793611",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4589793611",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:30:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078631?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
