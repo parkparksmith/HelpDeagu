@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-16 11:14:18",
+  "created_date": "2026-12-16 11:14:20",
   "list": [
-    {
-      "No": 15074953,
-      "Title": "[네이버] 가시제거연구소 고등어 / 28,750원 / 무배 멤버쉽쿠폰가",
-      "ViewCount": 430,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-15T12:13:00",
-      "GetUrl": "https://naver.me/IGsXVbOt",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T12:20:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074953?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15074845,
-      "Title": "[지마켓] 또봇 코드나인+사은품 / 76,420원 / 무배 핫딜이에요!!",
-      "ViewCount": 669,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T11:26:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4907951463",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907951463",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T12:29:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074845?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074792,
       "Title": "[네이버] 김정문 알로에 하이드라 토너&에멀젼 / 20ml + 1매 / 2,500원 무배",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T11:14:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076999?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076996,
+      "Title": "[네이버] 컬리n마트) 수제 돼지갈비 맛 양념 왕구이 / 1kg / 2개 / 16,800원",
+      "ViewCount": 998,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-16T11:02:00",
+      "GetUrl": "https://naver.me/FridPTUS",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T11:14:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076996?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076975,
+      "Title": "[쿠팡] 마이멜로디 산리오 하트 장우산 / 7,000원",
+      "ViewCount": 891,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-16T10:57:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6761459075&itemId=15846766660&vendorItemId=83057613497&traceid=V0-153-e1d75d6678a905c0&requestid=20261216110503663197651933&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-16T11:14:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076975?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
