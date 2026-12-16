@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 14:44:15",
+  "created_date": "2026-12-16 15:04:15",
   "list": [
-    {
-      "No": 15075223,
-      "Title": "[네이버] SH-RD 두피헤어케어 체험딜 / 3900원 / 무배",
-      "ViewCount": 727,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-15T14:10:00",
-      "GetUrl": "https://naver.me/FIc5oUGI",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T14:29:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075223?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075258,
       "Title": "[지마켓] 어른 글리터 라인드 크록스 / 25840",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T14:44:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077448?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15077563,
+      "Title": "[지마켓] 재미있는 읽기책 추천해달라셔서…<쌍둥이 탐정 똥똥구리 1-9권> / 82,250원 / 무배",
+      "ViewCount": 708,
+      "LikeCount": 48,
+      "WroteDate": "2026-12-16T14:53:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4935995237",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4935995237",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T15:04:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077563?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
