@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 10:14:15",
+  "created_date": "2026-12-16 10:24:17",
   "list": [
-    {
-      "No": 15074676,
-      "Title": "[쿠팡] 화장품 파우치 / 5000원",
-      "ViewCount": 679,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T10:36:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/juuwjUZom4",
-      "SentDate": "2026-12-15T11:09:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074676?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15074760,
       "Title": "[산지도매센타] 구운계란 대란 / 60구 / 11,920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jv58KVJiqO",
       "SentDate": "2026-12-16T10:14:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076740?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076771,
+      "Title": "[쿠팡] 프린트 반팔 티셔츠 / 5900원",
+      "ViewCount": 860,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-16T09:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jv58JCWtwa",
+      "SentDate": "2026-12-16T10:24:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076771?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
