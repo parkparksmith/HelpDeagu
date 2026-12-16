@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 14:34:16",
+  "created_date": "2026-12-16 14:44:15",
   "list": [
-    {
-      "No": 15075062,
-      "Title": "[기타] 브라운베어 에어벌룬 장식 / 9,980원",
-      "ViewCount": 800,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-15T13:09:00",
-      "GetUrl": "https://emart.kr/1nIfD",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T14:09:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15075062?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075223,
       "Title": "[네이버] SH-RD 두피헤어케어 체험딜 / 3900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jwlP2zE2Jo",
       "SentDate": "2026-12-16T14:34:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077348?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15077448,
+      "Title": "[지마켓] 템포 탐폰 슈퍼 60매 + 레귤러 60매 / 120매 / 33,780원",
+      "ViewCount": 281,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-16T14:03:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/4878129442",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4878129442",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T14:44:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077448?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
