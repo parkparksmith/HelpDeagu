@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 10:24:17",
+  "created_date": "2026-12-16 10:24:21",
   "list": [
-    {
-      "No": 15074760,
-      "Title": "[산지도매센타] 구운계란 대란 / 60구 / 11,920원",
-      "ViewCount": 624,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-15T11:00:00",
-      "GetUrl": "https://naver.me/Fz8ghYmW",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T11:10:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074760?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074793,
       "Title": "[네이버] 고등어밥상 네이버라벨 / 330g (3미) / 8,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jv58JCWtwa",
       "SentDate": "2026-12-16T10:24:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076771?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076846,
+      "Title": "[기타] 요기요 랜덤 할인쿠폰 / 1천원 주의",
+      "ViewCount": 680,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-16T10:15:00",
+      "GetUrl": "https://ws.yogiyo.co.kr/y0i44aj",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T10:24:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076846?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
