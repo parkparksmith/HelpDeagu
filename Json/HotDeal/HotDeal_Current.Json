@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 09:54:17",
+  "created_date": "2026-12-16 09:54:26",
   "list": [
-    {
-      "No": 15074701,
-      "Title": "[쿠팡] 다용도 똑딱 파우치 / 3개 / 5900원",
-      "ViewCount": 1212,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-15T10:41:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/juvdsbuIai",
-      "SentDate": "2026-12-15T10:59:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074701?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074592,
       "Title": "[기타] 프링글스 오리지날 110g외 10종 3+3+3 골라담기 / 11,820원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T09:54:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076602?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15076753,
+      "Title": "[쿠팡] 크리스마스 키링 블라인드팩 / 20개 / 7,900원",
+      "ViewCount": 595,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-16T09:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9845356964&itemId=29491340076&vendorItemId=96399132036&traceid=V0-153-4055ca1727be8a3d&requestid=20261216095426635268963492&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-16T09:54:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076753?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
