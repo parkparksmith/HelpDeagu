@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 09:34:23",
+  "created_date": "2026-12-16 09:44:17",
   "list": [
-    {
-      "No": 15074645,
-      "Title": "[쿠팡] 남아용 런닝 5p / 8560원",
-      "ViewCount": 472,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-15T10:26:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jutN5CaV3s",
-      "SentDate": "2026-12-15T10:49:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074645?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074594,
       "Title": "[기타] 스카비올 글로우 랩 겔 마스크 / 2매 / 3천원 / 포토리뷰시 0원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T09:34:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076685?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076667,
+      "Title": "지마켓)신대장떡볶이 230g×10팩 10,660원",
+      "ViewCount": 763,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-16T09:14:00",
+      "GetUrl": "https://mitem.gmarket.co.kr/Item?goodscode=3458193532",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fmitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3458193532",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T09:44:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076667?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
