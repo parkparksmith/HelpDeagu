@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 11:04:16",
+  "created_date": "2026-12-16 11:04:17",
   "list": [
-    {
-      "No": 15074903,
-      "Title": "[기타] 투썸 스초생 100원딜 응모 (체크카드 전용)",
-      "ViewCount": 597,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-15T11:50:00",
-      "GetUrl": "https://mkbpay.kbcard.com/CMCCOB1?screenId=kbp_life_003&moveUrl=/CMCPDB1?lfspShpnPdSno=100000005879560&lfspShpnCgrySno=\r\nhttps://mkbpay.kbcard.com/CMCCOB1?screenId=kbp_life_003&#38;moveUrl=/CMCPDB1?lfspShpnPdSno=100000005879560&#38;lfspShpnCgrySno=",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T12:00:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074903?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074747,
       "Title": "[쿠팡] 메디필 멜라논 엑스 크림 / 30ml / 3개 / 15,350원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T11:04:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076935?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15076869,
+      "Title": "[지마켓] 에스트라 에이시카 마스크팩 / 2매 / 3000원 / 무배",
+      "ViewCount": 581,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-16T10:21:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4909823750",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4909823750",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T11:04:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076869?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
