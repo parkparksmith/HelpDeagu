@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 09:17:11",
+  "created_date": "2026-12-16 09:34:23",
   "list": [
-    {
-      "No": 15074659,
-      "Title": "[쿠팡] 실켓 기본 티셔츠 / 3900원",
-      "ViewCount": 912,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-15T10:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jutN3Otr7Q",
-      "SentDate": "2026-12-15T10:49:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074659?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074645,
       "Title": "[쿠팡] 남아용 런닝 5p / 8560원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T09:17:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076364?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15076685,
+      "Title": "[기타] 삼육두유 검은콩칼슘 파우치 / 190ml / 60팩 / 8,280원",
+      "ViewCount": 1245,
+      "LikeCount": 37,
+      "WroteDate": "2026-12-16T09:24:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4907272455",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907272455",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T09:34:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076685?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
