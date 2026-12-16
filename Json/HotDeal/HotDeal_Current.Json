@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 11:24:24",
+  "created_date": "2026-12-16 11:34:16",
   "list": [
-    {
-      "No": 15074990,
-      "Title": "[지마켓] 크록스 토들러 산타 크록스 / 17940유배",
-      "ViewCount": 366,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-15T12:27:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4937958538",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4937958538",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T12:30:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074990?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074948,
       "Title": "[쿠팡] 오리온 초코송이 / 50g 12개 / 8,320원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T11:24:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077050?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15077052,
+      "Title": "[쿠팡] 르크루제 머그 / 400ml / 2개 / 29,350원",
+      "ViewCount": 1062,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-16T11:17:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jwcyrdH06C",
+      "SentDate": "2026-12-16T11:34:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077052?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
