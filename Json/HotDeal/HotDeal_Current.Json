@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 11:44:16",
+  "created_date": "2026-12-16 11:44:24",
   "list": [
-    {
-      "No": 15074997,
-      "Title": "[지마켓] 클래식 라인드 토들러 크록스 / 17910유배",
-      "ViewCount": 560,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-15T12:31:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4927954603",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4927954603",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T12:40:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074997?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15075011,
       "Title": "[기타] 생수 / 2L 24병 / 8,900원 /",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T11:44:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076953?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15077095,
+      "Title": "[네이버] 푸드페스타 쿠폰 받으세요 /  /  /",
+      "ViewCount": 1003,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-16T11:36:00",
+      "GetUrl": "https://naver.me/5c8cZ7vc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T11:44:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077095?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
