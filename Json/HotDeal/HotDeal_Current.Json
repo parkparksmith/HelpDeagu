@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 09:15:40",
+  "created_date": "2026-12-16 09:15:53",
   "list": [
-    {
-      "No": 15074503,
-      "Title": "[네이버] 스킨푸드 전 제품 균일가 / 8800원 / (2만이상무배)",
-      "ViewCount": 697,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-15T09:45:00",
-      "GetUrl": "https://naver.me/xwo18tkN",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-15T10:09:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074503?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15074579,
       "Title": "[기타] 알부자집 무항생제 계란 대란 / 60구 / 10,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jv3kG2gTeL",
       "SentDate": "2026-12-16T09:15:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076481?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15076474,
+      "Title": "[쿠팡] 서울우유 1급A우유, 2.3L, 2개 / 7,990원",
+      "ViewCount": 2668,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-16T04:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=130180913&itemId=17471737158&vendorItemId=84639394953&traceid=V0-153-002ede55d7ff1171&requestid=20261216091553457020033050&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-16T09:15:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076474?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
