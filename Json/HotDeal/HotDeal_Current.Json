@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 08:38:56",
+  "created_date": "2026-12-17 08:38:57",
   "list": [
-    {
-      "No": 15076451,
-      "Title": "쿠팡)크리넥스 3겹 울트라클린 화이트 25m 24개입 2개 19,810원",
-      "ViewCount": 1361,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-16T01:16:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=34846576&itemId=20472597877&vendorItemId=87551844235&traceid=V0-153-29af39e5ca0e9d09&requestid=20261216091607334153228172&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T09:16:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076451?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076409,
       "Title": "쿠팡)가뿐한끼 오뚜기 100% 현미로 지은 부드러운 현미밥 130g 30개 21,340원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T08:38:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078800?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078583,
+      "Title": "[기타] 동원공식샵 동원 미네마인 스파클링 고밀도 강탄산수 / 500ml 40개 / 12,720원 / 무배",
+      "ViewCount": 588,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T00:37:00",
+      "GetUrl": "https://naver.me/G9UN3FP8\r\nhttps://naver.me/50BrkLrn",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T08:38:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078583?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
