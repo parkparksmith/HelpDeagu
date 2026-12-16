@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-16 11:04:17",
+  "created_date": "2026-12-16 11:14:18",
   "list": [
-    {
-      "No": 15074747,
-      "Title": "[쿠팡] 메디필 멜라논 엑스 크림 / 30ml / 3개 / 15,350원",
-      "ViewCount": 428,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-15T10:56:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7694655931&itemId=20585501560&vendorItemId=3458241306&traceid=V0-153-895ec2653ca4ca9a&requestid=20261215110058287284562206&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-15T12:19:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15074747?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15074953,
       "Title": "[네이버] 가시제거연구소 고등어 / 28,750원 / 무배 멤버쉽쿠폰가",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-16T11:04:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076869?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15076999,
+      "Title": "[기타] 센소다인)오리지날 플러스 민감성 치약 / 100g / 6개 / 15,900원",
+      "ViewCount": 726,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-16T11:03:00",
+      "GetUrl": "https://naver.me/xONXjkka",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-16T11:14:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076999?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
