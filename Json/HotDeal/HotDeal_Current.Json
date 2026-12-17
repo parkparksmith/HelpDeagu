@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 10:59:02",
+  "created_date": "2026-12-17 11:08:56",
   "list": [
-    {
-      "No": 15076935,
-      "Title": "[롯데웰푸드] 칸쵰호빵 딘팥 야채 초코 / 4입×3봉 / 10,320원",
-      "ViewCount": 583,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-16T10:42:00",
-      "GetUrl": "https://naver.me/FQur15aD",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T11:04:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076935?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076869,
       "Title": "[지마켓] 에스트라 에이시카 마스크팩 / 2매 / 3000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T10:59:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079183?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078901,
+      "Title": "[쿠팡] 넘버블럭스 미니 피규어 / 33,000원",
+      "ViewCount": 877,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-17T09:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9727847258&itemId=29110663577&vendorItemId=96045572649&traceid=V0-153-83bfbd384724e03d&requestid=20261217092907983101754123&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T11:08:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078901?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
