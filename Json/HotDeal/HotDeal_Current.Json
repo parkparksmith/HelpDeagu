@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 11:49:00",
+  "created_date": "2026-12-17 11:58:53",
   "list": [
-    {
-      "No": 15077007,
-      "Title": "[지마켓] 연육80퍼 팔공어묵 꼬치 / 40개 / 11,840원",
-      "ViewCount": 518,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-16T11:04:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4614917114",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4614917114",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T11:24:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077007?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077050,
       "Title": "[네이버] 레고 산타 / 57,330원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T11:48:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079331?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079302,
+      "Title": "[쿠팡] 도블 캠핑 보드게임 / 6,200원",
+      "ViewCount": 996,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-17T11:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7680011941&itemId=19811569535&vendorItemId=87039125757&traceid=V0-153-f6638cb0bb5cea94&requestid=20261217113926144018496017&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T11:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079302?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
