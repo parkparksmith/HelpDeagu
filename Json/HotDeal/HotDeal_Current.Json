@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 18:59:01",
+  "created_date": "2026-12-17 19:08:54",
   "list": [
-    {
-      "No": 15078187,
-      "Title": "[쿠팡] 프릴 시크릿 오브 베이킹소다 플러스 상큼한 오렌지향 / 2.5L / 9930원 / 와우무배",
-      "ViewCount": 674,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-16T20:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9720567484&itemId=29152722409&vendorItemId=96075425768&traceid=V0-153-a550097dd33dd6bb&requestid=20261216202421809204917187&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T21:14:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078187?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078138,
       "Title": "[쿠팡] 비플레인 녹두 클렌징 오일 / 145ml / 4개 / 21720원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T18:59:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080228?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080226,
+      "Title": "[쿠팡] 러버메이드 리빌 스프레이 밀대 / 33,000원",
+      "ViewCount": 542,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-17T18:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=21614346&itemId=84356102&vendorItemId=3143587425&traceid=V0-153-23e66ddaf477c646&requestid=20261217182916187131875129&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T19:08:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080226?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
