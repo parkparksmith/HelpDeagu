@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:24",
+  "created_date": "2026-12-18 08:24:29",
   "list": [
-    {
-      "No": 15078590,
-      "Title": "[쿠팡] 큐큣토 주방세제 핑크 그레이프 프루트향 / 220ml 6개 / 10,650원",
-      "ViewCount": 1781,
-      "LikeCount": 29,
-      "WroteDate": "2026-12-17T00:41:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxE2XYTUnl",
-      "SentDate": "2026-12-17T08:31:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078590?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078584,
       "Title": "[쿠팡] 농심 감자면 / 117g 10개 / 8,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:24:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080832?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080824,
+      "Title": "[기타] 진주시장) 알부자집 무항생제 계란 대란 60구 (산란후 며칠지남) / 10,000원",
+      "ViewCount": 1126,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-18T00:50:00",
+      "GetUrl": "https://naver.me/FNtTH6AP",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:24:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080824?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
