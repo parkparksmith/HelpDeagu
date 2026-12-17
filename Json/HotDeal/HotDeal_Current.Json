@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 20:38:53",
+  "created_date": "2026-12-17 20:48:55",
   "list": [
-    {
-      "No": 15078376,
-      "Title": "[네이버] 삼양식품 삼양라면 오리지널 / 120g / 20개 / 9,850원 / 적립700원",
-      "ViewCount": 83,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-16T22:22:00",
-      "GetUrl": "https://naver.me/GntwfD6a",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T22:24:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078376?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078404,
       "Title": "[쿠팡] 손목 고무장갑 / 5개 / 4870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jysdRYxczI",
       "SentDate": "2026-12-17T20:38:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080359?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080432,
+      "Title": "[기타] 제주 삼다수 블루 / 2L 12입 / 9760원 / 무배",
+      "ViewCount": 584,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T20:34:00",
+      "GetUrl": "https://naver.me/58qnoaUm",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T20:48:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080432?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
