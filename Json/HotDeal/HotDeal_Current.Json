@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 11:38:52",
+  "created_date": "2026-12-17 11:38:57",
   "list": [
-    {
-      "No": 15076996,
-      "Title": "[네이버] 컬리n마트) 수제 돼지갈비 맛 양념 왕구이 / 1kg / 2개 / 16,800원",
-      "ViewCount": 998,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-16T11:02:00",
-      "GetUrl": "https://naver.me/FridPTUS",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T11:14:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076996?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076975,
       "Title": "[쿠팡] 마이멜로디 산리오 하트 장우산 / 7,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T11:38:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079179?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15079299,
+      "Title": "[기타] g마켓 공지채널 오픈 (중복가능한 10%할인쿠폰, 2만이상 구매시 최대 5천원)",
+      "ViewCount": 550,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-17T11:31:00",
+      "GetUrl": "https://rpp.gmarket.co.kr/?exhib=250190\r\nhttps://gmarket.co.kr/?exhib=250190\r\nhttps://www.instagram.com/gmarket_official\r\nhttps://forms.gle/bJnugG6JSDiSWGSt8\r\nhttps://www.instagram.com",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Frpp.gmarket.co.kr%2F%3Fexhib%3D250190",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T11:38:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079299?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
