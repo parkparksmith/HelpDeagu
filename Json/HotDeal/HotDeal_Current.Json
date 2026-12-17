@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 17:38:54",
+  "created_date": "2026-12-17 18:08:59",
   "list": [
-    {
-      "No": 15078120,
-      "Title": "[쿠팡] 르크루제 미니 애플 디쉬 / 27670원",
-      "ViewCount": 775,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-16T19:37:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7241245076&itemId=18399194439&vendorItemId=85542032786&traceid=V0-153-99d9455b1eef12b6&requestid=20261216194439985313194476&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T19:54:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078120?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078113,
       "Title": "[쿠팡] 브랜든 이불압축파우치 / XXL2개 / 55,080원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jygMB7dZJc",
       "SentDate": "2026-12-17T17:38:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080087?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080168,
+      "Title": "[기타] 트레이더스 오프) 뉴케어 프리미엄 기프트 셀렉션 / 5980원!!",
+      "ViewCount": 495,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T17:59:00",
+      "GetUrl": "https://emart.kr/1l1mm",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T18:08:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080168?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
