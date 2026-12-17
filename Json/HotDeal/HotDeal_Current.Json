@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:25:00",
+  "created_date": "2026-12-18 08:25:05",
   "list": [
-    {
-      "No": 15078581,
-      "Title": "[쿠팡] 롯데웰푸드 빈츠 프리미어 황치즈 치플레 / 102g 3개 / 4,900원",
-      "ViewCount": 1971,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-17T00:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxE3UHY8Bg",
-      "SentDate": "2026-12-17T08:31:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078581?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078800,
       "Title": "[이마트] 심플 기본트리 / 150cm / 3,560원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:25:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080773?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15080772,
+      "Title": "[우체국] 애플진 경북직송 부사 세척사과 2kg (9-13과) / 7960원 무배",
+      "ViewCount": 2210,
+      "LikeCount": 91,
+      "WroteDate": "2026-12-18T00:02:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/event/2026/40thEvent.do?throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/display/retrieveTemplateView.do?templNo=100014&throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1059978&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025399&ctgryCd=101202301\r\nhttps://mall.epost.go.kr/mo/display/retrieveTemplateView.do?templNo=100014&#38;throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1059978&#38;pavlnDivCd=02&#38;goodsDispTypeCd=03&#38;goodsDispTypeDtlCd=10025399&#38;ctgryCd=101202301",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:25:05",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080772?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
