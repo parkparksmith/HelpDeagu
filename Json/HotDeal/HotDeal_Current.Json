@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 19:58:53",
+  "created_date": "2026-12-17 20:08:56",
   "list": [
-    {
-      "No": 15078238,
-      "Title": "[11번가] 후룻바이더풋 버라이어티팩 / 382g / 18개입 / 6,930원",
-      "ViewCount": 676,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-16T20:52:00",
-      "GetUrl": "http://www.11st.co.kr/products/9694314930/share\r\nhttps://www.11st.co.kr",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9694314930%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T21:54:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078238?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078326,
       "Title": "[쿠팡] 오리온 초코칩쿠키 / 192g / 2개 / 4120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jylNrUGaiq",
       "SentDate": "2026-12-17T19:58:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080214?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080330,
+      "Title": "[기타] 테라로직 아이부스터 프로 리프팅 디바이스 / 43,900원",
+      "ViewCount": 388,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-17T19:28:00",
+      "GetUrl": "https://theralogic.co.kr/product/detail.html?product_no=498",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T20:08:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080330?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
