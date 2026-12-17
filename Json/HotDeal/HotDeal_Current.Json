@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:22:46",
+  "created_date": "2026-12-18 08:22:55",
   "list": [
-    {
-      "No": 15078779,
-      "Title": "g마켓 해피콜 프라이팬 4700원 핸드크림 1천원 등 유배 (합배송 가능)",
-      "ViewCount": 1412,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-17T08:13:00",
-      "GetUrl": "https://m.gmarket.co.kr/n/showroom/193",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fn%2Fshowroom%2F193",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:29:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078779?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078775,
       "Title": "[이마트] 베베숲 핸드워시 클린 솝 / 250ml / 1,000원 (재고점바점)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:22:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080680?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15080984,
+      "Title": "[쿠팡] 여름 시어서커 쇼파패드 4인 레몬색만 / 9,520원",
+      "ViewCount": 1010,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-18T08:11:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8680041351&itemId=25197748673&vendorItemId=92194395478&traceid=V0-153-136307fe3f56155a&requestid=20261218082255834223515408&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-18T08:22:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080984?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
