@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 22:48:54",
+  "created_date": "2026-12-17 22:58:53",
   "list": [
-    {
-      "No": 15078552,
-      "Title": "[네이버] 멤버십 선착순 쿠폰팩 받으세요",
-      "ViewCount": 1033,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T00:17:00",
-      "GetUrl": "https://naver.me/5FDukhAv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T00:24:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078552?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078559,
       "Title": "[기타] 동원 통그릴 비엔나 / 1kg, 2개 / 15920원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8957383057&itemId=27231731923&vendorItemId=94198873686&traceid=V0-153-23cf8473d8f5e80c&requestid=20261217222908048280936516&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-17T22:48:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080612?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080646,
+      "Title": "[쿠팡] 롬앤 베어 물 틴트 08디핀레드 / 3개 / 6700원",
+      "ViewCount": 820,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T22:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jyEmm8vi20",
+      "SentDate": "2026-12-17T22:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080646?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
