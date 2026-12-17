@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 12:58:53",
+  "created_date": "2026-12-17 12:58:55",
   "list": [
-    {
-      "No": 15077144,
-      "Title": "[쿠팡] 콜로닐 어그 방수스프레이 / 200ml / 11,320원",
-      "ViewCount": 595,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-16T11:52:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7434490441&itemId=19317434886&vendorItemId=86431617308&traceid=V0-153-574afc32b4f90b1e&requestid=20261216115435435077903340&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T12:44:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077144?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077233,
       "Title": "[라인프렌즈] 라인프렌즈 미니니 아이스크림 고블렛 잔 / 1개 / 1900원 / 2개구매시 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T12:58:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079486?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079450,
+      "Title": "[네이버] 오프라벨 블루독 벨벳메리제인 / 12,420원",
+      "ViewCount": 792,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-17T12:30:00",
+      "GetUrl": "https://m.shopping.naver.com/window-products/outlet/13821686853?NaPm=ct%3Dmxr0by9w%7Cci%3Dshoppingwindow%7Ctr%3Dswl%7Chk%3D8231c3fc8ea2d88e9ba202d04526219c9f2e0ae7",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T12:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079450?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
