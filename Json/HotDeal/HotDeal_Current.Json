@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 13:58:55",
+  "created_date": "2026-12-17 13:58:57",
   "list": [
-    {
-      "No": 15077372,
-      "Title": "[쿠팡] 양면 스펀지 수세미 / 1개입, 10개 / 3880원",
-      "ViewCount": 865,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-16T13:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jwlP1VBlNQ",
-      "SentDate": "2026-12-16T13:54:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077372?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077433,
       "Title": "[쿠팡] 루나 픽서 파우더팩트 8g, 뉴트럴 베이지 / 2개 / 7,120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T13:58:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079616?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079516,
+      "Title": "[무신사] 메디힐 더마 시너지 랩핑 마스크 보습장벽 / 5매 / 3500원 / 무배",
+      "ViewCount": 749,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-17T12:56:00",
+      "GetUrl": "https://musinsa.onelink.me/PvkC/c44mmjl3",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T13:58:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079516?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
