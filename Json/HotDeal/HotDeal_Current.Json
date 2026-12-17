@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 12:18:53",
+  "created_date": "2026-12-17 12:28:54",
   "list": [
-    {
-      "No": 15076873,
-      "Title": "[쿠팡] 바닐라코 클린잇제로 클렌징밤 오리지널180ml 4개 / 36,640원 / (와우전용쿠폰적용시)",
-      "ViewCount": 659,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-16T10:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=17982657&itemId=72228519&vendorItemId=89133039955&traceid=V0-153-14c4fe75f80f21dd&requestid=20261216102458528218167070&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T11:34:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076873?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076953,
       "Title": "[기타] 이마트몰 네오1) 짱구 폴딩카트(4륜아님!!) / 17450원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T12:18:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079261?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079400,
+      "Title": "[토스] 농협 안심 탄탄대로 쌀 / 10kg / 24500원",
+      "ViewCount": 788,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-17T12:09:00",
+      "GetUrl": "https://toss.shopping/_m/9qGqgkuv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T12:28:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079400?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
