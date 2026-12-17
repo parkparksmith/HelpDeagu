@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:23:34",
+  "created_date": "2026-12-18 08:23:39",
   "list": [
-    {
-      "No": 15078641,
-      "Title": "[쿠팡] 다이제 초코 / 312g / 2개 / 5,850원",
-      "ViewCount": 1378,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-17T01:56:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxEZUpvUei",
-      "SentDate": "2026-12-17T08:30:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078641?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078640,
       "Title": "[쿠팡] 다향 1등급 훈제 오리 슬라이스 / 600g / 2개 / 13,760원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jzjpWV9AMC",
       "SentDate": "2026-12-18T08:23:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080918?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080908,
+      "Title": "[네이버] 정관장 체험딜 콜라겐4포 / 3500원 / 무배",
+      "ViewCount": 922,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-18T06:40:00",
+      "GetUrl": "https://naver.me/GB3QWOcD",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:23:39",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080908?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
