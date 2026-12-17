@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 18:48:53",
+  "created_date": "2026-12-17 18:59:01",
   "list": [
-    {
-      "No": 15078254,
-      "Title": "[네이버] 에어프라이어용 통 닭가슴살 치킨까스 / 120g / 5pk / 6930원 / 무배(시크릿30%)",
-      "ViewCount": 112,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-16T21:02:00",
-      "GetUrl": "https://naver.me/GB38frGP\r\nhttps://naver.me/GsBRHZJC",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T21:04:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078254?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078187,
       "Title": "[쿠팡] 프릴 시크릿 오브 베이킹소다 플러스 상큼한 오렌지향 / 2.5L / 9930원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T18:48:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080246?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080228,
+      "Title": "[지마켓] 백설 포도씨유 / 900ml × 3개 / 15,500원",
+      "ViewCount": 384,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-17T18:25:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1553387885",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1553387885",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T18:59:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080228?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
