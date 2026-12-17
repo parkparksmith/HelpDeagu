@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 19:18:55",
+  "created_date": "2026-12-17 19:28:58",
   "list": [
-    {
-      "No": 15078275,
-      "Title": "[네이버] 컬리N마트)레고 듀플로 10913 브릭박스 / 26,280원 / 첫구매50% 쿠폰외",
-      "ViewCount": 1190,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-16T21:19:00",
-      "GetUrl": "https://naver.me/5GcCNDK5",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T21:34:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078275?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078295,
       "Title": "[지마켓] 스타배송 삼양 삼양라면 / 20입(5입x4개) / 9,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T19:18:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080240?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080323,
+      "Title": "[기타] 50퍼할쿠 선착순3500명",
+      "ViewCount": 1176,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-17T19:23:00",
+      "GetUrl": "https://app.kurly.com/",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T19:28:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080323?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
