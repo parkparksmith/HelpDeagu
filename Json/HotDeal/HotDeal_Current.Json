@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:52:36",
+  "created_date": "2026-12-18 08:52:38",
   "list": [
-    {
-      "No": 15078908,
-      "Title": "[쿠팡] 토토헤로스 상하복 / 100,120 / 6,800원",
-      "ViewCount": 854,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-17T09:23:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxJcjaWu7g",
-      "SentDate": "2026-12-17T09:48:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078908?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078957,
       "Title": "쿠팡)2만이상1만쿠폰) 피지오겔데일리 맨 올인원 로션18710+구달 팩2700= 11650원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:52:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081010?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080976,
+      "Title": "[이마트] 게토레이 런 600ml*6입+소프트플라스크 / 3000원",
+      "ViewCount": 807,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-18T08:06:00",
+      "GetUrl": "https://emart.kr/1jx3U",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:52:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080976?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
