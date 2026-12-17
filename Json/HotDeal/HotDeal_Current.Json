@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 14:48:55",
+  "created_date": "2026-12-17 14:58:56",
   "list": [
-    {
-      "No": 15077605,
-      "Title": "[쿠팡] 어퓨 과즙팡 틴트 BE01 무심결에무화과 / 3.5g x 1개 / 3310원 / 와우무배",
-      "ViewCount": 639,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-16T15:08:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6627270840&itemId=15093621421&vendorItemId=3945516842&traceid=V0-153-ec01db590991deeb&requestid=20261216151438404132696000&token=31850C%7CGM&pt=0&slot=2",
-      "SentDate": "2026-12-16T15:24:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077605?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077627,
       "Title": "[무신사] 다슈 데일리 볼륨 에어리 헤어 픽서 200ml 기획세트 (+포차코 파우치) / 200ml / 4860원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9627489317&itemId=28806271345&vendorItemId=95741444759&traceid=V0-153-ab9415516125e6a7&requestid=20261217134922996259093962&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-17T14:48:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079638?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079703,
+      "Title": "[네이버] 블루독 불라디벨벳 / 13,800원 / 유배",
+      "ViewCount": 847,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-17T14:10:00",
+      "GetUrl": "https://naver.me/xrzJpYsL",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T14:58:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079703?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
