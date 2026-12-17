@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:29",
+  "created_date": "2026-12-18 08:24:33",
   "list": [
-    {
-      "No": 15078584,
-      "Title": "[쿠팡] 농심 감자면 / 117g 10개 / 8,800원",
-      "ViewCount": 1093,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T00:37:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7788250442&itemId=21064630047&vendorItemId=85072687587&traceid=V0-153-e9b5387695ed8555&requestid=20261217083107023131876356&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-17T08:31:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078584?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078582,
       "Title": "[네이버] 쏭레브 광채 톤업크림 / 3개 / 26,600원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:24:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080824?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080820,
+      "Title": "[네이버] 오아 에어리소닉 BLDC 플라즈마 헤어 드라이기 / 35820원",
+      "ViewCount": 2021,
+      "LikeCount": 50,
+      "WroteDate": "2026-12-18T00:46:00",
+      "GetUrl": "https://naver.me/FtoUtGiJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:24:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080820?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
