@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 23:18:55",
+  "created_date": "2026-12-17 23:38:54",
   "list": [
-    {
-      "No": 15078568,
-      "Title": "[기타] 농심 멸치칼국수 멸치 / 98g / 20개 / 13890원 / 무배",
-      "ViewCount": 898,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-17T00:26:00",
-      "GetUrl": "https://naver.me/FFqnLdN1\r\nhttps://naver.me/xF4zA0lp",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:29:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078568?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15078547,
       "Title": "[11번가] 125종 미술세트 두들링키즈 / 29,510원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T23:18:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080667?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080701,
+      "Title": "[네이버] 농장직송 맥반석 구운란 / 60구 / 12,900원",
+      "ViewCount": 487,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T23:13:00",
+      "GetUrl": "https://naver.me/F4WETssA",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T23:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080701?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
