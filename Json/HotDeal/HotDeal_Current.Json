@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:23:39",
+  "created_date": "2026-12-18 08:23:44",
   "list": [
-    {
-      "No": 15078640,
-      "Title": "[쿠팡] 다향 1등급 훈제 오리 슬라이스 / 600g / 2개 / 13,760원",
-      "ViewCount": 1390,
-      "LikeCount": 26,
-      "WroteDate": "2026-12-17T01:56:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxE0hMWXfg",
-      "SentDate": "2026-12-17T08:30:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078640?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078631,
       "Title": "[지마켓] 폰타나 수프 7종 / 5+5개 골라담기+증정 / 13,120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:23:39",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080908?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080906,
+      "Title": "[지마켓] 품절ㅠ 티니핑 미니폰 / 56900원",
+      "ViewCount": 1316,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-18T06:39:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4941364106",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941364106",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:23:43",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080906?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
