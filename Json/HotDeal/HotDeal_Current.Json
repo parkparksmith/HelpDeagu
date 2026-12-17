@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-17 12:28:54",
+  "created_date": "2026-12-17 12:28:56",
   "list": [
-    {
-      "No": 15076953,
-      "Title": "[기타] 이마트몰 네오1) 짱구 폴딩카트(4륜아님!!) / 17450원",
-      "ViewCount": 810,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-16T10:49:00",
-      "GetUrl": "http://ssg.li/Am8gYFsPGs",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T11:44:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076953?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15077095,
-      "Title": "[네이버] 푸드페스타 쿠폰 받으세요 /  /  /",
-      "ViewCount": 1003,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-16T11:36:00",
-      "GetUrl": "https://naver.me/5c8cZ7vc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T11:44:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077095?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077162,
       "Title": "[기타] 리더스코스메틱 그린 콜라겐 오일 투 폼 클렌저 / 200ml / 2450원 / 끝) 무배",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T12:28:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079400?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079379,
+      "Title": "[G마켓] 닌텐도 스위치2 / 713,940원",
+      "ViewCount": 603,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-17T12:01:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4819232714",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4819232714",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T12:28:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079379?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079263,
+      "Title": "[쿠팡] 신선한 대란 / 5.990원",
+      "ViewCount": 660,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T11:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7230779632&itemId=18347032018&vendorItemId=85491095723&traceid=V0-153-f5bb636e7db07a4a&requestid=20261217112937750218161228&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T12:28:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079263?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
