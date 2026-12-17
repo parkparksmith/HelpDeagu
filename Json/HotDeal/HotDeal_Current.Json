@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 12:58:55",
+  "created_date": "2026-12-17 13:28:58",
   "list": [
-    {
-      "No": 15077233,
-      "Title": "[라인프렌즈] 라인프렌즈 미니니 아이스크림 고블렛 잔 / 1개 / 1900원 / 2개구매시 무배",
-      "ViewCount": 1071,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-16T12:31:00",
-      "GetUrl": "https://naver.me/xDCbh4lR",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T12:54:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077233?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077332,
       "Title": "[에버쇼핑] 크노르 치킨스톡 파우더 / 120g × 2개 / 2250원 / 끝",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T12:58:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079450?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079579,
+      "Title": "[기타] AI카티 크리스마스 패키지(본품+추가인형+아트워크북+포스터) / 189,000원",
+      "ViewCount": 313,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-17T13:21:00",
+      "GetUrl": "https://ai-cati.com/product/detail.html?product_no=51&cate_no=43&display_group=1\r\nhttps://ai-cati.com/product/detail.html?product_no=51&#38;cate_no=43&#38;display_group=1",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T13:28:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079579?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
