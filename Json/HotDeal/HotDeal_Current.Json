@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:20",
+  "created_date": "2026-12-18 08:24:24",
   "list": [
-    {
-      "No": 15078603,
-      "Title": "[기타] 이마트몰 밀크바오밥 모이스트 바디워시 클린솝 / 800ml / 3,300원",
-      "ViewCount": 2388,
-      "LikeCount": 35,
-      "WroteDate": "2026-12-17T00:49:00",
-      "GetUrl": "http://ssg.li/E1jDKcfSKo\r\nhttp://ssg.li/0NYudsgbdE",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:30:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078603?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078590,
       "Title": "[쿠팡] 큐큣토 주방세제 핑크 그레이프 프루트향 / 220ml 6개 / 10,650원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:24:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080835?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080832,
+      "Title": "[지마켓] 배스킨라빈스 홀리데이 스노우맨 / 5400원 무배",
+      "ViewCount": 2464,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-18T01:03:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/4930742366",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4930742366",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:24:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080832?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
