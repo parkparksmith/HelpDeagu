@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 19:28:58",
+  "created_date": "2026-12-17 19:58:53",
   "list": [
-    {
-      "No": 15078295,
-      "Title": "[지마켓] 스타배송 삼양 삼양라면 / 20입(5입x4개) / 9,900원",
-      "ViewCount": 72,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-16T21:31:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1597993547",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1597993547",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T21:34:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078295?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078238,
       "Title": "[11번가] 후룻바이더풋 버라이어티팩 / 382g / 18개입 / 6,930원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T19:28:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080323?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080214,
+      "Title": "[쿠팡] 빅파이 딸기 / 216g / 5개 / 10,000원",
+      "ViewCount": 724,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-17T18:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jylNrUGaiq",
+      "SentDate": "2026-12-17T19:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080214?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
