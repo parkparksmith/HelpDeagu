@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 11:38:57",
+  "created_date": "2026-12-17 11:49:00",
   "list": [
-    {
-      "No": 15076975,
-      "Title": "[쿠팡] 마이멜로디 산리오 하트 장우산 / 7,000원",
-      "ViewCount": 891,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-16T10:57:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6761459075&itemId=15846766660&vendorItemId=83057613497&traceid=V0-153-e1d75d6678a905c0&requestid=20261216110503663197651933&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-16T11:14:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076975?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077007,
       "Title": "[지마켓] 연육80퍼 팔공어묵 꼬치 / 40개 / 11,840원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T11:38:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079299?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079331,
+      "Title": "[기타] 라이트스탠다드 참치 85g 10캔 + 들기름김 3봉 / 12250원 / 20캔 - 19500원",
+      "ViewCount": 526,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-17T11:42:00",
+      "GetUrl": "https://ktmembership.page.link/unTQMYjdpE7JSajs5",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T11:48:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079331?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
