@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:06",
+  "created_date": "2026-12-18 08:24:15",
   "list": [
-    {
-      "No": 15078616,
-      "Title": "[기타] 북앤라이프 5만원권 / 5만원권 / 46,350원",
-      "ViewCount": 695,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-17T01:04:00",
-      "GetUrl": "https://naver.me/5Jqbwbp2",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:30:48",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078616?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078607,
       "Title": "[기타] 삼양식품 공식몰 불닭볶음면 / 140g 20개 / 14,680원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jzjsjerKCq",
       "SentDate": "2026-12-18T08:24:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080844?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080837,
+      "Title": "[해피포인트] 파리바게뜨 KB국민카드로 1만원이상 결제하면 매일 전제품 7천원 할인쿠폰 받으세요",
+      "ViewCount": 3861,
+      "LikeCount": 287,
+      "WroteDate": "2026-12-18T01:09:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=7e74376019a331b424d306064b1308ff",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:24:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080837?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
