@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:33",
+  "created_date": "2026-12-18 08:25:00",
   "list": [
-    {
-      "No": 15078582,
-      "Title": "[네이버] 쏭레브 광채 톤업크림 / 3개 / 26,600원",
-      "ViewCount": 710,
-      "LikeCount": 24,
-      "WroteDate": "2026-12-17T00:36:00",
-      "GetUrl": "https://naver.me/FhuewLge",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:31:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078582?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078581,
       "Title": "[쿠팡] 롯데웰푸드 빈츠 프리미어 황치즈 치플레 / 102g 3개 / 4,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:24:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080820?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080773,
+      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
+      "ViewCount": 5977,
+      "LikeCount": 108,
+      "WroteDate": "2026-12-18T00:02:00",
+      "GetUrl": "https://get.toss.im/_m/NO9g8dj9\r\nhttps://toss.im/_m/NO9g8dj9",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:25:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080773?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
