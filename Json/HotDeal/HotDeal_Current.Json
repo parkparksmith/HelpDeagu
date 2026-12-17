@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 14:28:53",
+  "created_date": "2026-12-17 14:38:54",
   "list": [
-    {
-      "No": 15077448,
-      "Title": "[지마켓] 템포 탐폰 슈퍼 60매 + 레귤러 60매 / 120매 / 33,780원",
-      "ViewCount": 281,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-16T14:03:00",
-      "GetUrl": "https://m.gmarket.co.kr/vi/product/4878129442",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4878129442",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T14:44:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077448?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077563,
       "Title": "[지마켓] 재미있는 읽기책 추천해달라셔서…<쌍둥이 탐정 똥똥구리 1-9권> / 82,250원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T14:28:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079706?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079642,
+      "Title": "[쿠팡] 에스트라 에이시카365 수딩 리페어 pH4.5 25ml 마스크 / 10매 / 13920원",
+      "ViewCount": 710,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-17T13:44:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9641233075&itemId=29394459184&vendorItemId=96305623101&traceid=V0-153-523ff6e677e0721e&requestid=20261217134922825229068360&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T14:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079642?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
