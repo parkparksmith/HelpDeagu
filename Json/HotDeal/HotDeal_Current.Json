@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 23:38:54",
+  "created_date": "2026-12-17 23:38:56",
   "list": [
-    {
-      "No": 15078547,
-      "Title": "[11번가] 125종 미술세트 두들링키즈 / 29,510원",
-      "ViewCount": 1441,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-17T00:12:00",
-      "GetUrl": "http://www.11st.co.kr/products/1727578553/share\r\nhttps://www.11st.co.kr",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1727578553%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:29:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078547?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15078780,
       "Title": "[기타] kb국민카드결제시 파스쿠찌 / 1만이상 7천할인(선착순) / 9시 쿠폰받기",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T23:38:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080701?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080668,
+      "Title": "[쿠팡] 홀리카홀리카 홀리팝 쌍테라이너 / 0.5g, 오리지널, 3개 / 9,550원",
+      "ViewCount": 612,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T22:54:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7885112053&itemId=21573065524&vendorItemId=88624788549&traceid=V0-153-260f07421f596528&requestid=20261217225919447290724000&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T23:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080668?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
