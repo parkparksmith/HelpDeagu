@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 09:48:54",
+  "created_date": "2026-12-17 09:48:55",
   "list": [
-    {
-      "No": 15076685,
-      "Title": "[기타] 삼육두유 검은콩칼슘 파우치 / 190ml / 60팩 / 8,280원",
-      "ViewCount": 1245,
-      "LikeCount": 37,
-      "WroteDate": "2026-12-16T09:24:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4907272455",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907272455",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T09:34:22",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076685?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076667,
       "Title": "지마켓)신대장떡볶이 230g×10팩 10,660원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T09:48:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078922?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078908,
+      "Title": "[쿠팡] 토토헤로스 상하복 / 100,120 / 6,800원",
+      "ViewCount": 854,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-17T09:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jxJcjaWu7g",
+      "SentDate": "2026-12-17T09:48:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078908?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
