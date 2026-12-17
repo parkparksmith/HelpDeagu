@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 15:49:00",
+  "created_date": "2026-12-17 15:58:54",
   "list": [
-    {
-      "No": 15077868,
-      "Title": "[톡딜] 스타벅스 홀리데이 미니컵 / 13,857원 / 시크릿쿠폰+카페머니 적용시",
-      "ViewCount": 998,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-16T17:04:00",
-      "GetUrl": "https://store.kakao.com/sedam01/products/735121338?ref=SHARE",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T17:24:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077868?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078069,
       "Title": "[쿠팡] 클린셋 욕실 화장실 청소솔 / 2개 / 3800원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T15:49:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079901?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079651,
+      "Title": "[기타] 의성마늘 프랑크/직꾸닭 10개+10개 / 12,920원 / (+적립 1,890원)",
+      "ViewCount": 661,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-17T13:47:00",
+      "GetUrl": "https://naver.me/5K6J222I",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T15:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079651?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
