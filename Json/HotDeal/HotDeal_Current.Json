@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 17:28:53",
+  "created_date": "2026-12-17 17:28:55",
   "list": [
-    {
-      "No": 15078108,
-      "Title": "[기타] 12/17~오전9시 해피포인트 국민카드결제시 70%할인쿠폰 받으세요",
-      "ViewCount": 346,
-      "LikeCount": 24,
-      "WroteDate": "2026-12-16T19:26:00",
-      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=7e74376019a331b424d306064b1308ff",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T19:34:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078108?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078128,
       "Title": "[쿠팡] 르아보네 여성용 엠마 퀼팅 패딩 숄더백 / 6200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jygMCC8xOu",
       "SentDate": "2026-12-17T17:28:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080083?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079635,
+      "Title": "[쿠팡] 한스킨 블랙헤드 클렌징폼 / 120ml 2개 / 8200원",
+      "ViewCount": 464,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-17T13:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7670506309&itemId=20460711390&vendorItemId=86294487691&traceid=V0-153-84cfdbed52a85af2&requestid=20261217134923191073672035&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T17:28:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079635?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
