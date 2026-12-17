@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:25:05",
+  "created_date": "2026-12-18 08:25:13",
   "list": [
-    {
-      "No": 15078800,
-      "Title": "[이마트] 심플 기본트리 / 150cm / 3,560원",
-      "ViewCount": 785,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-17T08:26:00",
-      "GetUrl": "https://emart.kr/1moAg",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:38:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078800?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078583,
       "Title": "[기타] 동원공식샵 동원 미네마인 스파클링 고밀도 강탄산수 / 500ml 40개 / 12,720원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:25:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080772?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15080768,
+      "Title": "[네이버] 멤버십 쿠폰팩 받으세요",
+      "ViewCount": 5163,
+      "LikeCount": 73,
+      "WroteDate": "2026-12-18T00:01:00",
+      "GetUrl": "https://naver.me/5FDukhAv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:25:13",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080768?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
