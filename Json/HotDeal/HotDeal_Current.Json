@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:24:15",
+  "created_date": "2026-12-18 08:24:20",
   "list": [
-    {
-      "No": 15078607,
-      "Title": "[기타] 삼양식품 공식몰 불닭볶음면 / 140g 20개 / 14,680원 / 무배",
-      "ViewCount": 562,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-17T00:53:00",
-      "GetUrl": "https://naver.me/FkaiwHQY\r\nhttps://naver.me/FbqC06tB",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T08:30:51",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078607?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15078603,
       "Title": "[기타] 이마트몰 밀크바오밥 모이스트 바디워시 클린솝 / 800ml / 3,300원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T08:24:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080837?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15080835,
+      "Title": "[해피포인트] 파리바게뜨 베리밤 케이크 / 1천원 선착 오전 10시",
+      "ViewCount": 3171,
+      "LikeCount": 243,
+      "WroteDate": "2026-12-18T01:06:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:24:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080835?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
