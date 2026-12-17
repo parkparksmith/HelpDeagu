@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 22:58:53",
+  "created_date": "2026-12-17 23:18:53",
   "list": [
-    {
-      "No": 15078559,
-      "Title": "[기타] 동원 통그릴 비엔나 / 1kg, 2개 / 15920원 / 무배",
-      "ViewCount": 460,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-17T00:19:00",
-      "GetUrl": "https://naver.me/5FDukhAv\r\nhttps://naver.me/F6QKueeq",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T00:34:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078559?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078578,
       "Title": "[기타] 푸디버디 하양라면 / 80g / 12개 / 4000원 / 100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jyEmm8vi20",
       "SentDate": "2026-12-17T22:58:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080646?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080675,
+      "Title": "[쿠팡] 청정원 매운갈비양념 / 500g*2개 / 4,960원",
+      "ViewCount": 412,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T22:58:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jyE5VFuhzM",
+      "SentDate": "2026-12-17T23:18:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080675?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
