@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 12:08:55",
+  "created_date": "2026-12-17 12:18:53",
   "list": [
-    {
-      "No": 15077052,
-      "Title": "[쿠팡] 르크루제 머그 / 400ml / 2개 / 29,350원",
-      "ViewCount": 1062,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-16T11:17:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jwcyrdH06C",
-      "SentDate": "2026-12-16T11:34:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077052?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076873,
       "Title": "[쿠팡] 바닐라코 클린잇제로 클렌징밤 오리지널180ml 4개 / 36,640원 / (와우전용쿠폰적용시)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T12:08:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079266?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079261,
+      "Title": "[지마켓] 동원 인포켓치즈 라이트 / 200g(20gx10) x 3개 유클+시크릿쿠폰13530원 무배",
+      "ViewCount": 725,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-17T11:19:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/4498688395",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4498688395",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T12:18:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079261?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
