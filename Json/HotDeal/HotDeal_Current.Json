@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 09:58:52",
+  "created_date": "2026-12-17 09:58:54",
   "list": [
-    {
-      "No": 15076602,
-      "Title": "[기타] 일리 클래식 로스트 드립백 미디움 / 5입 / 3000원",
-      "ViewCount": 728,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-16T08:46:00",
-      "GetUrl": "https://emart.kr/1lJ2s",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T09:54:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076602?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15076753,
       "Title": "[쿠팡] 크리스마스 키링 블라인드팩 / 20개 / 7,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8746855716&itemId=25378217107&vendorItemId=93445906575&traceid=V0-153-704636e6369120ab&requestid=20261217094910829062626852&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-17T09:58:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078957?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15078946,
+      "Title": "[쿠팡] 남편 가을겨울 기본 티셔츠 / 2장 / 11,900원",
+      "ViewCount": 813,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T09:38:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9840758694&itemId=29477289751&vendorItemId=96385590920&traceid=V0-153-379b57e1ac1bfb25&requestid=20261217093915222292284148&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-17T09:58:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078946?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
