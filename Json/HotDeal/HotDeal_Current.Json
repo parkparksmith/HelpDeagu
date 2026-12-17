@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 23:18:53",
+  "created_date": "2026-12-17 23:18:55",
   "list": [
-    {
-      "No": 15078578,
-      "Title": "[기타] 푸디버디 하양라면 / 80g / 12개 / 4000원 / 100원",
-      "ViewCount": 142,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-17T00:31:00",
-      "GetUrl": "https://naver.me/5CCtcYYR",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T00:34:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078578?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078568,
       "Title": "[기타] 농심 멸치칼국수 멸치 / 98g / 20개 / 13890원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jyE5VFuhzM",
       "SentDate": "2026-12-17T23:18:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080675?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080667,
+      "Title": "[네이버] 농장직송 난각번호 1번 유정란 / 40구 / 13,980원",
+      "ViewCount": 457,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-17T22:52:00",
+      "GetUrl": "https://naver.me/5xg1NVqh",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T23:18:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080667?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
