@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 10:28:55",
+  "created_date": "2026-12-17 10:38:56",
   "list": [
-    {
-      "No": 15076897,
-      "Title": "[지마켓] 단꿈e 종합프리패스 12개월 / 776,000원",
-      "ViewCount": 439,
-      "LikeCount": 21,
-      "WroteDate": "2026-12-16T10:29:00",
-      "GetUrl": "http://item.gmarket.co.kr/Item?goodscode=4639299322",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4639299322",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T10:44:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15076897?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15076871,
       "Title": "[쿠팡] 마이멜로디 산리오 60cm우산 / 7,160원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jxL4xU3uqi",
       "SentDate": "2026-12-17T10:28:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079007?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079094,
+      "Title": "[쿠팡] 닌텐도 스위치2 본체 Select One 세트 / 706,650원",
+      "ViewCount": 803,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-17T10:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jxNuLgWUJo",
+      "SentDate": "2026-12-17T10:38:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079094?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
