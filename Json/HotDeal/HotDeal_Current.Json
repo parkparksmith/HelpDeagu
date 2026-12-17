@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 08:42:36",
+  "created_date": "2026-12-18 08:52:36",
   "list": [
-    {
-      "No": 15078922,
-      "Title": "[지마켓] 악당 칸쵸 / 54g / 10개 / 8,250원",
-      "ViewCount": 612,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-17T09:29:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4628815005",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4628815005",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T09:48:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078922?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078908,
       "Title": "[쿠팡] 토토헤로스 상하복 / 100,120 / 6,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9341598473&itemId=27713824154&vendorItemId=94670126508&traceid=V0-153-daa9390575520aca&requestid=20261217230907666036248365&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-18T08:42:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080684?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15081010,
+      "Title": "[기타] 로쏘 알불라 멀티백 / 25L / 4,940원",
+      "ViewCount": 904,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-18T08:27:00",
+      "GetUrl": "https://emart.kr/1bo0q",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T08:52:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081010?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
