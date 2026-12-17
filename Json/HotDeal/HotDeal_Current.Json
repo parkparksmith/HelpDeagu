@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-17 13:28:58",
+  "created_date": "2026-12-17 13:58:55",
   "list": [
-    {
-      "No": 15077332,
-      "Title": "[에버쇼핑] 크노르 치킨스톡 파우더 / 120g × 2개 / 2250원 / 끝",
-      "ViewCount": 721,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-16T13:18:00",
-      "GetUrl": "https://m.smartstore.naver.com/forevere/products/13920492121",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-16T13:34:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15077332?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15077372,
       "Title": "[쿠팡] 양면 스펀지 수세미 / 1개입, 10개 / 3880원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-17T13:28:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079579?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15079616,
+      "Title": "[네이버] 오프라벨 블루독 벨벳메리제인 / 13,800원 / 품절)) 유배",
+      "ViewCount": 783,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-17T13:34:00",
+      "GetUrl": "https://naver.me/FpwvbaDb",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-17T13:58:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079616?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
