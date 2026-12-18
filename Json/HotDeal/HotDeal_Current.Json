@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 13:12:36",
+  "created_date": "2026-12-18 13:22:35",
   "list": [
-    {
-      "No": 15079706,
-      "Title": "[기타] 본격 생우동 키츠네 / 508.6g / 1개 / 2,390원 / 무배",
-      "ViewCount": 956,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-17T14:10:00",
-      "GetUrl": "https://naver.me/Gy3aWhnJ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T14:28:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079706?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079642,
       "Title": "[쿠팡] 에스트라 에이시카365 수딩 리페어 pH4.5 25ml 마스크 / 10매 / 13920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T13:12:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081488?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15081691,
+      "Title": "[기타] 일리캡슐 60p / 17900원",
+      "ViewCount": 870,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-18T13:00:00",
+      "GetUrl": "https://m.shop.illycaffe.co.kr/goods/goods_view.php?goodsNo=1000001628",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T13:22:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081691?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
