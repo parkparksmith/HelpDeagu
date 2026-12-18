@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 17:32:39",
+  "created_date": "2026-12-18 18:12:34",
   "list": [
-    {
-      "No": 15080214,
-      "Title": "[쿠팡] 빅파이 딸기 / 216g / 5개 / 10,000원",
-      "ViewCount": 724,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-17T18:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jylNrUGaiq",
-      "SentDate": "2026-12-17T19:58:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080214?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080330,
       "Title": "[기타] 테라로직 아이부스터 프로 리프팅 디바이스 / 43,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jzOPFRtCmW",
       "SentDate": "2026-12-18T17:32:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081991?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082174,
+      "Title": "[토스] 바다한줌 백명란 명란젓 / 400g*2 / 7950원 / 쿠폰타겟",
+      "ViewCount": 637,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-18T16:54:00",
+      "GetUrl": "https://toss.shopping/t/1972481243",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T18:12:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082174?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
