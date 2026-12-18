@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-18 10:42:36",
+  "created_date": "2026-12-18 10:42:38",
   "list": [
-    {
-      "No": 15078901,
-      "Title": "[쿠팡] 넘버블럭스 미니 피규어 / 33,000원",
-      "ViewCount": 877,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-17T09:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9727847258&itemId=29110663577&vendorItemId=96045572649&traceid=V0-153-83bfbd384724e03d&requestid=20261217092907983101754123&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-17T11:08:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078901?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15079195,
-      "Title": "[네이버] 푸드페스타 쿠폰 받으세요",
-      "ViewCount": 1129,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T10:59:00",
-      "GetUrl": "https://naver.me/5c8cZ7vc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T11:09:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079195?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079179,
       "Title": "옥션) 경주 강동워터파크 대인26000, 소인19000원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:42:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081244?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081169,
+      "Title": "[쿠팡] 아임힐링 오르조 유기농 한잔용 보리차 / 700mg / 30개입 / 8,900원",
+      "ViewCount": 563,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-18T09:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7480978890&itemId=19540994999&vendorItemId=86638734848&traceid=V0-153-06b0ea6317b7acc4&requestid=20261218094311128321176049&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-18T10:42:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081169?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15081168,
+      "Title": "[쿠팡] 달바미스트 / 100ml / 2개 / 29,830원",
+      "ViewCount": 455,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-18T09:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9304025604&itemId=28759726957&vendorItemId=95698334613&traceid=V0-153-e70479976c891be5&requestid=20261218095315828280935836&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-18T10:42:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081168?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
