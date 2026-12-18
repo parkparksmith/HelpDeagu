@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 09:42:39",
+  "created_date": "2026-12-18 09:42:44",
   "list": [
-    {
-      "No": 15079065,
-      "Title": "[기타] 레고 시티 60337 고속 기차 / 116,870원 / 60316 경찰서 / 54,050원",
-      "ViewCount": 477,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-17T10:15:00",
-      "GetUrl": "https://naver.me/50ByUhsG\r\nhttps://naver.me/5nhxTx2x",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:28:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079065?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079048,
       "Title": "[쿠팡] 캐치티니핑 쥬얼스타폰 / 73520원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jzomF2R4Lc",
       "SentDate": "2026-12-18T09:42:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081137?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081159,
+      "Title": "[지마켓] 하남쭈꾸미 보통매운맛 / 500gX3팩 + 매운맛 500gX2팩 / 44010원",
+      "ViewCount": 645,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-18T09:35:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4851302495",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851302495",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T09:42:43",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081159?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
