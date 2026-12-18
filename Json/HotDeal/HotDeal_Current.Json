@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 21:53:08",
+  "created_date": "2026-12-18 22:42:34",
   "list": [
-    {
-      "No": 15080646,
-      "Title": "[쿠팡] 롬앤 베어 물 틴트 08디핀레드 / 3개 / 6700원",
-      "ViewCount": 820,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-17T22:41:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jyEmm8vi20",
-      "SentDate": "2026-12-17T22:58:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080646?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080675,
       "Title": "[쿠팡] 청정원 매운갈비양념 / 500g*2개 / 4,960원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jAc6m397w4",
       "SentDate": "2026-12-18T21:53:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082575?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082683,
+      "Title": "[기타] 물티슈 미니 캡형 / 20매 10개 / 1,000원",
+      "ViewCount": 881,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-18T22:28:00",
+      "GetUrl": "https://naver.me/5N1Ex6J5",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T22:42:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082683?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
