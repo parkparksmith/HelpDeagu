@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 19:42:35",
+  "created_date": "2026-12-18 19:42:39",
   "list": [
-    {
-      "No": 15080455,
-      "Title": "[기타] 12/18~ 배스킨라빈스 크리스마스케이크 네페 결제시 최대 40%혜택 외",
-      "ViewCount": 289,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-17T20:50:00",
-      "GetUrl": "https://m.blog.naver.com/nv_npay/224498572149",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T20:58:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080455?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080342,
       "Title": "[무신사] 센텔리안24 마데카 분말 비타글루 C / 6g / 마데카 분말 콜라겐 UP 6g / 3400원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=24684971&itemId=96010836&vendorItemId=3172673180&traceid=V0-153-11a05dafbb0ac09b&requestid=20261218191250014315814901&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-18T19:42:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082388?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082433,
+      "Title": "[지마켓] 햇반 / 210g / 24개 / 22400원",
+      "ViewCount": 202,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-18T19:40:00",
+      "GetUrl": "https://link.gmarket.co.kr/XTwXRXWmu",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FXTwXRXWmu",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T19:42:39",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082433?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
