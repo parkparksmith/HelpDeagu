@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 16:02:38",
+  "created_date": "2026-12-18 16:12:37",
   "list": [
-    {
-      "No": 15080168,
-      "Title": "[기타] 트레이더스 오프) 뉴케어 프리미엄 기프트 셀렉션 / 5980원!!",
-      "ViewCount": 495,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-17T17:59:00",
-      "GetUrl": "https://emart.kr/1l1mm",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T18:08:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080168?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080067,
       "Title": "[지마켓] 마인크래프트 자바베드락 에디션 윈도우용 / 22,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jzOPKJiLOm",
       "SentDate": "2026-12-18T16:02:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081968?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082013,
+      "Title": "[지마켓] 농부의선물 쌀누룽지 / 1.5kg / 9,140원",
+      "ViewCount": 444,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-18T15:42:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4806957519",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4806957519",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T16:12:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082013?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
