@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 23:22:34",
+  "created_date": "2026-12-19 00:12:35",
   "list": [
-    {
-      "No": 15080701,
-      "Title": "[네이버] 농장직송 맥반석 구운란 / 60구 / 12,900원",
-      "ViewCount": 487,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-17T23:13:00",
-      "GetUrl": "https://naver.me/F4WETssA",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T23:38:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080701?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080668,
       "Title": "[쿠팡] 홀리카홀리카 홀리팝 쌍테라이너 / 0.5g, 오리지널, 3개 / 9,550원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T23:22:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082752?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082823,
+      "Title": "네이버) 멤버십 쿠폰팩 받으세요",
+      "ViewCount": 942,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-19T00:02:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T00:12:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082823?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
