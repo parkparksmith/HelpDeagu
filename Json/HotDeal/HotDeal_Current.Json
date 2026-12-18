@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 10:22:37",
+  "created_date": "2026-12-18 10:32:38",
   "list": [
-    {
-      "No": 15079120,
-      "Title": "[쿠팡] 빈츠 / 204g 24개입 2통 / 7,200원",
-      "ViewCount": 694,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-17T10:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxOdaJ5EIK",
-      "SentDate": "2026-12-17T10:48:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079120?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079183,
       "Title": "[지마켓] 오리온 다이제 크리스마스 DIY 디저트 / 4,900원 / 쿠폰타겟",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:22:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081236?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081245,
+      "Title": "[기타] 비비고 사골곰탕 / 500g 18개 / 14,720원",
+      "ViewCount": 450,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-18T10:06:00",
+      "GetUrl": "https://naver.me/GIIVL13c",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T10:32:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081245?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
