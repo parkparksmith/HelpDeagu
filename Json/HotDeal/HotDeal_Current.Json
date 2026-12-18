@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 16:22:34",
+  "created_date": "2026-12-18 16:22:35",
   "list": [
-    {
-      "No": 15080246,
-      "Title": "[롯데마트 제타] 쥬얼스타 티니핑 뮤즈핑 / 43,900원",
-      "ViewCount": 810,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-17T18:33:00",
-      "GetUrl": "https://lottemartzetta.com/products/캐치티니핑-쥬얼스타-뮤즈핑-피규어/OS8800372654182",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T18:48:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080246?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080228,
       "Title": "[지마켓] 백설 포도씨유 / 900ml × 3개 / 15,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8497522258&itemId=25566276185&vendorItemId=92557476702&traceid=V0-153-e1043fd085d8fee2&requestid=20261218160301688145619952&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-18T16:22:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082062?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081948,
+      "Title": "[기타] 도드람한돈 미트공방 통통비엔나 소세지 / 250g x 3팩 / 7590원",
+      "ViewCount": 587,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-18T15:16:00",
+      "GetUrl": "https://thirtymall.com/detail?id=132552966",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D132552966",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T16:22:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081948?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
