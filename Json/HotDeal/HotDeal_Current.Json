@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 10:32:38",
+  "created_date": "2026-12-18 10:42:36",
   "list": [
-    {
-      "No": 15079183,
-      "Title": "[지마켓] 오리온 다이제 크리스마스 DIY 디저트 / 4,900원 / 쿠폰타겟",
-      "ViewCount": 283,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-17T10:55:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4922358183",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4922358183",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:59:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079183?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078901,
       "Title": "[쿠팡] 넘버블럭스 미니 피규어 / 33,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:32:37",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081245?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081244,
+      "Title": "[기타] 헬로키티 온열 장패드 산리오 / 23,900원",
+      "ViewCount": 784,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-18T10:06:00",
+      "GetUrl": "https://m.10x10.co.kr/category/category_itemprd.asp?itemid=6350428\r\nhttps://m.sktmembership.co.kr/l/RFIHQr",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T10:42:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081244?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
