@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 19:02:34",
+  "created_date": "2026-12-18 19:02:37",
   "list": [
-    {
-      "No": 15080359,
-      "Title": "[쿠팡] 토토헤로스 마일로 상하복 세트 / 16870원",
-      "ViewCount": 1048,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-17T19:53:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jysdRYxczI",
-      "SentDate": "2026-12-17T20:38:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080359?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080432,
       "Title": "[기타] 제주 삼다수 블루 / 2L 12입 / 9760원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T19:02:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082365?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082359,
+      "Title": "[기타] 워커비 허니 초코파이 / 8개 / 3천원",
+      "ViewCount": 764,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-18T18:47:00",
+      "GetUrl": "https://m.smartstore.naver.com/workerbeehoney/products/13937621872",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T19:02:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082359?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
