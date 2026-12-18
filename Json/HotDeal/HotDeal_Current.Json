@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 17:22:35",
+  "created_date": "2026-12-18 17:32:37",
   "list": [
-    {
-      "No": 15080240,
-      "Title": "[비비드키친] 유통기한 임박.유배 저당마라떡볶이양념장 / 100원",
-      "ViewCount": 742,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-17T18:30:00",
-      "GetUrl": "https://naver.me/GYDKK1zn",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T19:18:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080240?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080323,
       "Title": "[기타] 50퍼할쿠 선착순3500명",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T17:22:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081943?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082219,
+      "Title": "[토스] 저녁 배민 시키실분 함 해보세요",
+      "ViewCount": 1182,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-18T17:17:00",
+      "GetUrl": "https://get.toss.im/_m/NO9g8dj9\r\nhttps://toss.im/_m/NO9g8dj9",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T17:32:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082219?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
