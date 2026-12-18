@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 23:02:34",
+  "created_date": "2026-12-18 23:22:34",
   "list": [
-    {
-      "No": 15080667,
-      "Title": "[네이버] 농장직송 난각번호 1번 유정란 / 40구 / 13,980원",
-      "ViewCount": 457,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-17T22:52:00",
-      "GetUrl": "https://naver.me/5xg1NVqh",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T23:18:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080667?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080701,
       "Title": "[네이버] 농장직송 맥반석 구운란 / 60구 / 12,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=4590016491&itemId=7025226635&vendorItemId=3000027021&traceid=V0-153-eaf21ae93f715eb8&requestid=20261218224247339145614976&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-18T23:02:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082699?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082752,
+      "Title": "[기타] 블루블루공식스토어 라프림 유기농 생리대 / 10p / 1200원",
+      "ViewCount": 457,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-18T23:11:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GhwGCkc6\r\nhttps://shopping.naver.com/bridge/s/GhwGCkc6\r\nhttps://app.shopping.naver.com/bridge/s/GdTKHIEh\r\nhttps://shopping.naver.com/bridge/s/GdTKHIEh",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T23:22:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082752?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
