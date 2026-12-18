@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 10:02:43",
+  "created_date": "2026-12-18 10:12:38",
   "list": [
-    {
-      "No": 15079094,
-      "Title": "[쿠팡] 닌텐도 스위치2 본체 Select One 세트 / 706,650원",
-      "ViewCount": 803,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T10:25:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jxNuLgWUJo",
-      "SentDate": "2026-12-17T10:38:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079094?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079092,
       "Title": "롯데잇츠)오늘 내일 새우버거2개 7800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:02:42",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081216?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081226,
+      "Title": "톡딜선물하기) 투썸플레이스 윈터 딥 쇼콜라 42000원 -> 32600원 무배",
+      "ViewCount": 478,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-18T10:00:00",
+      "GetUrl": "https://kko.to/H7Y5xP67jv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T10:12:38",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081226?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
