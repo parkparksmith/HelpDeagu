@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 10:12:38",
+  "created_date": "2026-12-18 10:12:43",
   "list": [
-    {
-      "No": 15079092,
-      "Title": "롯데잇츠)오늘 내일 새우버거2개 7800원",
-      "ViewCount": 692,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T10:23:00",
-      "GetUrl": "https://www.lotteeatz.com/event/main/selectEvent/18629\r\nhttps://www.lotteeatz.com",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:38:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079092?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079077,
       "Title": "[기타] 한돈 목살 / 1키로 / 14,460원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:12:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081226?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081230,
+      "Title": "[기타] 미정당 국물떡볶이/ 가래떡떡볶이 / 1,980원",
+      "ViewCount": 612,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-18T10:02:00",
+      "GetUrl": "https://abr.ge/wfqd6vm\r\nhttps://abr.ge/g4lz4zt",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T10:12:43",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081230?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
