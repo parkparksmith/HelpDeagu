@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-18 09:12:34",
+  "created_date": "2026-12-18 09:12:36",
   "list": [
-    {
-      "No": 15078998,
-      "Title": "[기타] 기탄교육 오.무.나) 10시 <안녕 1월!> 1000명 무료나눔",
-      "ViewCount": 727,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-17T09:53:00",
-      "GetUrl": "https://m.gitan.co.kr/Goods/Free?Id=17363",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:08:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15078998?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15079034,
-      "Title": "[화려한우] 육회 / 400g / 15,910원 / (+ 적립금 4,100원정도)",
-      "ViewCount": 650,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-17T10:03:00",
-      "GetUrl": "https://naver.me/x7eY4Lmj",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:09:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079034?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15078928,
       "Title": "[쿠팡] 바닐라코 클린잇제로 클렌징밤 오리지널 / 180ml / 4개 / 35,360원 / 와우전용쿠폰적용시",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T09:12:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081074?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081054,
+      "Title": "[쿠팡] 방한 양말 / 3켤레 / 3200원",
+      "ViewCount": 874,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-18T08:52:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jzlyJAQtvU",
+      "SentDate": "2026-12-18T09:12:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081054?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15080953,
+      "Title": "[네이버] 리디캐시 1,2,3,5만원권 7프로 1만 / 9300원",
+      "ViewCount": 395,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-18T07:50:00",
+      "GetUrl": "https://naver.me/5imGHBUr\r\nhttps://naver.me/5RAI6fpO\r\nhttps://naver.me/F4W7udlT\r\nhttps://naver.me/xjYstosY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T09:12:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080953?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
