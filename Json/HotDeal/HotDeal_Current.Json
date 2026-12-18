@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 14:02:35",
+  "created_date": "2026-12-18 14:02:37",
   "list": [
-    {
-      "No": 15079703,
-      "Title": "[네이버] 블루독 불라디벨벳 / 13,800원 / 유배",
-      "ViewCount": 847,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-17T14:10:00",
-      "GetUrl": "https://naver.me/xrzJpYsL",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T14:58:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079703?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079810,
       "Title": "[기타] 국내산 한입 등갈비 구이&찜용 / 1kg(냉장) / 11,000원 / 품절))",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T14:02:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081769?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081732,
+      "Title": "[네이버] 일리)(임박)일리 네스호환 캡슐 / 50입 / 5000원 / (유배)",
+      "ViewCount": 728,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-18T13:24:00",
+      "GetUrl": "https://m.brand.naver.com/illykorea/products/13954413967",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T14:02:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081732?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
