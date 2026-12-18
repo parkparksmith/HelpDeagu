@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 19:02:37",
+  "created_date": "2026-12-18 19:32:36",
   "list": [
-    {
-      "No": 15080432,
-      "Title": "[기타] 제주 삼다수 블루 / 2L 12입 / 9760원 / 무배",
-      "ViewCount": 584,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-17T20:34:00",
-      "GetUrl": "https://naver.me/58qnoaUm",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T20:48:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080432?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080386,
       "Title": "[지마켓] 국내산 생표고버섯 실속 2kg 표고 파지 가정용 / 8730원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T19:02:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082359?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15082406,
+      "Title": "[쿠팡] 키즈 기모 히트텍 내복 / 5900원",
+      "ViewCount": 718,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-18T19:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=45428235&itemId=162300198&vendorItemId=93941538324&traceid=V0-153-cb411e389fba31a1&requestid=20261218192251590119635038&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-18T19:32:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082406?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
