@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-18 10:12:43",
+  "created_date": "2026-12-18 10:22:37",
   "list": [
-    {
-      "No": 15079077,
-      "Title": "[기타] 한돈 목살 / 1키로 / 14,460원",
-      "ViewCount": 796,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-17T10:18:00",
-      "GetUrl": "https://mall.epost.go.kr/mo/event/2026/40thEvent.do?throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA2008856&pavlnDivCd=02&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=103202301\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA2008856&#38;pavlnDivCd=02&#38;goodsDispTypeCd=&#38;goodsDispTypeDtlCd=&#38;ctgryCd=103202301",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-17T10:38:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15079077?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15079120,
       "Title": "[쿠팡] 빈츠 / 204g 24개입 2통 / 7,200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-18T10:12:43",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081230?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15081236,
+      "Title": "[기타] 목우촌 주부9단 살코기햄 / 1kg, 2개 / 14,450원",
+      "ViewCount": 567,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-18T10:04:00",
+      "GetUrl": "https://naver.me/F6QKmIRb\r\nhttps://naver.me/GuC3rcPY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-18T10:22:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081236?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
