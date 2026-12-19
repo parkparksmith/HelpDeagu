@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 19:51:32",
+  "created_date": "2026-12-19 19:51:34",
   "list": [
-    {
-      "No": 15081677,
-      "Title": "[기타] 일리카페)(임박) 일리 네스호환캡슐-인텐소룽고 / 50입 / 5000원 / !!!!",
-      "ViewCount": 724,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T12:54:00",
-      "GetUrl": "https://m.shop.illycaffe.co.kr/goods/goods_view.php?goodsNo=1000001456",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T13:12:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081677?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081610,
       "Title": "[쿠팡] 농심 하우스 바몬드카레 약간매운맛 / 115g / 3개 / 5,920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T19:51:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083860?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083728,
+      "Title": "[11번가] 나무야나무야 3겹 도톰한 무향, 30m, 30롤 / 3개 / 23,610원 / 티할인 토스,페이코할인가",
+      "ViewCount": 503,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-19T17:02:00",
+      "GetUrl": "http://www.11st.co.kr/products/6724839871/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6724839871%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T19:51:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083728?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
