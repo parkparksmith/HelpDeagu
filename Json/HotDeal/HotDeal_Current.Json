@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 21:01:32",
+  "created_date": "2026-12-19 21:21:31",
   "list": [
-    {
-      "No": 15081518,
-      "Title": "[떠리몰] 요거프레소 카페모카 / 200ml x 20컵 / 7990원 / 품절 무배",
-      "ViewCount": 607,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T11:44:00",
-      "GetUrl": "https://thirtymall.com/detail?id=138893617",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D138893617",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T13:42:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081518?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081769,
       "Title": "[네이버] 일리)(임박) 일리 / 30p / 8970원 / (유배)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9727757197&itemId=29110394037&vendorItemId=96035141837&traceid=V0-153-e39af0420022c8ae&requestid=20261219195150068030740615&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-19T21:01:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083958?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083900,
+      "Title": "[쿠팡] 마녀공장 퓨어 소이빈 클렌징 밀크 / 200ml / 2개 / 15900원",
+      "ViewCount": 538,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-19T19:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8379646335&itemId=28566029199&vendorItemId=95510487533&traceid=V0-153-9066c1127a3918f8&requestid=20261219192145103139379729&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-19T21:21:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083900?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
