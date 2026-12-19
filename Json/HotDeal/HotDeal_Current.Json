@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 14:21:31",
+  "created_date": "2026-12-19 14:31:32",
   "list": [
-    {
-      "No": 15081393,
-      "Title": "[네이버] 빕스 바베큐 폭립 오리지날 / 450g / 8,980원 / 쿠폰타겟",
-      "ViewCount": 1114,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-18T11:00:00",
-      "GetUrl": "https://naver.me/5yhfOJuk",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T11:12:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081393?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081424,
       "Title": "[네이버] 주말 배송 쿠폰 / 생필품 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jBalif9JQG",
       "SentDate": "2026-12-19T14:21:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083237?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15083512,
+      "Title": "[기타] 동원참치 / 150g 10캔 / 16,500원",
+      "ViewCount": 710,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-19T14:15:00",
+      "GetUrl": "https://naver.me/GzdABdhg\r\nhttps://naver.me/Fso28Pvv\r\nhttps://naver.me/FBMtYPcc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T14:31:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083512?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
