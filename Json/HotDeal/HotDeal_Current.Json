@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:48",
+  "created_date": "2026-12-19 10:12:52",
   "list": [
-    {
-      "No": 15080832,
-      "Title": "[지마켓] 배스킨라빈스 홀리데이 스노우맨 / 5400원 무배",
-      "ViewCount": 2464,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-18T01:03:00",
-      "GetUrl": "https://m.gmarket.co.kr/vi/product/4930742366",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F4930742366",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:24:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080832?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080824,
       "Title": "[기타] 진주시장) 알부자집 무항생제 계란 대란 60구 (산란후 며칠지남) / 10,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA57Xffclg",
       "SentDate": "2026-12-19T10:12:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082955?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082949,
+      "Title": "[쿠팡] 마우스 / 1880원",
+      "ViewCount": 1478,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-19T07:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jA58gyA2tE",
+      "SentDate": "2026-12-19T10:12:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082949?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
