@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:13:02",
+  "created_date": "2026-12-19 10:13:06",
   "list": [
-    {
-      "No": 15080820,
-      "Title": "[네이버] 오아 에어리소닉 BLDC 플라즈마 헤어 드라이기 / 35820원",
-      "ViewCount": 2021,
-      "LikeCount": 50,
-      "WroteDate": "2026-12-18T00:46:00",
-      "GetUrl": "https://naver.me/FtoUtGiJ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:24:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080820?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080773,
       "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T10:13:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082905?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082902,
+      "Title": "[컬리N마트] 5천원 시크릿쿠폰 + 천원딜 60% 쿠폰 받으세요",
+      "ViewCount": 4071,
+      "LikeCount": 50,
+      "WroteDate": "2026-12-19T01:31:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://shopping.naver.com/bridge/s/FaelA8RY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:13:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082902?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
