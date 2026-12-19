@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 13:31:32",
+  "created_date": "2026-12-19 14:11:32",
   "list": [
-    {
-      "No": 15081244,
-      "Title": "[기타] 헬로키티 온열 장패드 산리오 / 23,900원",
-      "ViewCount": 784,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T10:06:00",
-      "GetUrl": "https://m.10x10.co.kr/category/category_itemprd.asp?itemid=6350428\r\nhttps://m.sktmembership.co.kr/l/RFIHQr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T10:42:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081244?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081169,
       "Title": "[쿠팡] 아임힐링 오르조 유기농 한잔용 보리차 / 700mg / 30개입 / 8,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T13:31:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083358?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083464,
+      "Title": "[쿠팡] 고무장갑 양손세트, 그레이, 중(M) / 5세트 / 5520원",
+      "ViewCount": 612,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-19T13:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBk3OL1qU0",
+      "SentDate": "2026-12-19T14:11:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083464?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
