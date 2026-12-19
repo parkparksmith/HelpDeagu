@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 19:51:34",
+  "created_date": "2026-12-19 20:01:31",
   "list": [
-    {
-      "No": 15081610,
-      "Title": "[쿠팡] 농심 하우스 바몬드카레 약간매운맛 / 115g / 3개 / 5,920원",
-      "ViewCount": 583,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T12:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8402488885&itemId=15361929867&vendorItemId=91454218512&traceid=V0-153-b7a67bb01d7427af&requestid=20261218122244723146528992&token=31850C%7CGM&pt=0&slot=2",
-      "SentDate": "2026-12-18T13:12:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081610?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081488,
       "Title": "[지마켓] 산채만 곤드레 나물밥 / 10봉 / 16,890원 / (시크릿중복쿠폰)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T19:51:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083728?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15083878,
+      "Title": "[쿠팡] 브리츠 오픈형 무선 블루투스 이어폰 / 11,850원",
+      "ViewCount": 561,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-19T19:02:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBIDVXe3OK",
+      "SentDate": "2026-12-19T20:01:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083878?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
