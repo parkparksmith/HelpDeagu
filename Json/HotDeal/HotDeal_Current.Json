@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:13:06",
+  "created_date": "2026-12-19 10:13:11",
   "list": [
-    {
-      "No": 15080773,
-      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
-      "ViewCount": 5977,
-      "LikeCount": 108,
-      "WroteDate": "2026-12-18T00:02:00",
-      "GetUrl": "https://get.toss.im/_m/NO9g8dj9\r\nhttps://toss.im/_m/NO9g8dj9",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:25:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080773?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15080772,
       "Title": "[우체국] 애플진 경북직송 부사 세척사과 2kg (9-13과) / 7960원 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T10:13:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082902?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082901,
+      "Title": "[네이버/헬스헬퍼] 맥스컷 프로 크롬 추성훈 다이어트 혈당 체지방 컷팅제 18캡슐 / 3100원",
+      "ViewCount": 1238,
+      "LikeCount": 21,
+      "WroteDate": "2026-12-19T01:31:00",
+      "GetUrl": "https://naver.me/5reeQoXB",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:13:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082901?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
