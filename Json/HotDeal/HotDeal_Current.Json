@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:52",
+  "created_date": "2026-12-19 10:13:02",
   "list": [
-    {
-      "No": 15080824,
-      "Title": "[기타] 진주시장) 알부자집 무항생제 계란 대란 60구 (산란후 며칠지남) / 10,000원",
-      "ViewCount": 1126,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T00:50:00",
-      "GetUrl": "https://naver.me/FNtTH6AP",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:24:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080824?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080820,
       "Title": "[네이버] 오아 에어리소닉 BLDC 플라즈마 헤어 드라이기 / 35820원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA58gyA2tE",
       "SentDate": "2026-12-19T10:12:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082949?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082905,
+      "Title": "[배달의민족] 배민클럽 미가입 + 주문한지 오래된 계정 2만원 할인쿠폰 / (타겟)",
+      "ViewCount": 6480,
+      "LikeCount": 222,
+      "WroteDate": "2026-12-19T01:33:00",
+      "GetUrl": "https://play.google.com/store/apps/details?id=com.sampleapp\r\nhttps://point.pay.naver.com/coupon/home/online",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:13:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082905?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
