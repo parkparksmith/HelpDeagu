@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 23:31:32",
+  "created_date": "2026-12-20 00:01:34",
   "list": [
-    {
-      "No": 15081996,
-      "Title": "[쿠팡] 130 140 가능 / 5,370원",
-      "ViewCount": 948,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-18T15:33:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jzOPDWUQaP",
-      "SentDate": "2026-12-18T15:52:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081996?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082001,
       "Title": "[쿠팡] 내복 / 5,420원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T23:31:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084252?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084313,
+      "Title": "[기타] 예스24)주말상픔권4500원~빵도둑세상에서제일재밌는종이접기 / 12,500원",
+      "ViewCount": 360,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-19T23:43:00",
+      "GetUrl": "https://www.yes24.com/product/goods/203278418\r\nhttps://event.yes24.com/yesbenefit\r\nhttps://event.yes24.com/yesWeek\r\nhttps://event.yes24.com/earlyReader\r\nhttps://event.yes24.com/template?eventNo=278803\r\nhttps://event.yes24.com/template?eventNo=278656\r\nhttps://www.yes24.com",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=yes24&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.yes24.com%2Fproduct%2Fgoods%2F203278418",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T00:01:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084313?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
