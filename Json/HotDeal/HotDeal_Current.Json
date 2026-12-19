@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 11:01:32",
+  "created_date": "2026-12-19 11:11:31",
   "list": [
-    {
-      "No": 15081074,
-      "Title": "[기타] 윈도우 정전기스티커 트리 / 500원",
-      "ViewCount": 776,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T08:57:00",
-      "GetUrl": "https://emart.kr/1bJOQ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T09:12:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081074?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081054,
       "Title": "[쿠팡] 방한 양말 / 3켤레 / 3200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T11:01:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083195?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083209,
+      "Title": "[지마켓] 메가MGC커피 엠지씨네 컵어묵탕 / 2,640원 / 20%할인",
+      "ViewCount": 642,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-19T10:55:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4926921200",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926921200",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T11:11:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083209?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
