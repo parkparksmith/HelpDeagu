@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 11:41:31",
+  "created_date": "2026-12-19 12:01:31",
   "list": [
-    {
-      "No": 15081159,
-      "Title": "[지마켓] 하남쭈꾸미 보통매운맛 / 500gX3팩 + 매운맛 500gX2팩 / 44010원",
-      "ViewCount": 645,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-18T09:35:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4851302495",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4851302495",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T09:42:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081159?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081190,
       "Title": "[기타] 알디콤 숙취해소제 / 6개 / 5350원 / 네멤무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jBalhs28lw",
       "SentDate": "2026-12-19T11:41:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083238?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083250,
+      "Title": "[쿠팡] Gin no 사랑하는 마들렌 / 20개 / 5,430원",
+      "ViewCount": 1058,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-19T11:15:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBa3rBmDBs",
+      "SentDate": "2026-12-19T12:01:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083250?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
