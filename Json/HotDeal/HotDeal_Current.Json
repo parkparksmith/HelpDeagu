@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-19 10:21:35",
+  "created_date": "2026-12-19 10:21:36",
   "list": [
-    {
-      "No": 15080768,
-      "Title": "[네이버] 멤버십 쿠폰팩 받으세요",
-      "ViewCount": 5163,
-      "LikeCount": 73,
-      "WroteDate": "2026-12-18T00:01:00",
-      "GetUrl": "https://naver.me/5FDukhAv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:25:13",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080768?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
-    {
-      "No": 15080755,
-      "Title": "[쿠팡] 도브 센서티브 뷰티 바, 106g, 16개입 / 21100원(원래 22070원) 더 떨어짐.",
-      "ViewCount": 1055,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-17T23:59:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8207856682&itemId=26907389236&vendorItemId=91727617651&traceid=V0-153-0cdf8a0b818f8f7b&requestid=20261218082518748293764022&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T08:25:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080755?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15081005,
       "Title": "쿠팡) 피지오겔 맨 올인원로션 18710+ 립앤아이 클렌징티슈 2420= 11130 2만이상1만쿠폰.",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T10:21:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083120?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083114,
+      "Title": "[산해직송] 경북 시나노골드 사과 2kg / 1,950원",
+      "ViewCount": 512,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-19T10:06:00",
+      "GetUrl": "https://naver.me/GahIrb97",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:21:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083114?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083029,
+      "Title": "[쿠팡] 캔따개 병뚜껑 열기 세트 / 4440원",
+      "ViewCount": 740,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-19T09:05:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jA6b7ybwfA",
+      "SentDate": "2026-12-19T10:21:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083029?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
