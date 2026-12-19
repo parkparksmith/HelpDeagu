@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 14:11:32",
+  "created_date": "2026-12-19 14:11:34",
   "list": [
-    {
-      "No": 15081169,
-      "Title": "[쿠팡] 아임힐링 오르조 유기농 한잔용 보리차 / 700mg / 30개입 / 8,900원",
-      "ViewCount": 563,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-18T09:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7480978890&itemId=19540994999&vendorItemId=86638734848&traceid=V0-153-06b0ea6317b7acc4&requestid=20261218094311128321176049&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T10:42:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081169?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081168,
       "Title": "[쿠팡] 달바미스트 / 100ml / 2개 / 29,830원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jBk3OL1qU0",
       "SentDate": "2026-12-19T14:11:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083464?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083454,
+      "Title": "[지마켓] 피코크 떡갈비 신세계푸드 / 450gx6팩 / 18,950원 / (시크릿쿠폰 타겟)",
+      "ViewCount": 412,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-19T13:33:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2260672637",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2260672637",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T14:11:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083454?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
