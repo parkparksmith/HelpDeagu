@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 18:41:33",
+  "created_date": "2026-12-19 19:51:32",
   "list": [
-    {
-      "No": 15081641,
-      "Title": "[쿠팡] 뉴발란스키즈 Classic Sports 후드 패딩 점퍼 / 29,110원",
-      "ViewCount": 2208,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-18T12:42:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8383145543&itemId=24227157818&vendorItemId=93564160372&traceid=V0-153-db158b9d2f3b55b8&requestid=20261218130241134280931975&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T13:02:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081641?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081677,
       "Title": "[기타] 일리카페)(임박) 일리 네스호환캡슐-인텐소룽고 / 50입 / 5000원 / !!!!",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T18:41:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083658?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083860,
+      "Title": "[네이버] 온돌리바 스토어 유기농 엑스트라버진 올리브유 / 500ml 3병+스틱1박스 / 29,900원",
+      "ViewCount": 461,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-19T18:50:00",
+      "GetUrl": "https://m.brand.naver.com/ondoliva/products/12201110072",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T19:51:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083860?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
