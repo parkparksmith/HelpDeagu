@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 14:31:34",
+  "created_date": "2026-12-19 15:11:33",
   "list": [
-    {
-      "No": 15081400,
-      "Title": "[기타] 뷰티 15매 / 2000원 / 무배",
-      "ViewCount": 375,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-18T11:02:00",
-      "GetUrl": "https://naver.me/xEXmfyBb",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T11:22:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081400?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081433,
       "Title": "[쿠팡] 삼양라면 오리지널 컵 / 65g, 24개 / 14100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8816275548&itemId=26747504680&vendorItemId=96365691286&traceid=V0-153-ec9bbcf1beffc837&requestid=20261219141138140283193430&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-19T14:31:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083489?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083546,
+      "Title": "[기타] 잉가 워터 글로우 틴트 / 3,900원 / 무배",
+      "ViewCount": 654,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-19T14:39:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/Gi0VPu8I\r\nhttps://shopping.naver.com/bridge/s/Gi0VPu8I",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T15:11:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083546?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
