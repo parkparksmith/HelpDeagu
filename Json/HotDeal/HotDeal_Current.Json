@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:09",
+  "created_date": "2026-12-19 10:12:18",
   "list": [
-    {
-      "No": 15080908,
-      "Title": "[네이버] 정관장 체험딜 콜라겐4포 / 3500원 / 무배",
-      "ViewCount": 922,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-18T06:40:00",
-      "GetUrl": "https://naver.me/GB3QWOcD",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:23:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080908?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080906,
       "Title": "[지마켓] 품절ㅠ 티니핑 미니폰 / 56900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA545Qv6ho",
       "SentDate": "2026-12-19T10:12:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083027?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083008,
+      "Title": "[쿠팡] 어반드레스 힙한바지 핫딜!! / 36,630원",
+      "ViewCount": 3575,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-19T08:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jA55IESG3U",
+      "SentDate": "2026-12-19T10:12:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083008?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
