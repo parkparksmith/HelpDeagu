@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:40",
+  "created_date": "2026-12-19 10:12:44",
   "list": [
-    {
-      "No": 15080837,
-      "Title": "[해피포인트] 파리바게뜨 KB국민카드로 1만원이상 결제하면 매일 전제품 7천원 할인쿠폰 받으세요",
-      "ViewCount": 3861,
-      "LikeCount": 287,
-      "WroteDate": "2026-12-18T01:09:00",
-      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=7e74376019a331b424d306064b1308ff",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:24:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080837?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080835,
       "Title": "[해피포인트] 파리바게뜨 베리밤 케이크 / 1천원 선착 오전 10시",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA57lA5CW4",
       "SentDate": "2026-12-19T10:12:39",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082962?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082959,
+      "Title": "[쿠팡] 휴대폰 거치대 블랙 / 2개 / 5000원",
+      "ViewCount": 1684,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-19T07:32:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jA57D6jFw4",
+      "SentDate": "2026-12-19T10:12:43",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082959?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
