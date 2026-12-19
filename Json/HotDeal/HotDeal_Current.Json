@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:21:44",
+  "created_date": "2026-12-19 10:31:32",
   "list": [
-    {
-      "No": 15080684,
-      "Title": "[쿠팡] 제이엠솔루션 더 이펙트 PDRN 탄력 세럼 / 30ml / 2개 3세트 / 19,950원",
-      "ViewCount": 1241,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-17T23:03:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9341598473&itemId=27713824154&vendorItemId=94670126508&traceid=V0-153-daa9390575520aca&requestid=20261217230907666036248365&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T08:42:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080684?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15081010,
       "Title": "[기타] 로쏘 알불라 멀티백 / 25L / 4,940원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA6Lu5CxzM",
       "SentDate": "2026-12-19T10:21:43",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083050?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083123,
+      "Title": "[네이버] 푸드페스타 쿠폰 받으세요",
+      "ViewCount": 1193,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-19T10:13:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8cZ7vc\r\nhttps://shopping.naver.com/bridge/s/5c8cZ7vc",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:31:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083123?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
