@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:18",
+  "created_date": "2026-12-19 10:12:22",
   "list": [
-    {
-      "No": 15080906,
-      "Title": "[지마켓] 품절ㅠ 티니핑 미니폰 / 56900원",
-      "ViewCount": 1316,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-18T06:39:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4941364106",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941364106",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:23:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080906?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080889,
       "Title": "[지마켓] 캐치티니핑 쥬얼스타 뮤즈핑 피규어 / 47,900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA55IESG3U",
       "SentDate": "2026-12-19T10:12:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083008?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083002,
+      "Title": "[쿠팡] 르크루제 원형냄비, 18cm, 피스타치오, 1개 / 139000원",
+      "ViewCount": 1834,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-19T08:32:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jA552W7k0y",
+      "SentDate": "2026-12-19T10:12:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083002?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
