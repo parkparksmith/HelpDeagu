@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 12:01:31",
+  "created_date": "2026-12-19 12:01:33",
   "list": [
-    {
-      "No": 15081190,
-      "Title": "[기타] 알디콤 숙취해소제 / 6개 / 5350원 / 네멤무배",
-      "ViewCount": 663,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-18T09:46:00",
-      "GetUrl": "https://m.brand.naver.com/apeakstore/products/13934464961",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T10:02:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081190?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081216,
       "Title": "[11번가] 실사유 탑텐키즈 맨투맨등 / 1810원~ / 세벌 무배 (120호위주)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jBa3rBmDBs",
       "SentDate": "2026-12-19T12:01:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083250?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083246,
+      "Title": "[쿠팡] 후지야 모닝맘 아사이 / 50g 10개 / 5,470원",
+      "ViewCount": 868,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-19T11:13:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBa3r5DSeq",
+      "SentDate": "2026-12-19T12:01:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083246?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
