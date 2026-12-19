@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 14:11:34",
+  "created_date": "2026-12-19 14:21:31",
   "list": [
-    {
-      "No": 15081168,
-      "Title": "[쿠팡] 달바미스트 / 100ml / 2개 / 29,830원",
-      "ViewCount": 455,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-18T09:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9304025604&itemId=28759726957&vendorItemId=95698334613&traceid=V0-153-e70479976c891be5&requestid=20261218095315828280935836&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T10:42:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081168?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081393,
       "Title": "[네이버] 빕스 바베큐 폭립 오리지날 / 450g / 8,980원 / 쿠폰타겟",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T14:11:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083454?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083237,
+      "Title": "[쿠팡] Kyoto Sadou 말차당고10개입 / 5350원",
+      "ViewCount": 807,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-19T11:08:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBalif9JQG",
+      "SentDate": "2026-12-19T14:21:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083237?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
