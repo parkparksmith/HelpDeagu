@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 20:01:31",
+  "created_date": "2026-12-19 20:11:32",
   "list": [
-    {
-      "No": 15081488,
-      "Title": "[지마켓] 산채만 곤드레 나물밥 / 10봉 / 16,890원 / (시크릿중복쿠폰)",
-      "ViewCount": 377,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-18T11:34:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2598668818",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2598668818",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T13:12:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081488?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081691,
       "Title": "[기타] 일리캡슐 60p / 17900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jBIDVXe3OK",
       "SentDate": "2026-12-19T20:01:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083878?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083891,
+      "Title": "[쿠팡] 나인웨어 국산 올디너리 테이블 소스볼 세트 / 4P / 2세트 / 11,810원",
+      "ViewCount": 953,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-19T19:09:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBIDU2KSVU",
+      "SentDate": "2026-12-19T20:11:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083891?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
