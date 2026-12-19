@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 00:31:36",
+  "created_date": "2026-12-20 00:31:40",
   "list": [
-    {
-      "No": 15082067,
-      "Title": "[기타] 네이버페이 연말케이크 할인 이벤트(기간,유의사항등 확인)",
-      "ViewCount": 851,
-      "LikeCount": 57,
-      "WroteDate": "2026-12-18T16:03:00",
-      "GetUrl": "https://naver.me/xLNGhYG7",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T16:12:41",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082067?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082062,
       "Title": "[쿠팡] 사푸토 스트링 치즈 라이트 / 23.6g / 12개입, 4개 / 15,100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T00:31:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084351?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084358,
+      "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 쿠킨 모닝와이드 사각계란팬 / 7,610원",
+      "ViewCount": 639,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-20T00:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8611001386&itemId=24975508339&vendorItemId=94464972451&traceid=V0-153-5a9caf6b793c4baa&requestid=20261220003143668094364161&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-20T00:31:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084358?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
