@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 13:01:33",
+  "created_date": "2026-12-19 13:11:32",
   "list": [
-    {
-      "No": 15081236,
-      "Title": "[기타] 목우촌 주부9단 살코기햄 / 1kg, 2개 / 14,450원",
-      "ViewCount": 567,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-18T10:04:00",
-      "GetUrl": "https://naver.me/F6QKmIRb\r\nhttps://naver.me/GuC3rcPY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T10:22:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081236?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081245,
       "Title": "[기타] 비비고 사골곰탕 / 500g 18개 / 14,720원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T13:01:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083355?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083375,
+      "Title": "[쿠팡] 비비고 도톰 동그랑땡 (냉동) / 795g, 3개 / 18550원 / 와우무배",
+      "ViewCount": 708,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-19T12:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8275202951&itemId=23883951156&vendorItemId=90906794084&traceid=V0-153-baf61821251c2ca8&requestid=20261219125137998035751804&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-19T13:11:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083375?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
