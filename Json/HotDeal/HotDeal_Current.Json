@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 15:11:33",
+  "created_date": "2026-12-19 15:31:33",
   "list": [
-    {
-      "No": 15081433,
-      "Title": "[쿠팡] 삼양라면 오리지널 컵 / 65g, 24개 / 14100원",
-      "ViewCount": 195,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-18T11:14:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8167992982&itemId=20474568737&vendorItemId=84994381787&traceid=V0-153-4a1155bfe27788d9&requestid=20261218112241590052690604&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T11:22:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081433?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081490,
       "Title": "무신사) 파티온 노스카나인 트러블 크림 5ml × 60개 4천원 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T15:11:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083546?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083559,
+      "Title": "[기타] 피너츠 수영복+모자 세트 / 15,120원",
+      "ViewCount": 885,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-19T14:49:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xk9DijlP\r\nhttps://shopping.naver.com/bridge/s/xk9DijlP",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T15:31:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083559?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
