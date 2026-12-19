@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 17:01:31",
+  "created_date": "2026-12-19 17:11:33",
   "list": [
-    {
-      "No": 15081454,
-      "Title": "[쿠팡] 부리나 포켓형 손난로 일반형 / 90g, 30개 / 5,500원",
-      "ViewCount": 603,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-18T11:24:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jzwXAvINUa",
-      "SentDate": "2026-12-18T12:22:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081454?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081444,
       "Title": "[기타] 란도린 섬유탈취제 클래식플로랄 / 370ml / 8900원 / 핫딜",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T17:01:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083709?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083683,
+      "Title": "[지마켓] 광천김 올리브유 녹차 대용량 도시락김 / 5g 72봉 / 15,420원 / 쿠폰타겟",
+      "ViewCount": 672,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-19T16:30:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1561054893",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1561054893",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T17:11:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083683?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
