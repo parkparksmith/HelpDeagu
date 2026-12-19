@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:12:22",
+  "created_date": "2026-12-19 10:12:30",
   "list": [
-    {
-      "No": 15080889,
-      "Title": "[지마켓] 캐치티니핑 쥬얼스타 뮤즈핑 피규어 / 47,900원 / 무배",
-      "ViewCount": 1565,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-18T04:37:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4936701452",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936701452",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:23:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15080889?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15080856,
       "Title": "[쿠팡] iiGEN 빨간 채점펜 5개 / 2,750원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jA552W7k0y",
       "SentDate": "2026-12-19T10:12:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083002?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15082980,
+      "Title": "[이마트 오프] 위치쿡 통3중 스테인리스 프라이팬 3개 / 12000원",
+      "ViewCount": 2190,
+      "LikeCount": 28,
+      "WroteDate": "2026-12-19T08:03:00",
+      "GetUrl": "https://emart.kr/1ip8H",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:12:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082980?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
