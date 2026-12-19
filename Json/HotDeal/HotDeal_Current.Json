@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 12:41:31",
+  "created_date": "2026-12-19 13:01:33",
   "list": [
-    {
-      "No": 15081230,
-      "Title": "[기타] 미정당 국물떡볶이/ 가래떡떡볶이 / 1,980원",
-      "ViewCount": 612,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-18T10:02:00",
-      "GetUrl": "https://abr.ge/wfqd6vm\r\nhttps://abr.ge/g4lz4zt",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T10:12:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081230?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081236,
       "Title": "[기타] 목우촌 주부9단 살코기햄 / 1kg, 2개 / 14,450원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T12:41:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083350?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083355,
+      "Title": "[지마켓] 삼다수 24펫 (유라벨/무라벨 랜덤발송) / 2L / 17060원 / 무배",
+      "ViewCount": 584,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-19T12:31:00",
+      "GetUrl": "https://m.gmarket.co.kr/vi/product/2315162136",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F2315162136",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T13:01:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083355?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
