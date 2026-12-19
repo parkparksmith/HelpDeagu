@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 22:31:32",
+  "created_date": "2026-12-19 23:01:33",
   "list": [
-    {
-      "No": 15081679,
-      "Title": "[기타] 일리 캡슐 / 36p / 12,600원 / (임박) (캡슐당350원)",
-      "ViewCount": 863,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-18T12:57:00",
-      "GetUrl": "https://m.shop.illycaffe.co.kr/goods/goods_view.php?goodsNo=1000001629",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T15:32:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081679?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15081974,
       "Title": "[쿠팡] 크리스마스 헤어 머리핀 5종 세트 / 5종 세트 / 3990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T22:31:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084169?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083868,
+      "Title": "[쿠팡] 자갈치 / 141g / 8개 / 12,080원",
+      "ViewCount": 589,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-19T18:58:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jBHVmLuLXE",
+      "SentDate": "2026-12-19T23:01:32",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083868?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
