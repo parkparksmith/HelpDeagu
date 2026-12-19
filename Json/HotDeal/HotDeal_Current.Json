@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 10:31:32",
+  "created_date": "2026-12-19 10:31:37",
   "list": [
-    {
-      "No": 15081010,
-      "Title": "[기타] 로쏘 알불라 멀티백 / 25L / 4,940원",
-      "ViewCount": 904,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-18T08:27:00",
-      "GetUrl": "https://emart.kr/1bo0q",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T08:52:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081010?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15080976,
       "Title": "[이마트] 게토레이 런 600ml*6입+소프트플라스크 / 3000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T10:31:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083123?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15083148,
+      "Title": "[알라딘] 룰렛 / 500원 / 최대 2000원",
+      "ViewCount": 388,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-19T10:24:00",
+      "GetUrl": "https://aladin.kr/ei/0Frt8\r\nhttps://aladin.kr/ei/2Frt8\r\nhttps://naver.me/FbVDKvSc?tc=shared_link",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T10:31:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083148?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
