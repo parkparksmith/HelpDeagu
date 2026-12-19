@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-19 21:51:38",
+  "created_date": "2026-12-19 22:21:34",
   "list": [
-    {
-      "No": 15081827,
-      "Title": "[쿠팡] 플레인 / 16개 / 16960원",
-      "ViewCount": 1076,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-18T14:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8567300930&itemId=24928052397&vendorItemId=91934256852&traceid=V0-153-d8f37da94ff886fc&requestid=20261218142301284131396677&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-18T14:32:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15081827?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15081857,
       "Title": "[지마켓] 클래식 퍼프 스트랩 마블 라인드 크록스 / 25870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-19T21:51:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084140?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084171,
+      "Title": "[기타] 콕스타공식스토어 3구 계란말이 팬 / 9900원 / 품절",
+      "ViewCount": 1730,
+      "LikeCount": 21,
+      "WroteDate": "2026-12-19T22:10:00",
+      "GetUrl": "https://naver.me/F6QVAPyo",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-19T22:21:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084171?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
