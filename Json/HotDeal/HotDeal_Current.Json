@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 13:58:11",
+  "created_date": "2026-12-20 13:58:13",
   "list": [
-    {
-      "No": 15082901,
-      "Title": "[네이버/헬스헬퍼] 맥스컷 프로 크롬 추성훈 다이어트 혈당 체지방 컷팅제 18캡슐 / 3100원",
-      "ViewCount": 1238,
-      "LikeCount": 21,
-      "WroteDate": "2026-12-19T01:31:00",
-      "GetUrl": "https://naver.me/5reeQoXB",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T10:13:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082901?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15083120,
       "Title": "[롯데웰푸드] 칸쵸초코호빵 4입4봉다리 / 13392원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T13:58:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084895?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084882,
+      "Title": "[쿠팡] 규조토 발매트 / 3900원",
+      "ViewCount": 628,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-20T13:33:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCZIEFgAcC",
+      "SentDate": "2026-12-20T13:58:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084882?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
