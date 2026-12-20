@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 11:28:15",
+  "created_date": "2026-12-20 11:38:11",
   "list": [
-    {
-      "No": 15083094,
-      "Title": "[카카오톡딜] 메가커피 아이스 카페라떼 / 1900원",
-      "ViewCount": 2027,
-      "LikeCount": 27,
-      "WroteDate": "2026-12-19T09:52:00",
-      "GetUrl": "https://gift.kakao.com/product/14738000?input_channel_id=20056\r\nhttps://kakao.com/product/14738000?input_channel_id=20056",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T10:11:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083094?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083036,
       "Title": "[쿠팡] 100p + 투명파우치 블랙 / 4750원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T11:28:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084713?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084695,
+      "Title": "롯데웰푸드) 의성마늘프랑크 꼬치 오리지널, 70g, 20개 네멤 12160원 무배",
+      "ViewCount": 486,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-20T11:12:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://app.shopping.naver.com/bridge/s/xzHU3fOZ\r\nhttps://shopping.naver.com/bridge/s/xzHU3fOZ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T11:38:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084695?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
