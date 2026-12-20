@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 11:08:13",
+  "created_date": "2026-12-20 11:28:15",
   "list": [
-    {
-      "No": 15082895,
-      "Title": "[쿠팡] 더미식 비빔면 4팩(4개입) / 7,530원 / 핫딜이요!",
-      "ViewCount": 1151,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-19T01:17:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9278908794&itemId=19421899638&vendorItemId=92621248623&traceid=V0-153-118cac29a754f7dc&requestid=20261219012243365119637285&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-19T10:11:44",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082895?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15083094,
       "Title": "[카카오톡딜] 메가커피 아이스 카페라떼 / 1900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jCNzwM7CHk",
       "SentDate": "2026-12-20T11:08:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084647?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084713,
+      "Title": "[기타] 급냉 삼겹살 구이용 / 1kg / 7960원 / 무배",
+      "ViewCount": 166,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-20T11:25:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://app.shopping.naver.com/bridge/s/GtYXMXgM\r\nhttps://shopping.naver.com/bridge/s/GtYXMXgM\r\nhttps://app.shopping.naver.com/bridge/s/5Ifv9TQv\r\nhttps://shopping.naver.com/bridge/s/5Ifv9TQv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T11:28:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084713?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
