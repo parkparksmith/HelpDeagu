@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 18:48:11",
+  "created_date": "2026-12-20 19:28:10",
   "list": [
-    {
-      "No": 15083246,
-      "Title": "[쿠팡] 후지야 모닝맘 아사이 / 50g 10개 / 5,470원",
-      "ViewCount": 868,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-19T11:13:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jBa3r5DSeq",
-      "SentDate": "2026-12-19T12:01:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083246?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083274,
       "Title": "[쿠팡] 종이나라 모아색종이 / 80색 / 4000개 / 28,510원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T18:48:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085281?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085304,
+      "Title": "카카오선물하기 ) 파리바게뜨 제품교환권 36,000원 -> 26,800원",
+      "ViewCount": 538,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-20T19:02:00",
+      "GetUrl": "https://kko.to/YKCM3BU-fN",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T19:28:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085304?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
