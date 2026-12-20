@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 20:48:10",
+  "created_date": "2026-12-20 20:58:13",
   "list": [
-    {
-      "No": 15083350,
-      "Title": "[기타] 아메리카노(T) 2잔 + 아메리카노 1+1(T) 증정 쿠폰 추후 발송 / 8360원",
-      "ViewCount": 750,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-19T12:24:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GzdAtvVY\r\nhttps://shopping.naver.com/bridge/s/GzdAtvVY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T12:41:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083350?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083355,
       "Title": "[지마켓] 삼다수 24펫 (유라벨/무라벨 랜덤발송) / 2L / 17060원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=5058060338&itemId=6826855771&vendorItemId=92047016399&traceid=V0-153-a0e75e0345072c1d&requestid=20261220202828848141980130&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-20T20:48:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085416?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085426,
+      "Title": "[쿠팡] 라벨리아이스크림 인절미 빙수 / 4개 / 10800원",
+      "ViewCount": 854,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-20T20:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jDs1JjMIfc",
+      "SentDate": "2026-12-20T20:58:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085426?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
