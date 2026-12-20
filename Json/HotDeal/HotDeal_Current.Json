@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 10:58:24",
+  "created_date": "2026-12-20 11:08:11",
   "list": [
-    {
-      "No": 15082834,
-      "Title": "[우체국] 국내산 돼지 목살 / 1kg / 13,400원 / 무배",
-      "ViewCount": 427,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-19T00:07:00",
-      "GetUrl": "https://mall.epost.go.kr/mo/event/2026/40thEvent.do?throughSnsYn=Y\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1077827&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025400&ctgryCd=103202304\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1077827&#38;pavlnDivCd=02&#38;goodsDispTypeCd=03&#38;goodsDispTypeDtlCd=10025400&#38;ctgryCd=103202304",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T00:22:37",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082834?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082840,
       "Title": "[쿠팡] 브레프 디럭스 변기세정제 자스민 아쿠아 / 50g 3개 / 2,910원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T10:58:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084649?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084661,
+      "Title": "[쿠팡] 퀸센스 데일리 사각 후라이팬 그레이 27cm / 1세트 / 9,900원",
+      "ViewCount": 545,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-20T10:52:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCOjbxWCE8",
+      "SentDate": "2026-12-20T11:08:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084661?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
