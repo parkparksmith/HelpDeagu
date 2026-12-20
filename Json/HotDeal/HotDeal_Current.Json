@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-20 14:08:13",
+  "created_date": "2026-12-20 14:08:14",
   "list": [
-    {
-      "No": 15083114,
-      "Title": "[산해직송] 경북 시나노골드 사과 2kg / 1,950원",
-      "ViewCount": 512,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-19T10:06:00",
-      "GetUrl": "https://naver.me/GahIrb97",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T10:21:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083114?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15083029,
-      "Title": "[쿠팡] 캔따개 병뚜껑 열기 세트 / 4440원",
-      "ViewCount": 740,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-19T09:05:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jA6b7ybwfA",
-      "SentDate": "2026-12-19T10:21:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083029?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083050,
       "Title": "[쿠팡] 지도표성경 곱창김 4개 / 10990원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T14:08:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084904?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084903,
+      "Title": "[쿠팡] ELLE PARIS 여성 레이온 모크넥 긴팔 티셔츠 / 7580원 / (목티 답답한거 싫어하시는 분 강추)",
+      "ViewCount": 715,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-20T13:49:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6659802967&itemId=15283712608&vendorItemId=82504196304&traceid=V0-153-0322b4328155518e&requestid=20261220135821497106161932&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-20T14:08:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084903?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084739,
+      "Title": "[쿠팡] 워셔액 프레시 블루 / 1.8L 6개 / 10740원",
+      "ViewCount": 447,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-20T11:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCRRCTp4qO",
+      "SentDate": "2026-12-20T14:08:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084739?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
