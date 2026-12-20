@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 13:38:12",
+  "created_date": "2026-12-20 13:58:11",
   "list": [
-    {
-      "No": 15082902,
-      "Title": "[컬리N마트] 5천원 시크릿쿠폰 + 천원딜 60% 쿠폰 받으세요",
-      "ViewCount": 4071,
-      "LikeCount": 50,
-      "WroteDate": "2026-12-19T01:31:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://shopping.naver.com/bridge/s/FaelA8RY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T10:13:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082902?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15082901,
       "Title": "[네이버/헬스헬퍼] 맥스컷 프로 크롬 추성훈 다이어트 혈당 체지방 컷팅제 18캡슐 / 3100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jCXzWByX36",
       "SentDate": "2026-12-20T13:38:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084845?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084895,
+      "Title": "[기타] 에이븐 신규가입 와펜 볼캡 / 0원 / 배송비있음",
+      "ViewCount": 1262,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-20T13:45:00",
+      "GetUrl": "https://avenactive.co.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%99%80%ED%8E%9C-%EB%B3%BC%EC%BA%A1/525/category/157/display/1/",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T13:58:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084895?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
