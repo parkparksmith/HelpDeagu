@@ -1,91 +1,171 @@
 {
-  "created_date": "2026-12-20 11:30:00",
+  "created_date": "2026-12-20 21:00:03",
   "list": [
-    {
-      "No": 15084478,
-      "Title": "[기타] 해피포인트앱 x-mas 케이크 1천원딜 10시오픈",
-      "ViewCount": 6565,
-      "LikeCount": 149,
-      "WroteDate": "2026-12-20T08:26:00",
-      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
-      "ProfitLink": null,
-      "ShortenUrl": null
-    },
-    {
-      "No": 15084589,
-      "Title": "[네이버] 생생페스타 / 50%쿠폰 받으세요",
-      "ViewCount": 4299,
-      "LikeCount": 88,
-      "WroteDate": "2026-12-20T10:02:00",
-      "GetUrl": "https://naver.me/xLN80Dnv",
-      "ProfitLink": null,
-      "ShortenUrl": null
-    },
-    {
-      "No": 15084332,
-      "Title": "[네이버] 멤버십 쿠폰팩 / 홀리데이 쿠폰 받으세요",
-      "ViewCount": 4758,
-      "LikeCount": 81,
-      "WroteDate": "2026-12-20T00:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv",
-      "ProfitLink": null,
-      "ShortenUrl": null
-    },
     {
       "No": 15084667,
       "Title": "[기타] 해피포인트앱 예고.22일 00시 브랜드별 / 50% 쿠폰(선착순)",
-      "ViewCount": 1082,
-      "LikeCount": 92,
+      "ViewCount": 3183,
+      "LikeCount": 254,
       "WroteDate": "2026-12-20T10:54:00",
       "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15084384,
-      "Title": "[쿠팡] 필라델피아 크림치즈 / 16.67g×6개입, 4개 / 9,970원",
-      "ViewCount": 4421,
-      "LikeCount": 30,
-      "WroteDate": "2026-12-20T01:00:00",
-      "GetUrl": null,
+      "No": 15084478,
+      "Title": "[기타] 해피포인트앱 x-mas 케이크 1천원딜 10시오픈",
+      "ViewCount": 8103,
+      "LikeCount": 190,
+      "WroteDate": "2026-12-20T08:26:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
+      "No": 15084904,
+      "Title": "[기타] 시티브리즈 에어리 코튼 셔츠 / 1+1 / 8,413원 / 끝 신규가입+페이코+쿠폰적용",
+      "ViewCount": 7321,
+      "LikeCount": 135,
+      "WroteDate": "2026-12-20T13:49:00",
+      "GetUrl": "https://www.citybreeze.co.kr/product/detail.html?product_no=13301&cate_no=1671&display_group=1#none\r\nhttps://www.citybreeze.co.kr/product/detail.html?product_no=13301&#38;cate_no=1671&#38;display_group=1#none\r\nhttps://www.citybreeze.co.kr",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084589,
+      "Title": "[네이버] 생생페스타 / 50%쿠폰 받으세요",
+      "ViewCount": 7276,
+      "LikeCount": 135,
+      "WroteDate": "2026-12-20T10:02:00",
+      "GetUrl": "https://naver.me/xLN80Dnv",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084569,
+      "Title": "안아팜) 면역대장 시럽 2박스 22950원, 4박스 46500원 네멤 초초핫딜!!!",
+      "ViewCount": 3328,
+      "LikeCount": 108,
+      "WroteDate": "2026-12-20T09:47:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5PWERfha\r\nhttps://shopping.naver.com/bridge/s/5PWERfha",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084332,
+      "Title": "[네이버] 멤버십 쿠폰팩 / 홀리데이 쿠폰 받으세요",
+      "ViewCount": 5152,
+      "LikeCount": 89,
+      "WroteDate": "2026-12-20T00:01:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084953,
+      "Title": "[쿠팡] 투명수납함 / 12개 / 3,990원 / ( 정리 실사 )",
+      "ViewCount": 6577,
+      "LikeCount": 58,
+      "WroteDate": "2026-12-20T14:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9728500235&itemId=29112499511&vendorItemId=96263355838&traceid=V0-153-a614b6cb9bb044e3&requestid=20261220142817446240117317&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15084903,
+      "Title": "[쿠팡] ELLE PARIS 여성 레이온 모크넥 긴팔 티셔츠 / 7580원 / (목티 답답한거 싫어하시는 분 강추)",
+      "ViewCount": 4801,
+      "LikeCount": 75,
+      "WroteDate": "2026-12-20T13:49:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6659802967&itemId=15283712608&vendorItemId=82504196304&traceid=V0-153-0322b4328155518e&requestid=20261220135821497106161932&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
       "No": 15084573,
       "Title": "[기타] 배스킨라빈스 트리플 주니어 / 3900원 / 무배",
-      "ViewCount": 2855,
-      "LikeCount": 43,
+      "ViewCount": 5102,
+      "LikeCount": 64,
       "WroteDate": "2026-12-20T09:51:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15084351,
-      "Title": "[우체국] 더바른한끼 호떡쌀군만두 / 960g+960g / 8,340원 / 가격오름",
-      "ViewCount": 2222,
-      "LikeCount": 45,
-      "WroteDate": "2026-12-20T00:18:00",
-      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1071767&pavlnDivCd=02&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=104206000&searchTermCd=%EA%B5%B0%EB%A7%8C%EB%91%90",
+      "No": 15084832,
+      "Title": "[쿠팡] 포트메리온 스포드 크리스마스 트리 머그 기프트 세트 / 13,300원",
+      "ViewCount": 6019,
+      "LikeCount": 53,
+      "WroteDate": "2026-12-20T12:50:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCWRhwsS0i"
+    },
+    {
+      "No": 15084864,
+      "Title": "[쿠팡] 자석놀이 보드게임 / 4700원",
+      "ViewCount": 5440,
+      "LikeCount": 43,
+      "WroteDate": "2026-12-20T13:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCYZ9h9Uxo"
+    },
+    {
+      "No": 15084384,
+      "Title": "[쿠팡] 필라델피아 크림치즈 / 16.67g×6개입, 4개 / 9,970원",
+      "ViewCount": 5176,
+      "LikeCount": 36,
+      "WroteDate": "2026-12-20T01:00:00",
+      "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": null
     },
     {
-      "No": 15084358,
-      "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 쿠킨 모닝와이드 사각계란팬 / 7,610원",
-      "ViewCount": 3575,
-      "LikeCount": 30,
-      "WroteDate": "2026-12-20T00:23:00",
-      "GetUrl": null,
+      "No": 15084750,
+      "Title": "[기타] 헤어바디) 일리윤 세라마이드 아토 바디워시 리필 / 500ml 2입 / 9210원 / 무배",
+      "ViewCount": 2956,
+      "LikeCount": 57,
+      "WroteDate": "2026-12-20T11:48:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://app.shopping.naver.com/bridge/s/xB7xDWu3\r\nhttps://shopping.naver.com/bridge/s/xB7xDWu3\r\nhttps://app.shopping.naver.com/bridge/s/5o0G2oH6\r\nhttps://shopping.naver.com/bridge/s/5o0G2oH6",
       "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8611001386&itemId=24975508339&vendorItemId=94464972451&traceid=V0-153-5a9caf6b793c4baa&requestid=20261220003143668094364161&token=31850C%7CGM&pt=0&slot=1"
+      "ShortenUrl": null
+    },
+    {
+      "No": 15085024,
+      "Title": "[무신사] 다슈 데일리 볼륨 에어리 헤어 픽서 / 200ml / 4860원 / 무배",
+      "ViewCount": 3627,
+      "LikeCount": 50,
+      "WroteDate": "2026-12-20T15:08:00",
+      "GetUrl": "https://naver.me/xYNfQ5Ro?tc=shared_link\r\nhttps://musinsa.onelink.me/PvkC/4z1e2g5p",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084649,
+      "Title": "[네이버] 푸드페스타 주말배송 쿠폰 받으세요",
+      "ViewCount": 3477,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-20T10:48:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8cZ7vc\r\nhttps://shopping.naver.com/bridge/s/5c8cZ7vc\r\nhttps://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084695,
+      "Title": "롯데웰푸드) 의성마늘프랑크 꼬치 오리지널, 70g, 20개 네멤 12160원 무배",
+      "ViewCount": 2262,
+      "LikeCount": 55,
+      "WroteDate": "2026-12-20T11:12:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://app.shopping.naver.com/bridge/s/xzHU3fOZ\r\nhttps://shopping.naver.com/bridge/s/xzHU3fOZ",
+      "ProfitLink": null,
+      "ShortenUrl": null
     },
     {
       "No": 15084356,
       "Title": "롯데웰푸드) 파스퇴르 그릭요거트 400g, 4개 네멤 9720원 무배",
-      "ViewCount": 2052,
-      "LikeCount": 45,
+      "ViewCount": 2392,
+      "LikeCount": 53,
       "WroteDate": "2026-12-20T00:21:00",
       "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDzXTAd\r\nhttps://shopping.naver.com/bridge/s/5FDzXTAd\r\nhttps://app.shopping.naver.com/bridge/s/GT42LUwC\r\nhttps://shopping.naver.com/bridge/s/GT42LUwC",
       "ProfitLink": null,
@@ -94,12 +174,132 @@
     {
       "No": 15084474,
       "Title": "[쿠팡] 쿠킨 세라믹 인덕션 건강 뚝배기 냄비 + 나무 받침대 / 16cm, 1개 / 13,980원",
-      "ViewCount": 2755,
-      "LikeCount": 26,
+      "ViewCount": 3878,
+      "LikeCount": 37,
       "WroteDate": "2026-12-20T08:19:00",
       "GetUrl": null,
       "ProfitLink": null,
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7038172651&itemId=24618264564&vendorItemId=91629420858&traceid=V0-153-cf5bcb907ed3d84a&requestid=20261220092842392161263408&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15084713,
+      "Title": "[기타] 급냉 삼겹살 구이용 / 1kg / 7960원 / 무배",
+      "ViewCount": 3674,
+      "LikeCount": 39,
+      "WroteDate": "2026-12-20T11:25:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://shopping.naver.com/bridge/s/FaelA8RY\r\nhttps://app.shopping.naver.com/bridge/s/GtYXMXgM\r\nhttps://shopping.naver.com/bridge/s/GtYXMXgM\r\nhttps://app.shopping.naver.com/bridge/s/5Ifv9TQv\r\nhttps://shopping.naver.com/bridge/s/5Ifv9TQv",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084358,
+      "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 쿠킨 모닝와이드 사각계란팬 / 7,610원",
+      "ViewCount": 4097,
+      "LikeCount": 34,
+      "WroteDate": "2026-12-20T00:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8611001386&itemId=24975508339&vendorItemId=94464972451&traceid=V0-153-5a9caf6b793c4baa&requestid=20261220003143668094364161&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15084895,
+      "Title": "[기타] 에이븐 신규가입 와펜 볼캡 / 0원 / 배송비있음",
+      "ViewCount": 3611,
+      "LikeCount": 35,
+      "WroteDate": "2026-12-20T13:45:00",
+      "GetUrl": "https://avenactive.co.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%99%80%ED%8E%9C-%EB%B3%BC%EC%BA%A1/525/category/157/display/1/",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084363,
+      "Title": "롯데 제타)레고 공항소방트럭 롯데카드 기준 55000원",
+      "ViewCount": 2623,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-20T00:29:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084351,
+      "Title": "[우체국] 더바른한끼 호떡쌀군만두 / 960g+960g / 8,340원 / 가격오름",
+      "ViewCount": 2504,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-20T00:18:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1071767&pavlnDivCd=02&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=104206000&searchTermCd=%EA%B5%B0%EB%A7%8C%EB%91%90",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084617,
+      "Title": "[쿠팡] 루즈핏 상하세트 / 3000원",
+      "ViewCount": 4553,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-20T10:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCL9weA2Wy"
+    },
+    {
+      "No": 15084661,
+      "Title": "[쿠팡] 퀸센스 데일리 사각 후라이팬 그레이 27cm / 1세트 / 9,900원",
+      "ViewCount": 3406,
+      "LikeCount": 30,
+      "WroteDate": "2026-12-20T10:52:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCOjbxWCE8"
+    },
+    {
+      "No": 15084990,
+      "Title": "[쿠팡] 닌자 블라스트 무선 포터블 블렌더 화이트 / 59310원",
+      "ViewCount": 4704,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-20T14:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7923483506&itemId=24974395793&vendorItemId=91979934257&traceid=V0-153-f50fb17dfbe3b957&requestid=20261220144817437074960153&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15085304,
+      "Title": "카카오선물하기 ) 파리바게뜨 제품교환권 36,000원 -> 26,800원(타겟쿠폰 적용시)",
+      "ViewCount": 1789,
+      "LikeCount": 42,
+      "WroteDate": "2026-12-20T19:02:00",
+      "GetUrl": "https://kko.to/YKCM3BU-fN",
+      "ProfitLink": null,
+      "ShortenUrl": null
+    },
+    {
+      "No": 15084712,
+      "Title": "[쿠팡] 삼각 팬티 5종 세트 / 5900원",
+      "ViewCount": 2700,
+      "LikeCount": 32,
+      "WroteDate": "2026-12-20T11:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCQqDVsnmK"
+    },
+    {
+      "No": 15085123,
+      "Title": "[쿠팡] 스포드 크리스마스 트리 타탄 머그 2p + 트레이 세트 / 13480원",
+      "ViewCount": 4285,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-20T16:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8118175752&itemId=23018635707&vendorItemId=90052429744&traceid=V0-153-d0d6ccb76b53eb34&requestid=20261220162816874058879763&token=31850C%7CGM&pt=0&slot=1"
+    },
+    {
+      "No": 15084379,
+      "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 겸용 4구 에그팬, 22cm 농카 / 11,010원",
+      "ViewCount": 3977,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-20T00:48:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jB6VMZFH64"
     }
   ]
 }
