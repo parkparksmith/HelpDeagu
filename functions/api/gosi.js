@@ -145,7 +145,7 @@ function parseDaeguList(html, source) {
     const items = [];
 
     const tableMatch = html.match(/<table id="bbsList"[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/);
-    if (!tableMatch) return items;
+    if (!tableMatch) throw new Error('원문 게시판 형식을 확인할 수 없습니다.');
 
     const rowRegex = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
     let row;
@@ -182,7 +182,7 @@ function parseIcmsList(html, source) {
     const items = [];
 
     const tableMatch = html.match(/<table id="bbsList"[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/);
-    if (!tableMatch) return items;
+    if (!tableMatch) throw new Error('원문 게시판 형식을 확인할 수 없습니다.');
 
     const rowRegex = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
     let row;
@@ -221,7 +221,7 @@ function parseEminwonList(html, source) {
     const items = [];
 
     const tableMatch = html.match(/<table[^>]*(?:id="bbsList"|class="boardList)[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/);
-    if (!tableMatch) return items;
+    if (!tableMatch) throw new Error('원문 게시판 형식을 확인할 수 없습니다.');
 
     const rowRegex = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
     let row;
@@ -287,7 +287,7 @@ function parseSaeolList(html, source) {
     const items = [];
 
     const tableMatch = html.match(/<tbody>([\s\S]*?)<\/tbody>/);
-    if (!tableMatch) return items;
+    if (!tableMatch) throw new Error('원문 게시판 형식을 확인할 수 없습니다.');
 
     const rowRegex = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
     let row;
@@ -331,8 +331,7 @@ export async function onRequest(context) {
         'Access-Control-Allow-Methods': 'GET, OPTIONS',
         'Access-Control-Allow-Headers': 'Content-Type',
         'Content-Type': 'application/json; charset=utf-8',
-        // 게시판 특성상 10분 캐시로 원 사이트 부하를 줄인다
-        'Cache-Control': 'public, max-age=600'
+        'Cache-Control': 'no-store'
     };
 
     if (request.method === 'OPTIONS') {
@@ -344,7 +343,7 @@ export async function onRequest(context) {
         const sourceId = params.get('source') || 'daegu';
         const source = SOURCES[sourceId];
 
-        if (!source) {
+        if (!Object.hasOwn(SOURCES, sourceId)) {
             return new Response(JSON.stringify({
                 success: false,
                 error: `지원하지 않는 기관입니다: ${sourceId}`
@@ -362,6 +361,8 @@ export async function onRequest(context) {
 
         const fetchOne = async (query) => {
             const res = await fetch(`${source.listUrl}${query}&${pageField}=${encodeURIComponent(page)}`, {
+                cache: 'no-store',
+                signal: AbortSignal.timeout(10000),
                 headers: {
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
                     'Accept-Language': 'ko-KR,ko;q=0.9'
@@ -372,12 +373,15 @@ export async function onRequest(context) {
         };
         const queryOf = (template, kw) => '&' + template.replace('{kw}', encodeURIComponent(kw));
 
+        if (depts.length + titles.length > 10) {
+            return Response.json({ success: false, error: '검색어가 너무 많습니다.' }, { status: 400, headers: corsHeaders });
+        }
         // 부서 검색
         let lists;
         if (source.deptFilter === 'client') {
             // 서버측 부서 검색이 동작하지 않는 기관: 전체 목록을 받아 자체 필터링
             const all = await fetchOne('');
-            lists = [all.filter(item => depts.some(kw => item.dept.includes(kw)))];
+            lists = [all];
         } else {
             const deptQueries = (depts.length ? depts : ['']).map(
                 dept => dept && source.deptQuery ? queryOf(source.deptQuery, dept) : ''
@@ -398,6 +402,10 @@ export async function onRequest(context) {
         const items = [];
         for (const list of lists) {
             for (const item of list) {
+                // 일부 기관에서 검색 조건이 무시되더라도 원문을 다시 검증한다.
+                if ((depts.length || titles.length) &&
+                    !depts.some(kw => item.dept.includes(kw)) &&
+                    !titles.some(kw => item.title.includes(kw))) continue;
                 if (seen.has(item.url)) continue;
                 seen.add(item.url);
                 items.push(item);
@@ -417,6 +425,7 @@ export async function onRequest(context) {
             depts,
             titles,
             page: Number(page),
+            updatedAt: new Date().toISOString(),
             count: recent.length,
             items: recent
         }), { headers: corsHeaders });
