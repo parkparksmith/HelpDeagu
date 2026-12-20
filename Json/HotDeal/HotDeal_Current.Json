@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 14:48:16",
+  "created_date": "2026-12-20 15:08:10",
   "list": [
-    {
-      "No": 15083209,
-      "Title": "[지마켓] 메가MGC커피 엠지씨네 컵어묵탕 / 2,640원 / 20%할인",
-      "ViewCount": 642,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-19T10:55:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4926921200",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4926921200",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T11:11:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083209?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083194,
       "Title": "[쿠팡] 백설 1분링 분말스틱 버섯다시마 / 60g / 2개 / 4,480원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7923483506&itemId=24974395793&vendorItemId=91979934257&traceid=V0-153-f50fb17dfbe3b957&requestid=20261220144817437074960153&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-20T14:48:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084990?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084958,
+      "Title": "[쿠팡] 서천김 저온에서 숙성한 돌자반 선물세트 / 65g 5개입 / 6,200원",
+      "ViewCount": 791,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-20T14:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9721194885&itemId=29091680472&vendorItemId=95876973022&traceid=V0-153-4caf1dcaaf954280&requestid=20261220143823080143687922&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-20T15:08:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084958?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
