@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 12:38:11",
+  "created_date": "2026-12-20 12:48:11",
   "list": [
-    {
-      "No": 15082959,
-      "Title": "[쿠팡] 휴대폰 거치대 블랙 / 2개 / 5000원",
-      "ViewCount": 1684,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-19T07:32:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jA57D6jFw4",
-      "SentDate": "2026-12-19T10:12:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082959?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15082955,
       "Title": "[쿠팡] 오예스 BIG 위시케이크 / 4780원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T12:38:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084679?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084757,
+      "Title": "[기타] 폼클렌징 / 3개 / 9,900원",
+      "ViewCount": 566,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-20T11:54:00",
+      "GetUrl": "https://naver.me/GSQKBSin",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T12:48:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084757?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
