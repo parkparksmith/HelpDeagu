@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 22:38:13",
+  "created_date": "2026-12-20 22:38:14",
   "list": [
-    {
-      "No": 15083489,
-      "Title": "[쿠팡] 백설 제로 칼로리 알룰로스 / 700g*2 / 9980원",
-      "ViewCount": 430,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-19T14:00:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8816275548&itemId=26747504680&vendorItemId=96365691286&traceid=V0-153-ec9bbcf1beffc837&requestid=20261219141138140283193430&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-19T14:31:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083489?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083546,
       "Title": "[기타] 잉가 워터 글로우 틴트 / 3,900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T22:38:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085607?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085257,
+      "Title": "[기타] 유팡 시그니처2플러스 / 322,000원(페이백+적립금) 체감가 294,000원",
+      "ViewCount": 552,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-20T18:10:00",
+      "GetUrl": "https://naver.me/5ajYxqBQ\r\nhttps://naver.me/FoXKWHUA",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T22:38:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085257?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
