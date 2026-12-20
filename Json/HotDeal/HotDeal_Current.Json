@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 10:08:13",
+  "created_date": "2026-12-20 10:08:15",
   "list": [
-    {
-      "No": 15082683,
-      "Title": "[기타] 물티슈 미니 캡형 / 20매 10개 / 1,000원",
-      "ViewCount": 881,
-      "LikeCount": 23,
-      "WroteDate": "2026-12-18T22:28:00",
-      "GetUrl": "https://naver.me/5N1Ex6J5",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-18T22:42:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082683?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082699,
       "Title": "[쿠팡] 롯데웰푸드 빈츠 / 204g / 1개 / 3290원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T10:08:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084569?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084559,
+      "Title": "[11번가] 10분러시 메가MGC커피 (HOT)카페라떼 / 2170원 / 무배",
+      "ViewCount": 652,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-20T09:40:00",
+      "GetUrl": "http://www.11st.co.kr/products/9785229349/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785229349%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T10:08:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084559?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
