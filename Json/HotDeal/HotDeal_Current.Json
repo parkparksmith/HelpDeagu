@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 22:38:14",
+  "created_date": "2026-12-20 22:48:11",
   "list": [
-    {
-      "No": 15083546,
-      "Title": "[기타] 잉가 워터 글로우 틴트 / 3,900원 / 무배",
-      "ViewCount": 654,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-19T14:39:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/Gi0VPu8I\r\nhttps://shopping.naver.com/bridge/s/Gi0VPu8I",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T15:11:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083546?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083559,
       "Title": "[기타] 피너츠 수영복+모자 세트 / 15,120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T22:38:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085257?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15085626,
+      "Title": "[네이버] 델리프 블루 물티슈 / 20팩 / 19,900원",
+      "ViewCount": 1000,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-20T22:31:00",
+      "GetUrl": "https://naver.me/x3cMqbxF",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T22:48:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085626?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
