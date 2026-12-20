@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 20:58:13",
+  "created_date": "2026-12-20 21:38:13",
   "list": [
-    {
-      "No": 15083355,
-      "Title": "[지마켓] 삼다수 24펫 (유라벨/무라벨 랜덤발송) / 2L / 17060원 / 무배",
-      "ViewCount": 584,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-19T12:31:00",
-      "GetUrl": "https://m.gmarket.co.kr/vi/product/2315162136",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gmarket.co.kr%2Fvi%2Fproduct%2F2315162136",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T13:01:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083355?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083375,
       "Title": "[쿠팡] 비비고 도톰 동그랑땡 (냉동) / 795g, 3개 / 18550원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jDs1JjMIfc",
       "SentDate": "2026-12-20T20:58:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085426?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085470,
+      "Title": "[쿠팡] 비비고 더 고소한 참기름김 / 54g, 4개 / 14,580원",
+      "ViewCount": 731,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-20T21:10:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jDwACMtZsq",
+      "SentDate": "2026-12-20T21:38:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085470?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
