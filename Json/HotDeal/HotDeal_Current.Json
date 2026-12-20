@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 23:28:11",
+  "created_date": "2026-12-20 23:28:13",
   "list": [
-    {
-      "No": 15083664,
-      "Title": "[쿠팡] DASH 워터팝 물때 클리너 / 750ml / 2개 / 14,500원 / 무배",
-      "ViewCount": 1131,
-      "LikeCount": 58,
-      "WroteDate": "2026-12-19T16:11:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jBvMMpzNG8",
-      "SentDate": "2026-12-19T16:21:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083664?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083541,
       "Title": "[네이버] 광천김 / 3대째 달인 혼합도시락김 (재래김+파래김) 48개 / 14,150원 / (개당294원)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9425996422&itemId=28019566265&vendorItemId=96498881087&traceid=V0-153-e2383cf582f2c327&requestid=20261220222834271175912165&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-20T23:28:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085600?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085455,
+      "Title": "[기타] 리즈케이)토너/앰플/세럼/크림 / 택1 10개 / 18,000원",
+      "ViewCount": 657,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-20T20:53:00",
+      "GetUrl": "https://m.lizk-cosmetics.com/surl/O/646?fbclid=PAYW9leAWUni1leHRuA2FlbQEwAHBkb2YCYWRpZAGrOLx80rMOc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn_4p7tQzkk_6vZ2otCO-4M4T4HbtwTaow0ZPtcbFfxCgOAbd8RVM74osPLdM_aem_XXiQoy7WjuMEZ8BtkjBvdw&utm_medium=paid&utm_source=ig&utm_id=120250996746560398&utm_content=120252197170450398&utm_term=120251191793840398&utm_campaign=120250996746560398",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T23:28:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085455?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
