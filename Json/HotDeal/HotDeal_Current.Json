@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 10:58:16",
+  "created_date": "2026-12-20 10:58:20",
   "list": [
-    {
-      "No": 15082824,
-      "Title": "[요기요] 랜덤 포인트 뽑기",
-      "ViewCount": 1044,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-19T00:02:00",
-      "GetUrl": "https://ws.yogiyo.co.kr/2exwmuc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T00:12:44",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082824?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082837,
       "Title": "[예스24] 주말쿠폰챙기셔요~학교가기전 이것만은 꼭! 달력보기 / 7,320원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T10:58:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084667?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15084659,
+      "Title": "[쿠팡] 식기세척기 헹굼제 / 2,660원",
+      "ViewCount": 170,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-20T10:52:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jCOhJACY2e",
+      "SentDate": "2026-12-20T10:58:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084659?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
