@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 10:58:11",
+  "created_date": "2026-12-20 10:58:16",
   "list": [
-    {
-      "No": 15082830,
-      "Title": "[옥션] 내셔널지오그래픽 남여 구스다운 점퍼 / 134,840원 / 무배",
-      "ViewCount": 742,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-19T00:03:00",
-      "GetUrl": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F723263858",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=auction&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DF723263858",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T00:12:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15082830?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15082824,
       "Title": "[요기요] 랜덤 포인트 뽑기",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-20T10:58:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084507?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15084667,
+      "Title": "[기타] 해피포인트앱 예고.22일 00시 브랜드별 / 50% 쿠폰(선착순)",
+      "ViewCount": 272,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-20T10:54:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T10:58:15",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084667?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
