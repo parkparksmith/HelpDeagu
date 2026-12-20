@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 17:28:12",
+  "created_date": "2026-12-20 18:48:11",
   "list": [
-    {
-      "No": 15083250,
-      "Title": "[쿠팡] Gin no 사랑하는 마들렌 / 20개 / 5,430원",
-      "ViewCount": 1058,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-19T11:15:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jBa3rBmDBs",
-      "SentDate": "2026-12-19T12:01:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083250?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083246,
       "Title": "[쿠팡] 후지야 모닝맘 아사이 / 50g 10개 / 5,470원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6530999836&itemId=24569071700&vendorItemId=91581102000&traceid=V0-153-237e5dd82b940161&requestid=20261220170819821092738685&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-20T17:28:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085156?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085281,
+      "Title": "[네이버] 톤업크림 / 100ml / 3,000원",
+      "ViewCount": 564,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-20T18:33:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FM95waFm\r\nhttps://shopping.naver.com/bridge/s/FM95waFm",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T18:48:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085281?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
