@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-20 22:28:17",
+  "created_date": "2026-12-20 22:38:13",
   "list": [
-    {
-      "No": 15083512,
-      "Title": "[기타] 동원참치 / 150g 10캔 / 16,500원",
-      "ViewCount": 710,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-19T14:15:00",
-      "GetUrl": "https://naver.me/GzdABdhg\r\nhttps://naver.me/Fso28Pvv\r\nhttps://naver.me/FBMtYPcc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T14:31:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083512?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083489,
       "Title": "[쿠팡] 백설 제로 칼로리 알룰로스 / 700g*2 / 9980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=2304956824&itemId=3972798427&vendorItemId=71957148206&traceid=V0-153-fbbaef375be58231&requestid=20261220222819719101555048&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-20T22:28:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085602?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15085607,
+      "Title": "[롯데온] 네파키즈 26년신상 벤치롱다운 / 79,730원 / 무료배송",
+      "ViewCount": 1003,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-20T22:21:00",
+      "GetUrl": "https://www.lotteon.com/m/product/LE1222703551\r\nhttps://www.lotteon.com",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=lotteon&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.lotteon.com%2Fm%2Fproduct%2FLE1222703551",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-20T22:38:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085607?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
