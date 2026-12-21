@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:19:45",
+  "created_date": "2026-12-21 10:19:50",
   "list": [
-    {
-      "No": 15084332,
-      "Title": "[네이버] 멤버십 쿠폰팩 / 홀리데이 쿠폰 받으세요",
-      "ViewCount": 1098,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-20T00:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDukhAv\r\nhttps://shopping.naver.com/bridge/s/5FDukhAv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T00:11:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084332?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083928,
       "Title": "[쿠팡] AHC 프리미어 앰플 인 아이크림 / 4개 / 22,640원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T10:19:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085776?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15085771,
+      "Title": "요기요) 새로운 링크 포인트 받으세요",
+      "ViewCount": 2152,
+      "LikeCount": 33,
+      "WroteDate": "2026-12-21T00:04:00",
+      "GetUrl": "https://ws.yogiyo.co.kr/tpez5jr",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T10:19:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085771?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
