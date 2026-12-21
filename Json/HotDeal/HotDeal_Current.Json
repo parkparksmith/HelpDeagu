@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 20:36:50",
+  "created_date": "2026-12-21 20:46:46",
   "list": [
-    {
-      "No": 15085600,
-      "Title": "[쿠팡] 브리츠 오픈형 무선 블루투스 이어폰 / 11,850원",
-      "ViewCount": 853,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-20T22:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9425996422&itemId=28019566265&vendorItemId=96498881087&traceid=V0-153-e2383cf582f2c327&requestid=20261220222834271175912165&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-20T23:28:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085600?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15085455,
       "Title": "[기타] 리즈케이)토너/앰플/세럼/크림 / 택1 10개 / 18,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7497623760&itemId=20460060171&vendorItemId=4556332568&traceid=V0-153-1f3da279cdc65e4d&requestid=20261221190702643140586957&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T20:36:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087369?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087527,
+      "Title": "[기타] 루메나 무선 조명 / 47,990원",
+      "ViewCount": 684,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-21T20:36:00",
+      "GetUrl": "https://ozip.me/14qfZqn",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T20:46:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087527?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
