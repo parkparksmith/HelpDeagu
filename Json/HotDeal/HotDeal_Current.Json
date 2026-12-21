@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:43:15",
+  "created_date": "2026-12-22 08:43:20",
   "list": [
-    {
-      "No": 15085938,
-      "Title": "[쿠팡] 스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + ... / 1세트 / 20,570원",
-      "ViewCount": 1964,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-21T08:03:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8996081308&itemId=29013669196&vendorItemId=95941707210&traceid=V0-153-8a5a6641a8eeb399&requestid=20261221101844095204083292&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T10:18:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085938?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15085937,
       "Title": "[쿠팡] 오뚜기 진라면 매운맛 120g, 5개 / 2,760원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jFYrlAtwKi",
       "SentDate": "2026-12-22T08:43:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088043?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088040,
+      "Title": "[쿠팡] 농심 멸치 칼국수, 98g, 10개 / 7,730원",
+      "ViewCount": 620,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T07:28:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jFYrHrFHnE",
+      "SentDate": "2026-12-22T08:43:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088040?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
