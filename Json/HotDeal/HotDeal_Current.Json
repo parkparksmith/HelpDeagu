@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 12:36:47",
+  "created_date": "2026-12-21 12:36:51",
   "list": [
-    {
-      "No": 15084507,
-      "Title": "[11번가] 뉴케어 마이키즈 밀크맛 / 24개 / 24,460원",
-      "ViewCount": 648,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-20T09:02:00",
-      "GetUrl": "http://www.11st.co.kr/products/5906066096/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F5906066096%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T10:58:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084507?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15084667,
       "Title": "[기타] 해피포인트앱 예고.22일 00시 브랜드별 / 50% 쿠폰(선착순)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8336469069&itemId=24293077713&vendorItemId=91309169618&traceid=V0-153-8e9a3fd24f6aa79d&requestid=20261221121706713044461901&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T12:36:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086546?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086589,
+      "Title": "쿠팡 벡셀 베이직 알카라인 건전지 AA 24개 + AAA 24개 콤보팩 12.940원",
+      "ViewCount": 224,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-21T12:33:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6259855595&itemId=12739481390&vendorItemId=5340677721&traceid=V0-153-819a1704bbf423a3&requestid=20261221123652251030748408&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-21T12:36:51",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086589?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
