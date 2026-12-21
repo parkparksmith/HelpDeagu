@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 20:16:46",
+  "created_date": "2026-12-21 20:26:46",
   "list": [
-    {
-      "No": 15085257,
-      "Title": "[기타] 유팡 시그니처2플러스 / 322,000원(페이백+적립금) 체감가 294,000원",
-      "ViewCount": 552,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-20T18:10:00",
-      "GetUrl": "https://naver.me/5ajYxqBQ\r\nhttps://naver.me/FoXKWHUA",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T22:38:12",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085257?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15085626,
       "Title": "[네이버] 델리프 블루 물티슈 / 20팩 / 19,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T20:16:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087092?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15087268,
+      "Title": "[쿠팡] 뿌리는 곰팡이 제거제 / 5900원",
+      "ViewCount": 651,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-21T18:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEXQlfP3VA",
+      "SentDate": "2026-12-21T20:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087268?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
