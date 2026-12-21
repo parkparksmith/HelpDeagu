@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:18:00",
+  "created_date": "2026-12-21 10:18:09",
   "list": [
-    {
-      "No": 15083878,
-      "Title": "[쿠팡] 브리츠 오픈형 무선 블루투스 이어폰 / 11,850원",
-      "ViewCount": 561,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-19T19:02:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jBIDVXe3OK",
-      "SentDate": "2026-12-19T20:01:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15083878?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15083891,
       "Title": "[쿠팡] 나인웨어 국산 올디너리 테이블 소스볼 세트 / 4P / 2세트 / 11,810원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jEqi1OaQou",
       "SentDate": "2026-12-21T10:18:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086088?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15086047,
+      "Title": "[네이버] 번쩍위크 쿠폰 받으세요 /  /",
+      "ViewCount": 3255,
+      "LikeCount": 44,
+      "WroteDate": "2026-12-21T09:12:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T10:18:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086047?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
