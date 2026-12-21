@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:20:05",
+  "created_date": "2026-12-21 10:26:46",
   "list": [
-    {
-      "No": 15084328,
-      "Title": "[쿠팡] 냉감 루즈핏 와이드상하세트 / 4390원",
-      "ViewCount": 1082,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-19T23:59:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6525531907&itemId=14475554948&vendorItemId=81718842735&traceid=V0-153-d54c250563f5e916&requestid=20261220003148220223167082&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-20T00:31:44",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084328?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084356,
       "Title": "롯데웰푸드) 파스퇴르 그릭요거트 400g, 4개 네멤 9720원 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T10:20:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085756?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15086220,
+      "Title": "[쿠팡] 넘버블록스 11-20 / 35,390원",
+      "ViewCount": 887,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-21T10:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEqFVbx1yK",
+      "SentDate": "2026-12-21T10:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086220?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
