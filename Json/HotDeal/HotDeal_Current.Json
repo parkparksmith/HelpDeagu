@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 15:56:47",
+  "created_date": "2026-12-21 16:26:46",
   "list": [
-    {
-      "No": 15084881,
-      "Title": "[쿠팡] 프로그 매직블럭 대형 / 50개 2세트(총 100개) / 14,130원 / 쿠폰 타겟",
-      "ViewCount": 629,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-20T13:32:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7335560267&itemId=15857786725&vendorItemId=91178008558&traceid=V0-153-c7100267db8e27db&requestid=20261220133821615103678911&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-20T14:38:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084881?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084666,
       "Title": "[쿠팡] 메디필 그린 시카 콜라겐 클리어 젤클렌저 / 300ml, 2개 / 10,740원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T15:56:47",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086974?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087046,
+      "Title": "[쿠팡] 오리온 찍먹 나쵸 치폴레마요소스맛 / 84g / 2개 / 1,800원",
+      "ViewCount": 966,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-21T16:10:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7598832976&itemId=20535664333&vendorItemId=87612475466&traceid=V0-153-413e0d60cd539343&requestid=20261221161653944102824517&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-21T16:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087046?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
