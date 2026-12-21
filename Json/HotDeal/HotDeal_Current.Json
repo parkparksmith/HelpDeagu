@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:43:33",
+  "created_date": "2026-12-22 08:43:38",
   "list": [
-    {
-      "No": 15085932,
-      "Title": "[쿠팡] 아르헨티나산 이지필 붉은새우 특대 900g / 25,900원",
-      "ViewCount": 1431,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-21T07:53:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8787582729&itemId=25573995510&vendorItemId=92565065217&traceid=V0-153-bce225c71e51dbbe&requestid=20261221101902924283192084&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T10:19:02",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085932?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15085929,
       "Title": "[쿠팡] 오뚜기 열라면 120g, 5개 / 2,760원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T08:43:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088032?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088021,
+      "Title": "[쿠팡] 헤어밴드 3종 세트 / 6,900원",
+      "ViewCount": 1989,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T06:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jFYs4mqCOG",
+      "SentDate": "2026-12-22T08:43:38",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088021?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
