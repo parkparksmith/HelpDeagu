@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 18:26:45",
+  "created_date": "2026-12-21 18:36:48",
   "list": [
-    {
-      "No": 15085426,
-      "Title": "[쿠팡] 라벨리아이스크림 인절미 빙수 / 4개 / 10800원",
-      "ViewCount": 854,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-20T20:26:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jDs1JjMIfc",
-      "SentDate": "2026-12-20T20:58:12",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085426?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15085470,
       "Title": "[쿠팡] 비비고 더 고소한 참기름김 / 54g, 4개 / 14,580원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T18:26:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087292?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087270,
+      "Title": "[기타] 떠리몰 벨지오 부라타 / 1볼 113g x 5개 / 14900원 / 26.12.30.",
+      "ViewCount": 612,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-21T18:01:00",
+      "GetUrl": "https://thirtymall.com/detail?id=122173720",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D122173720",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T18:36:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087270?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
