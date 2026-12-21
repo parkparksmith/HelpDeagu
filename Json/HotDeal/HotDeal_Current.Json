@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 15:26:47",
+  "created_date": "2026-12-21 15:36:52",
   "list": [
-    {
-      "No": 15084739,
-      "Title": "[쿠팡] 워셔액 프레시 블루 / 1.8L 6개 / 10740원",
-      "ViewCount": 447,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-20T11:41:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jCRRCTp4qO",
-      "SentDate": "2026-12-20T14:08:12",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084739?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084919,
       "Title": "[쿠팡] 엠앤엠즈 크런치 쿠키 / 120g×3개 / 6510원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T15:26:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086916?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086962,
+      "Title": "[기타] 보리먹인삼겹살(캐나다산) / 1KG / 11.000원 외 여러가지 / (통신사할인가)",
+      "ViewCount": 363,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-21T15:29:00",
+      "GetUrl": "https://abr.ge/r6t52bi",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T15:36:51",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086962?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
