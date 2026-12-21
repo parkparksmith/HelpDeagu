@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 18:36:48",
+  "created_date": "2026-12-21 18:36:49",
   "list": [
-    {
-      "No": 15085470,
-      "Title": "[쿠팡] 비비고 더 고소한 참기름김 / 54g, 4개 / 14,580원",
-      "ViewCount": 731,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-20T21:10:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jDwACMtZsq",
-      "SentDate": "2026-12-20T21:38:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085470?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15085527,
       "Title": "[지마켓] 신정에 만두국 드실분!비비고 왕교자 / 1.05kg 2개 + 김치왕교자 1.05kg 1개 / 23,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T18:36:47",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087270?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087237,
+      "Title": "[쿠팡] Lima stick cake 치즈크림2개입 / 12개 / 6,510원",
+      "ViewCount": 951,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-21T17:48:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEW7dvAfam",
+      "SentDate": "2026-12-21T18:36:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087237?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
