@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 13:16:48",
+  "created_date": "2026-12-21 13:26:47",
   "list": [
-    {
-      "No": 15084647,
-      "Title": "[쿠팡] 미니 치즈 크래커 / 150g / 3개 / 3900원",
-      "ViewCount": 763,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-20T10:46:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jCNzwM7CHk",
-      "SentDate": "2026-12-20T11:08:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084647?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084713,
       "Title": "[기타] 급냉 삼겹살 구이용 / 1kg / 7960원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T13:16:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086622?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086692,
+      "Title": "[지마켓] 콜핑 키즈 롱패딩 / 14980원 / 유배",
+      "ViewCount": 477,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-21T13:16:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3256585183",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3256585183",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T13:26:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086692?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
