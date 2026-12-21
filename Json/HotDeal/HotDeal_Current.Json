@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 14:06:48",
+  "created_date": "2026-12-21 14:16:47",
   "list": [
-    {
-      "No": 15084757,
-      "Title": "[기타] 폼클렌징 / 3개 / 9,900원",
-      "ViewCount": 566,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-20T11:54:00",
-      "GetUrl": "https://naver.me/GSQKBSin",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T12:48:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084757?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084832,
       "Title": "[쿠팡] 포트메리온 스포드 크리스마스 트리 머그 기프트 세트 / 13,300원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jEC6QqoVsy",
       "SentDate": "2026-12-21T14:06:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086673?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15086737,
+      "Title": "[쿠팡] 아동용 카라바 시티 점퍼 / 13900원",
+      "ViewCount": 848,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-21T13:33:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEFfJoQiuy",
+      "SentDate": "2026-12-21T14:16:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086737?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
