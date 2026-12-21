@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 15:36:52",
+  "created_date": "2026-12-21 15:46:51",
   "list": [
-    {
-      "No": 15084919,
-      "Title": "[쿠팡] 엠앤엠즈 크런치 쿠키 / 120g×3개 / 6510원",
-      "ViewCount": 818,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-20T13:58:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9724660379&itemId=29105960832&vendorItemId=96030873051&traceid=V0-153-bdf10b5afaff4741&requestid=20261220140818894106161809&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-20T14:18:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084919?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084953,
       "Title": "[쿠팡] 투명수납함 / 12개 / 3,990원 / ( 정리 실사 )",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T15:36:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086962?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086980,
+      "Title": "[쿠팡] 훗카이도 우유사브레 / 6개입 2개 / 4820원",
+      "ViewCount": 854,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-21T15:37:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jENN55vBgy",
+      "SentDate": "2026-12-21T15:46:51",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086980?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
