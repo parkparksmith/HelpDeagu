@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:44:36",
+  "created_date": "2026-12-22 08:44:40",
   "list": [
-    {
-      "No": 15085794,
-      "Title": "[11번가] 이디야 세트메뉴 /  /  / 최대 32% 할인 가격다양 무배",
-      "ViewCount": 1687,
-      "LikeCount": 45,
-      "WroteDate": "2026-12-21T00:28:00",
-      "GetUrl": "https://11st.kr/BHjFnF?shared=true",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:19:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085794?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15085776,
       "Title": "[기타] 아몬드크림하우스 밀크 라떼 /  / 3,080원 / 외 20~23%",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T08:44:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087945?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15087917,
+      "Title": "[무신사] 다슈 데일리 볼륨 에어리 헤어 픽서 200ml + 포차코 파우치 / 4860원 / 무배",
+      "ViewCount": 1947,
+      "LikeCount": 33,
+      "WroteDate": "2026-12-22T00:24:00",
+      "GetUrl": "https://naver.me/Ge7s0oYO?tc=shared_link\r\nhttps://musinsa.onelink.me/PvkC/66sb9nr5",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T08:44:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087917?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
