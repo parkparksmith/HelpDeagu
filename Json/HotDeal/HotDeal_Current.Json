@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:43:20",
+  "created_date": "2026-12-22 08:43:33",
   "list": [
-    {
-      "No": 15085937,
-      "Title": "[쿠팡] 오뚜기 진라면 매운맛 120g, 5개 / 2,760원",
-      "ViewCount": 839,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-21T08:02:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEqmB0vvoq",
-      "SentDate": "2026-12-21T10:18:48",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085937?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15085932,
       "Title": "[쿠팡] 아르헨티나산 이지필 붉은새우 특대 900g / 25,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jFYrHrFHnE",
       "SentDate": "2026-12-22T08:43:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088040?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088032,
+      "Title": "[기타] CGV무료영화) 12시 <극장판 짱구는 못말려>, 16시<실연당한 사람들을..>",
+      "ViewCount": 2825,
+      "LikeCount": 165,
+      "WroteDate": "2026-12-22T06:59:00",
+      "GetUrl": "https://cgv.co.kr/mShrtU/D6s3Aoj5LX\r\nhttps://cgv.co.kr/mShrtU/k3Ap0Jd4Sm",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T08:43:33",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088032?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
