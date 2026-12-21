@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 12:56:46",
+  "created_date": "2026-12-21 12:56:48",
   "list": [
-    {
-      "No": 15084649,
-      "Title": "[네이버] 푸드페스타 주말배송 쿠폰 받으세요",
-      "ViewCount": 614,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-20T10:48:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8cZ7vc\r\nhttps://shopping.naver.com/bridge/s/5c8cZ7vc\r\nhttps://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T10:58:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084649?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084661,
       "Title": "[쿠팡] 퀸센스 데일리 사각 후라이팬 그레이 27cm / 1세트 / 9,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9715365488&itemId=29070548923&vendorItemId=95996735895&traceid=V0-153-8cea770d7c6b8f08&requestid=20261221124702138219959810&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T12:56:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086609?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086362,
+      "Title": "[쿠팡] 초정탄산수 / 190ml, 30개 / 7,630원",
+      "ViewCount": 582,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-21T11:03:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8060571285&itemId=17599609311&vendorItemId=3648273397&traceid=V0-153-2e57cb870565c709&requestid=20261221111713738041689401&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-21T12:56:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086362?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
