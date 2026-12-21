@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:44:26",
+  "created_date": "2026-12-22 08:44:31",
   "list": [
-    {
-      "No": 15085816,
-      "Title": "[지마켓] 키즈꼬모 기모 상하복 / 2세트 / 17,520원 / 무료배송",
-      "ViewCount": 2393,
-      "LikeCount": 25,
-      "WroteDate": "2026-12-21T00:44:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4936138585",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4936138585",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:19:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085816?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15085803,
       "Title": "[쿠팡] 석관동 오리지널 떡볶이 / 3개 / 8,820원 / 초핫딜",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9745461048&itemId=29173900136&vendorItemId=96095294466&traceid=V0-153-a3cf61a22569f55f&requestid=20261222084428318010862312&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-22T08:44:26",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087968?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15087961,
+      "Title": "[쿠팡] 수아팜 여아 퍼피크림 긴팔 파자마 세트 / 15,000원",
+      "ViewCount": 2040,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T01:29:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jFYwYXbCjA",
+      "SentDate": "2026-12-22T08:44:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087961?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
