@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 00:06:57",
+  "created_date": "2026-12-22 08:42:41",
   "list": [
-    {
-      "No": 15086088,
-      "Title": "[쿠팡] 하림 크런치킹 치킨너겟 (냉동) 1kg 2개 / 10,370원",
-      "ViewCount": 1733,
-      "LikeCount": 20,
-      "WroteDate": "2026-12-21T09:30:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEqi1OaQou",
-      "SentDate": "2026-12-21T10:18:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086088?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15086047,
       "Title": "[네이버] 번쩍위크 쿠폰 받으세요 /  /",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T00:06:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087882?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087887,
+      "Title": "[네이버] 매일유업 직영스토어 매일두유 99.9 플레인 저당두유 / 190ml 48팩 / 24,730원",
+      "ViewCount": 982,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-22T00:03:00",
+      "GetUrl": "https://brand.naver.com/maeil/products/9133254173",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T08:42:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087887?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
