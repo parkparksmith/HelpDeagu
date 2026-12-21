@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 14:46:51",
+  "created_date": "2026-12-21 14:56:47",
   "list": [
-    {
-      "No": 15084895,
-      "Title": "[기타] 에이븐 신규가입 와펜 볼캡 / 0원 / 배송비있음",
-      "ViewCount": 1262,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-20T13:45:00",
-      "GetUrl": "https://avenactive.co.kr/product/%EC%95%A1%ED%8B%B0%EB%B8%8C-%EC%99%80%ED%8E%9C-%EB%B3%BC%EC%BA%A1/525/category/157/display/1/",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T13:58:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084895?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084882,
       "Title": "[쿠팡] 규조토 발매트 / 3900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=5587102353&itemId=277007479&vendorItemId=85193370002&traceid=V0-153-c5641c92009a7128&requestid=20261221144652561018783928&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T14:46:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086874?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086708,
+      "Title": "[쿠팡] 도나스가루 / 500g, 1개 / 3860원",
+      "ViewCount": 772,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-21T13:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEDQDONS0q",
+      "SentDate": "2026-12-21T14:56:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086708?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
