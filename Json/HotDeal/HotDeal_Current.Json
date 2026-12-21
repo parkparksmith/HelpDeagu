@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:56:51",
+  "created_date": "2026-12-21 10:56:56",
   "list": [
-    {
-      "No": 15084355,
-      "Title": "[쿠팡] 주부구단 목우촌 살코기햄 / 840g, 2개 / 14,750원",
-      "ViewCount": 1280,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-20T00:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jB4OGJVsLk",
-      "SentDate": "2026-12-20T09:28:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084355?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15084354,
       "Title": "[쿠팡] 나인웨어 프렌즈 미니접시 4P, 아이보리 + 그레이 / 접시 4개, 2세트 / 19,100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T10:56:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086320?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086301,
+      "Title": "[쿠팡] 월튼키즈 아동용 마이도트기모 상하의 세트 / 10190원",
+      "ViewCount": 859,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-21T10:46:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9806457765&itemId=29367040712&vendorItemId=96507321493&traceid=V0-153-6a2de979f21525f0&requestid=20261221105656671294391915&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-21T10:56:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086301?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
