@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:42:41",
+  "created_date": "2026-12-22 08:42:51",
   "list": [
-    {
-      "No": 15086047,
-      "Title": "[네이버] 번쩍위크 쿠폰 받으세요 /  /",
-      "ViewCount": 3255,
-      "LikeCount": 44,
-      "WroteDate": "2026-12-21T09:12:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:18:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086047?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15086041,
       "Title": "[롯데온] 뽀로로 피자 5종/클레이쿠키 간식 모음 /  / 7,730원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T08:42:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087887?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15088061,
+      "Title": "[네이버] 체험딜.에버셀 셀 유스 앰플 7ml 줄기세포. / 2,000원",
+      "ViewCount": 630,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T07:58:00",
+      "GetUrl": "https://naver.me/FyACuHUy",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T08:42:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088061?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
