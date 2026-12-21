@@ -362,13 +362,16 @@ export async function onRequest(context) {
         const fetchOne = async (query) => {
             const res = await fetch(`${source.listUrl}${query}&${pageField}=${encodeURIComponent(page)}`, {
                 cache: 'no-store',
-                signal: AbortSignal.timeout(10000),
+                signal: AbortSignal.timeout(9000),
                 headers: {
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
                     'Accept-Language': 'ko-KR,ko;q=0.9'
                 }
             });
-            if (!res.ok) throw new Error(`원본 사이트 응답 오류 (HTTP ${res.status})`);
+            if (!res.ok) {
+                await res.body?.cancel();
+                throw Object.assign(new Error('HTTP ' + res.status), { status: res.status });
+            }
             return source.parse(await res.text(), source);
         };
         const queryOf = (template, kw) => '&' + template.replace('{kw}', encodeURIComponent(kw));
@@ -376,25 +379,35 @@ export async function onRequest(context) {
         if (depts.length + titles.length > 10) {
             return Response.json({ success: false, error: '검색어가 너무 많습니다.' }, { status: 400, headers: corsHeaders });
         }
-        // 부서 검색
-        let lists;
-        if (source.deptFilter === 'client') {
-            // 서버측 부서 검색이 동작하지 않는 기관: 전체 목록을 받아 자체 필터링
-            const all = await fetchOne('');
-            lists = [all];
-        } else {
-            const deptQueries = (depts.length ? depts : ['']).map(
-                dept => dept && source.deptQuery ? queryOf(source.deptQuery, dept) : ''
-            );
-            lists = await Promise.all(deptQueries.map(fetchOne));
+        // 검색별로 독립 처리하고, 일시적인 통신 장애만 한 번 재시도한다.
+        const jobs = source.deptFilter === 'client' || !source.deptQuery || !depts.length
+            ? [{ label: '전체 목록', query: '' }]
+            : depts.map(kw => ({ label: '부서 ' + kw, query: queryOf(source.deptQuery, kw) }));
+        if (source.titleQuery) {
+            for (const kw of titles) jobs.push({ label: '제목 ' + kw, query: queryOf(source.titleQuery, kw) });
         }
-
-        // 제목 검색 (부서 검색과 별개로 병합)
-        if (source.titleQuery && titles.length) {
-            const titleLists = await Promise.all(
-                titles.map(kw => fetchOne(queryOf(source.titleQuery, kw)))
-            );
-            lists = lists.concat(titleLists);
+        const results = await Promise.allSettled(jobs.map(async ({ query }) => {
+            try {
+                return await fetchOne(query);
+            } catch (err) {
+                if (!(err.status >= 500 || err.status === 408 || err.name === 'TimeoutError' ||
+                      err.name === 'AbortError' || err instanceof TypeError)) throw err;
+                await new Promise(resolve => setTimeout(resolve, 450 + Math.random() * 350));
+                return fetchOne(query);
+            }
+        }));
+        const lists = [];
+        const failed = [];
+        results.forEach((result, i) => {
+            if (result.status === 'fulfilled') lists.push(result.value);
+            else {
+                failed.push(jobs[i].label);
+                console.warn('gosi', sourceId, jobs[i].label, result.reason?.message);
+            }
+        });
+        if (!lists.length) {
+            return Response.json({ success: false, failed, error: '원문 게시판 조회 실패' },
+                { status: 502, headers: corsHeaders });
         }
 
         // 병합 후 중복 제거(상세 URL 기준), 등록일 내림차순 정렬
@@ -426,6 +439,7 @@ export async function onRequest(context) {
             titles,
             page: Number(page),
             updatedAt: new Date().toISOString(),
+            failed,
             count: recent.length,
             items: recent
         }), { headers: corsHeaders });

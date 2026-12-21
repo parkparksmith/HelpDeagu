@@ -131,16 +131,21 @@ function renderItems(source, items, updatedAt) {
     `).join('');
 }
 
-function renderError(source, message) {
-    const list = document.querySelector(`#gosi-source-${source.id} .gosi-list`);
-    if (list) {
-        list.innerHTML = `<li class="gosi-error">불러오기 실패: ${escapeHtml(message)}</li>`;
-    }
+function showRetry(source, list, message) {
+    const notice = document.createElement('li');
+    notice.className = 'gosi-error';
+    notice.textContent = message + ' ';
+    const retry = document.createElement('button');
+    retry.textContent = '다시 조회';
+    retry.onclick = () => loadSource(source);
+    notice.appendChild(retry);
+    list.prepend(notice);
 }
 
 async function loadSource(source) {
     const params = new URLSearchParams({ source: source.id, dept: source.depts.join(','), title: source.titles.join(','), page: '1' });
     const list = document.querySelector(`#gosi-source-${source.id} .gosi-list`);
+    document.querySelector('#gosi-source-' + source.id + ' .source-desc').textContent = source.desc + ' · 원문 게시판 열기';
     list.textContent = '원문 게시판 조회 중…';
     try {
         const res = await fetch('/api/gosi?' + params, { cache: 'no-store', signal: AbortSignal.timeout(25000) });
@@ -149,12 +154,13 @@ async function loadSource(source) {
         if (!data.success || !Array.isArray(data.items)) throw new Error('응답 형식 오류');
         const time = new Date(data.updatedAt || Date.now()).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' });
         renderItems(source, data.items, time);
+        if (data.failed?.length) {
+            if (!data.items.length) list.textContent = '';
+            showRetry(source, list, '일부 검색 실패 (' + data.failed.join(', ') + '). 조회된 공고만 표시합니다.');
+        }
     } catch {
-        renderError(source, '원문 게시판을 확인하거나 다시 시도해 주세요. ');
-        const retry = document.createElement('button');
-        retry.textContent = '다시 조회';
-        retry.onclick = () => loadSource(source);
-        list.firstElementChild.appendChild(retry);
+        list.textContent = '';
+        showRetry(source, list, '공고를 불러오지 못했습니다. 위 기관명을 눌러 원문을 확인할 수 있습니다.');
     }
 }
 
