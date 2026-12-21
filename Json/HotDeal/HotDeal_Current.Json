@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 22:06:50",
+  "created_date": "2026-12-21 22:26:47",
   "list": [
-    {
-      "No": 15086169,
-      "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요",
-      "ViewCount": 2542,
-      "LikeCount": 43,
-      "WroteDate": "2026-12-21T10:00:00",
-      "GetUrl": "https://naver.me/xLN80Dnv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:17:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086169?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086157,
       "Title": "신세계몰) 쥬얼스타 캐치티니핑 쥬얼스타호텔 92천원대",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=290174474&itemId=21700590668&vendorItemId=88750136428&traceid=V0-153-a9876ab6bc8970a2&requestid=20261221214659617018782232&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T22:06:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087638?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087653,
+      "Title": "[지마켓] 리챔 오리지날8 + 더블라이트1개 총 9개 / 200g / 16,610원 / (카드사할인)",
+      "ViewCount": 482,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-21T21:49:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4661884458",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4661884458",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T22:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087653?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
