@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 11:16:48",
+  "created_date": "2026-12-21 11:26:47",
   "list": [
-    {
-      "No": 15084478,
-      "Title": "[기타] 해피포인트앱 x-mas 케이크 1천원딜 10시오픈",
-      "ViewCount": 3328,
-      "LikeCount": 95,
-      "WroteDate": "2026-12-20T08:26:00",
-      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=32931312d30be60766b50ac4c8dab9fb&#38;share=Y",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T09:28:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084478?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084474,
       "Title": "[쿠팡] 쿠킨 세라믹 인덕션 건강 뚝배기 냄비 + 나무 받침대 / 16cm, 1개 / 13,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9052582961&itemId=24263208524&vendorItemId=80641989278&traceid=V0-153-2ebe9079b13a94d7&requestid=20261221102750766108261478&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T11:16:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085869?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15086373,
+      "Title": "[기타] 오비맥주 브랜드스토어) 카스 제로 / 6캠 / 3500원 / 무배",
+      "ViewCount": 372,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-21T11:06:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5B0y0AMA\r\nhttps://shopping.naver.com/bridge/s/5B0y0AMA",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T11:26:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086373?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
