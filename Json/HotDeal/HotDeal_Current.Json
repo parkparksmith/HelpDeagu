@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:44:31",
+  "created_date": "2026-12-22 08:44:36",
   "list": [
-    {
-      "No": 15085803,
-      "Title": "[쿠팡] 석관동 오리지널 떡볶이 / 3개 / 8,820원 / 초핫딜",
-      "ViewCount": 6487,
-      "LikeCount": 52,
-      "WroteDate": "2026-12-21T00:32:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7062849301&itemId=19597991999&vendorItemId=86705210201&traceid=V0-153-e7cd2d8ae98e9824&requestid=20261221101935784194701720&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T10:19:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085803?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15085794,
       "Title": "[11번가] 이디야 세트메뉴 /  /  / 최대 32% 할인 가격다양 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jFYwYXbCjA",
       "SentDate": "2026-12-22T08:44:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087961?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15087945,
+      "Title": "[네이버] 토이벤져스)포켓몬카드 로켓단의영광 1박스 3만원 정가(배송비 3000원) / 3만원 / 품절",
+      "ViewCount": 2182,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-22T01:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xPYn0QOK\r\nhttps://shopping.naver.com/bridge/s/xPYn0QOK",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T08:44:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087945?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
