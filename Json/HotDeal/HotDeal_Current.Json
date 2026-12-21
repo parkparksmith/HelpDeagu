@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:36:46",
+  "created_date": "2026-12-21 10:56:46",
   "list": [
-    {
-      "No": 15084371,
-      "Title": "[기타] 백설 1분링 분말스틱 4종 택4 네멤 / 60g / 8760원 / 무배",
-      "ViewCount": 1093,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-20T00:38:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/G9UN3FP8\r\nhttps://shopping.naver.com/bridge/s/G9UN3FP8\r\nhttps://app.shopping.naver.com/bridge/s/IgM7A7cz\r\nhttps://shopping.naver.com/bridge/s/IgM7A7cz",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T09:28:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084371?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15084360,
       "Title": "[쿠팡] 뿌셔뿌셔 불고기맛 / 90g / 24개 / 12,920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=218398822&itemId=676224068&vendorItemId=4742579326&traceid=V0-153-08aafeb3a712e020&requestid=20261221102749627104603587&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T10:36:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086152?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086257,
+      "Title": "[쿠팡] 러닝리소스 카누들 쉐이프 이스케이프 EDI2808 / 34,650원",
+      "ViewCount": 697,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-21T10:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jErHuAu01A",
+      "SentDate": "2026-12-21T10:56:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086257?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
