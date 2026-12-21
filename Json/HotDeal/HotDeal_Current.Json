@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:19:55",
+  "created_date": "2026-12-21 10:20:00",
   "list": [
-    {
-      "No": 15084351,
-      "Title": "[기타] 더바른한끼 호떡쌀군만두 / 960g+960g / 8,340원",
-      "ViewCount": 521,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-20T00:18:00",
-      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1071767&pavlnDivCd=02&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=104206000&searchTermCd=%EA%B5%B0%EB%A7%8C%EB%91%90",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T00:31:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084351?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084358,
       "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 쿠킨 모닝와이드 사각계란팬 / 7,610원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T10:19:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085770?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15085766,
+      "Title": "카카오페이) 스타벅스 블랙 글레이즈드 라떼 1+1 쿠폰받으세요",
+      "ViewCount": 4816,
+      "LikeCount": 122,
+      "WroteDate": "2026-12-21T00:01:00",
+      "GetUrl": "https://link.kakaopay.com/__/n_yJuOe",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T10:20:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085766?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
