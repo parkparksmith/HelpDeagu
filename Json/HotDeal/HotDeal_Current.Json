@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:43:05",
+  "created_date": "2026-12-22 08:43:15",
   "list": [
-    {
-      "No": 15085944,
-      "Title": "[쿠팡] 스타벅스 라테 핼러윈 팩 4종 세트 / 17,310원",
-      "ViewCount": 2547,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-21T08:10:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEqlUSEaUm",
-      "SentDate": "2026-12-21T10:18:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085944?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15085938,
       "Title": "[쿠팡] 스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + ... / 1세트 / 20,570원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jFYqCQzvnU",
       "SentDate": "2026-12-22T08:43:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088047?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088043,
+      "Title": "[쿠팡] 비비고 더 고소한 참기름김, 54g, 5개 / 17,850원",
+      "ViewCount": 618,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T07:37:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jFYrlAtwKi",
+      "SentDate": "2026-12-22T08:43:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088043?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
