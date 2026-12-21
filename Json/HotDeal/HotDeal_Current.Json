@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 11:56:50",
+  "created_date": "2026-12-21 12:06:45",
   "list": [
-    {
-      "No": 15084589,
-      "Title": "[네이버] 생생페스타 / 50%쿠폰 받으세요",
-      "ViewCount": 900,
-      "LikeCount": 21,
-      "WroteDate": "2026-12-20T10:02:00",
-      "GetUrl": "https://naver.me/xLN80Dnv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T10:08:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084589?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084617,
       "Title": "[쿠팡] 루즈핏 상하세트 / 3000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-21T11:56:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086494?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086348,
+      "Title": "[기타] 유기농 100% 푸룬즙 / 20g 14포, 1개 / 2000원 / 무배",
+      "ViewCount": 384,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-21T11:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/F1auaXUz\r\nhttps://shopping.naver.com/bridge/s/F1auaXUz",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T12:06:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086348?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
