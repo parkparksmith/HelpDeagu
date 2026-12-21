@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 10:19:35",
+  "created_date": "2026-12-21 10:19:40",
   "list": [
-    {
-      "No": 15084252,
-      "Title": "네이버 ) 산지도매센타 / 탱글 촉촉 구운계란 구운란 60구 11.390원",
-      "ViewCount": 637,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-19T23:03:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5qLFCPTU\r\nhttps://shopping.naver.com/bridge/s/5qLFCPTU",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-19T23:31:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084252?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084313,
       "Title": "[기타] 예스24)주말상픔권4500원~빵도둑세상에서제일재밌는종이접기 / 12,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7062849301&itemId=19597991999&vendorItemId=86705210201&traceid=V0-153-e7cd2d8ae98e9824&requestid=20261221101935784194701720&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T10:19:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085803?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15085794,
+      "Title": "[11번가] 이디야 세트메뉴 /  /  / 최대 32% 할인 가격다양 무배",
+      "ViewCount": 1687,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-21T00:28:00",
+      "GetUrl": "https://11st.kr/BHjFnF?shared=true",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T10:19:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085794?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
     }
   ]
 }
