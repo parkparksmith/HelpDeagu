@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 11:56:46",
+  "created_date": "2026-12-21 11:56:50",
   "list": [
-    {
-      "No": 15084559,
-      "Title": "[11번가] 10분러시 메가MGC커피 (HOT)카페라떼 / 2170원 / 무배",
-      "ViewCount": 652,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-20T09:40:00",
-      "GetUrl": "http://www.11st.co.kr/products/9785229349/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785229349%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T10:08:12",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084559?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084589,
       "Title": "[네이버] 생생페스타 / 50%쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9559718035&itemId=28527361208&vendorItemId=96376826061&traceid=V0-153-32acfc60a17ac412&requestid=20261221104741596153683059&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T11:56:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086299?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15086494,
+      "Title": "[기타] 바르닭 곤약젤리 290원 계란과자 590원 등",
+      "ViewCount": 598,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-21T11:48:00",
+      "GetUrl": "https://m.brand.naver.com/barudak/products/12279753800",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T11:56:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086494?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
