@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 23:06:45",
+  "created_date": "2026-12-21 23:46:54",
   "list": [
-    {
-      "No": 15086129,
-      "Title": "[기타] kb국민은행 굿바이 2026. 연말 선물 룰렛 4차",
-      "ViewCount": 3382,
-      "LikeCount": 49,
-      "WroteDate": "2026-12-21T09:48:00",
-      "GetUrl": "https://obank.kbstar.com/quics?page=C041244&scheme=kbbank&pageid=D001352&urlparam=이벤트일련번호:353953\r\nhttps://obank.kbstar.com/quics?page=C041244&#38;scheme=kbbank&#38;pageid=D001352&#38;urlparam=이벤트일련번호:353953",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:17:42",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086129?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15086104,
       "Title": "[쿠팡] 경자국밥3개 / 16,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jFixBHFEaq",
       "SentDate": "2026-12-21T23:06:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087760?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087845,
+      "Title": "[지마켓] 노스페이스 엘라 토트백 미니 / 47400원 / 초핫딜",
+      "ViewCount": 1836,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-21T23:35:00",
+      "GetUrl": "https://link.gmarket.co.kr/kSW1N4MW4",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FkSW1N4MW4",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T23:46:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087845?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
