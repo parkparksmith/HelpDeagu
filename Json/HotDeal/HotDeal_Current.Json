@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-21 20:36:47",
+  "created_date": "2026-12-21 20:36:50",
   "list": [
-    {
-      "No": 15085617,
-      "Title": "[기타] 국내산 100% 냉장 닭다리 북채 / 1kg + 1kg (총 2kg) / 12,900원 / 무배",
-      "ViewCount": 559,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-20T22:26:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/IDkLoo98\r\nhttps://shopping.naver.com/bridge/s/IDkLoo98",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T22:48:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085617?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15085600,
       "Title": "[쿠팡] 브리츠 오픈형 무선 블루투스 이어폰 / 11,850원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9742788276&itemId=29162693685&vendorItemId=96084768012&traceid=V0-153-bf8d592581253cf0&requestid=20261221200656072156585269&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-21T20:36:45",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087468?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15087369,
+      "Title": "[쿠팡] 뉴트리디데이 프리미엄 루테인 골드 / 90정 / 6,720원",
+      "ViewCount": 374,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-21T19:02:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7497623760&itemId=20460060171&vendorItemId=4556332568&traceid=V0-153-1f3da279cdc65e4d&requestid=20261221190702643140586957&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-21T20:36:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087369?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
