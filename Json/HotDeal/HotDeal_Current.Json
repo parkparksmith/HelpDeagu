@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-21 10:26:46",
+  "created_date": "2026-12-21 10:26:48",
   "list": [
-    {
-      "No": 15084356,
-      "Title": "롯데웰푸드) 파스퇴르 그릭요거트 400g, 4개 네멤 9720원 무배",
-      "ViewCount": 575,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-20T00:21:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5FDzXTAd\r\nhttps://shopping.naver.com/bridge/s/5FDzXTAd\r\nhttps://app.shopping.naver.com/bridge/s/GT42LUwC\r\nhttps://shopping.naver.com/bridge/s/GT42LUwC",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-20T00:41:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084356?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15084379,
-      "Title": "[쿠팡] 쿠킨 키친플라워 인덕션 겸용 4구 에그팬, 22cm 농카 / 11,010원",
-      "ViewCount": 168,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-20T00:48:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jB6VMZFH64",
-      "SentDate": "2026-12-20T00:51:36",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15084379?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15084369,
       "Title": "[쿠팡] 바겐슈타이거 플로우 실리콘 뒤집개 스퀘어 농카결제시 / 4,390원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": "https://link.coupang.com/a/jEqFVbx1yK",
       "SentDate": "2026-12-21T10:26:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086220?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086214,
+      "Title": "[쿠팡] 루미큐브 퍼니백 보드게임 / 26,030원",
+      "ViewCount": 665,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-21T10:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jEqFWdjVxk",
+      "SentDate": "2026-12-21T10:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086214?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15086188,
+      "Title": "[지마켓] 펠틱스 겨울 엄마 조거 3벌세트 / 17,910원",
+      "ViewCount": 713,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-21T10:06:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4847647968",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4847647968",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-21T10:26:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086188?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
