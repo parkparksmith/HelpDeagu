@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-22 22:52:21",
+  "created_date": "2026-12-22 22:52:23",
   "list": [
-    {
-      "No": 15087845,
-      "Title": "[지마켓] 노스페이스 엘라 토트백 미니 / 47400원 / 초핫딜",
-      "ViewCount": 1836,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-21T23:35:00",
-      "GetUrl": "https://link.gmarket.co.kr/kSW1N4MW4",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FkSW1N4MW4",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T23:46:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087845?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15087888,
-      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
-      "ViewCount": 840,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T00:03:00",
-      "GetUrl": "https://get.toss.im/_m/ZDY6KNS4\r\nhttps://toss.im/_m/ZDY6KNS4",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T00:06:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087888?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15087882,
       "Title": "[네이버] 홀리데이 쿠폰 받으세요",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T22:52:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089847?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089840,
+      "Title": "[11번가] 한키로갈비아저씨 수제 돼지갈비 양념왕구이 / 1kg+1kg 2팩 / 15,920원 / 신한할인",
+      "ViewCount": 521,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T22:27:00",
+      "GetUrl": "http://www.11st.co.kr/products/9524394730/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9524394730%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T22:52:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089840?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089711,
+      "Title": "[쿠팡] 마루코메 요리정의 맛 모듬 파 + 두부 + 미역 + 유부 / 36개입 4개 / 20,890원",
+      "ViewCount": 818,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-22T21:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jGQIZiatTU",
+      "SentDate": "2026-12-22T22:52:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089711?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
