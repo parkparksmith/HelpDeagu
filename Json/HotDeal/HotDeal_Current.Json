@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-22 14:22:23",
+  "created_date": "2026-12-22 14:22:25",
   "list": [
-    {
-      "No": 15086708,
-      "Title": "[쿠팡] 도나스가루 / 500g, 1개 / 3860원",
-      "ViewCount": 772,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-21T13:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEDQDONS0q",
-      "SentDate": "2026-12-21T14:56:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086708?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15086791,
-      "Title": "[쿠팡] 곰곰 두유원액 99.9%로 만든 두유 99.9 / 5770원 / 끝",
-      "ViewCount": 818,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-21T13:59:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEH5duV8KW",
-      "SentDate": "2026-12-21T15:16:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086791?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086674,
       "Title": "[쿠팡] 셰프초이스 칼집 돼지왕구이 / 1kg / 9900원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T14:22:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088909?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088704,
+      "Title": "[쿠팡] 오뚜기 옥수수 마아가린 / 200g / 2개 / 3,110원",
+      "ViewCount": 568,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T12:30:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9433260072&itemId=28230554454&vendorItemId=3038313743&traceid=V0-153-c9de45275648cc3d&requestid=20261222123227883049401410&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-22T14:22:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088704?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15088669,
+      "Title": "[기타] 극소수 순살 안동 찜닭 밀키트 485g× 3팩 / 13,280원",
+      "ViewCount": 566,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T12:16:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GP2m32FM\r\nhttps://shopping.naver.com/bridge/s/GP2m32FM",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T14:22:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088669?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
