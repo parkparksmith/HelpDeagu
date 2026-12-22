@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 15:32:22",
+  "created_date": "2026-12-22 15:32:24",
   "list": [
-    {
-      "No": 15087168,
-      "Title": "[기타] 발견의 선물 네이버페이 포인트 최대 1만원 받으세요",
-      "ViewCount": 611,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-21T17:08:00",
-      "GetUrl": "https://campaign.place.naver.com/my-discovery-2026",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T17:16:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087168?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15087184,
       "Title": "[쿠팡] 밀레 아동키즈 눕시패딩 + 트레이닝 맨투맨 + 기모바지 세트 / 52,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=51594057&itemId=182689573&vendorItemId=3434804665&traceid=V0-153-ba879ca6e701e3e1&requestid=20261222150243270119982225&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-22T15:32:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089040?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088983,
+      "Title": "[네이버] 끼리 27.01.04. 래핑카우 벨큐브24 파티믹스 / 125g / 3개 / 10,900원",
+      "ViewCount": 593,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T14:36:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xbKmZRR4\r\nhttps://shopping.naver.com/bridge/s/xbKmZRR4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T15:32:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088983?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
