@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 09:12:31",
+  "created_date": "2026-12-22 09:22:23",
   "list": [
-    {
-      "No": 15085770,
-      "Title": "네이버) 컬리N마트 멤버십데이 쿠폰 받으세요",
-      "ViewCount": 5723,
-      "LikeCount": 125,
-      "WroteDate": "2026-12-21T00:03:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GZDVrUsw\r\nhttps://shopping.naver.com/bridge/s/GZDVrUsw",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:19:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085770?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15085766,
       "Title": "카카오페이) 스타벅스 블랙 글레이즈드 라떼 1+1 쿠폰받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T09:12:29",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088142?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088105,
+      "Title": "[11번가] 카프리썬 오렌지 / 200ml, 40개 / 13,850원",
+      "ViewCount": 353,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-22T08:41:00",
+      "GetUrl": "http://www.11st.co.kr/products/9820866705/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9820866705%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T09:22:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088105?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
