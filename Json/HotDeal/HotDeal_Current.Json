@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 17:42:21",
+  "created_date": "2026-12-22 18:22:21",
   "list": [
-    {
-      "No": 15087227,
-      "Title": "[쿠팡] 프리츠 맛있는 샐러드 / 64g 2개 / 1920원",
-      "ViewCount": 715,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-21T17:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEWn1x5ybA",
-      "SentDate": "2026-12-21T19:06:45",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087227?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15087348,
       "Title": "[쿠팡] 바브키즈 주니어 아동용 아치 기모 상하복 세트 / -9호- / 7340원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jGyPBbHyKb",
       "SentDate": "2026-12-22T17:42:20",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089336?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089046,
+      "Title": "[네이버] 티니핑 미니폰 퍼플 핑크 / 51800원 / 유배3000원",
+      "ViewCount": 1137,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T15:02:00",
+      "GetUrl": "https://naver.me/5MvkG3YP\r\nhttps://naver.me/I5wp03le\r\nhttps://naver.me/F1auw7wr\r\nhttps://naver.me/xJcEpVHJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T18:22:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089046?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
