@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 23:42:22",
+  "created_date": "2026-12-22 23:42:24",
   "list": [
-    {
-      "No": 15087887,
-      "Title": "[네이버] 매일유업 직영스토어 매일두유 99.9 플레인 저당두유 / 190ml 48팩 / 24,730원",
-      "ViewCount": 982,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-22T00:03:00",
-      "GetUrl": "https://brand.naver.com/maeil/products/9133254173",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T08:42:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087887?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15088061,
       "Title": "[네이버] 체험딜.에버셀 셀 유스 앰플 7ml 줄기세포. / 2,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T23:42:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089946?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089899,
+      "Title": "[지마켓] 리챔 200g / 10개 / 17,980원 / 카드사할인",
+      "ViewCount": 607,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T22:58:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4820948443",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4820948443",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T23:42:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089899?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
