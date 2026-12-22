@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 23:42:24",
+  "created_date": "2026-12-23 00:12:22",
   "list": [
-    {
-      "No": 15088061,
-      "Title": "[네이버] 체험딜.에버셀 셀 유스 앰플 7ml 줄기세포. / 2,000원",
-      "ViewCount": 630,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T07:58:00",
-      "GetUrl": "https://naver.me/FyACuHUy",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T08:42:50",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088061?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088060,
       "Title": "[쿠팡] 쿠쿠 W8300 96.8㎡ 타워형 360도 펫 공기청정기 / 159,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T23:42:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089899?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090003,
+      "Title": "[네이버] 홀리데이 쿠폰 받으세요",
+      "ViewCount": 1678,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-23T00:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/x4lgpBKe\r\nhttps://shopping.naver.com/bridge/s/x4lgpBKe",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T00:12:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090003?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
