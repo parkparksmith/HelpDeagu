@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 22:52:23",
+  "created_date": "2026-12-22 23:42:22",
   "list": [
-    {
-      "No": 15087882,
-      "Title": "[네이버] 홀리데이 쿠폰 받으세요",
-      "ViewCount": 902,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-22T00:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/x4lgpBKe\r\nhttps://shopping.naver.com/bridge/s/x4lgpBKe",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T00:06:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087882?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15087887,
       "Title": "[네이버] 매일유업 직영스토어 매일두유 99.9 플레인 저당두유 / 190ml 48팩 / 24,730원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jGQIZiatTU",
       "SentDate": "2026-12-22T22:52:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089711?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089946,
+      "Title": "[기타] 강원전자)4구 멀티탭 / 1.5m / 990원 / (유배) 총3,990원 선착50명",
+      "ViewCount": 502,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T23:27:00",
+      "GetUrl": "https://naver.me/5jX2Fhyv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T23:42:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089946?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
