@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 13:42:24",
+  "created_date": "2026-12-22 13:42:25",
   "list": [
-    {
-      "No": 15086754,
-      "Title": "[쿠팡] 노르웨이 연어 스테이크용 / 2개 / 12800원",
-      "ViewCount": 612,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-21T13:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEFfIs7SNw",
-      "SentDate": "2026-12-21T14:06:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086754?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086673,
       "Title": "[쿠팡] 복음자리 딸기잼 / 500g 2개 / 10.330",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T13:42:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088818?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088811,
+      "Title": "[기타] 아무때나 배송받기 / 2만원 이상 무배쿠폰",
+      "ViewCount": 616,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-22T13:20:00",
+      "GetUrl": "http://ssg.li/hBrTDKEKOo",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T13:42:23",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088811?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
