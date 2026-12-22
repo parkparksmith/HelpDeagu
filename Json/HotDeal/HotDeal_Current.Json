@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 08:52:29",
+  "created_date": "2026-12-22 09:12:31",
   "list": [
-    {
-      "No": 15085771,
-      "Title": "요기요) 새로운 링크 포인트 받으세요",
-      "ViewCount": 2152,
-      "LikeCount": 33,
-      "WroteDate": "2026-12-21T00:04:00",
-      "GetUrl": "https://ws.yogiyo.co.kr/tpez5jr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T10:19:50",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085771?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15085770,
       "Title": "네이버) 컬리N마트 멤버십데이 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T08:52:29",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088108?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088142,
+      "Title": "[기타] 캐치테이블 1만쿠폰(당일예약,선착 천명)",
+      "ViewCount": 1243,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-22T09:02:00",
+      "GetUrl": "http://app.catchtable.co.kr/ct/event/261220_CPopenrun?isShareLinkFirst=1&editorTabIndex=0",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T09:12:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088142?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
