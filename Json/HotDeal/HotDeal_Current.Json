@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 09:42:21",
+  "created_date": "2026-12-22 09:42:29",
   "list": [
-    {
-      "No": 15086220,
-      "Title": "[쿠팡] 넘버블록스 11-20 / 35,390원",
-      "ViewCount": 887,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-21T10:16:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEqFVbx1yK",
-      "SentDate": "2026-12-21T10:26:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086220?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086214,
       "Title": "[쿠팡] 루미큐브 퍼니백 보드게임 / 26,030원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T09:42:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088204?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088220,
+      "Title": "[지마켓] 두메산골 냉장 닭다리살 / 2kg / 16,400원",
+      "ViewCount": 752,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-22T09:34:00",
+      "GetUrl": "https://appgate.gmarket.com/?app=gmkt&link=https%3A%2F%2Fm.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktapp.home.today_shortcut0.dthumbnail0&store=false\r\nhttps://appgate.gmarket.com/?app=gmkt&#38;link=https%3A%2F%2Fm.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktapp.home.today_shortcut0.dthumbnail0&#38;store=false",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T09:42:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088220?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
