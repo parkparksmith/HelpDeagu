@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-22 15:02:22",
+  "created_date": "2026-12-22 15:02:25",
   "list": [
-    {
-      "No": 15086962,
-      "Title": "[기타] 보리먹인삼겹살(캐나다산) / 1KG / 11.000원 외 여러가지 / (통신사할인가)",
-      "ViewCount": 363,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-21T15:29:00",
-      "GetUrl": "https://abr.ge/r6t52bi",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T15:36:51",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086962?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15086980,
-      "Title": "[쿠팡] 훗카이도 우유사브레 / 6개입 2개 / 4820원",
-      "ViewCount": 854,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-21T15:37:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jENN55vBgy",
-      "SentDate": "2026-12-21T15:46:51",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086980?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15086974,
-      "Title": "[지마켓] 한일 무선 다지기 쵸퍼 / 9900원",
-      "ViewCount": 733,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-21T15:35:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2299611221",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2299611221",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T15:56:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086974?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15087046,
       "Title": "[쿠팡] 오리온 찍먹 나쵸 치폴레마요소스맛 / 84g / 2개 / 1,800원",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": "https://link.coupang.com/a/jGoQtSMC1k",
       "SentDate": "2026-12-22T15:02:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089018?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15089011,
+      "Title": "[쿠팡] 2xl 가능 / 5900원",
+      "ViewCount": 987,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T14:48:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jGoQuGjMOa",
+      "SentDate": "2026-12-22T15:02:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089011?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088971,
+      "Title": "[쿠팡] 오리온 다이제 미니 초코 / 240g / 4개 / 5,700원",
+      "ViewCount": 629,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T14:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jGnqstj056",
+      "SentDate": "2026-12-22T15:02:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088971?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088907,
+      "Title": "[쿠팡] 카프 실리콘 접이식 온수 포트 / 19.500원",
+      "ViewCount": 790,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-22T14:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8304270451&itemId=23956925931&vendorItemId=91143992917&traceid=V0-153-730f767278a8963a&requestid=20261222141237068092960694&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-22T15:02:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088907?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
