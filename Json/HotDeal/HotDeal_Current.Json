@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 10:52:24",
+  "created_date": "2026-12-22 11:22:22",
   "list": [
-    {
-      "No": 15086346,
-      "Title": "[기타] 국내산 목살 / 500g / 6320원 / 3팩이상 무배",
-      "ViewCount": 556,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-21T10:59:00",
-      "GetUrl": "https://mall.epost.go.kr/fo/goods/goodsDetailView.do?goodsCd=EA1068198&pavlnDivCd=02&ctgryCd=103202301&goodsDispTypeCd=&goodsDispTypeDtlCd=",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T11:26:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086346?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086339,
       "Title": "[쿠팡] 월튼키즈 아동용 체리플라워미니하트기모 상하의 세트 / 16100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9534169734&itemId=28434829904&vendorItemId=95274712780&traceid=V0-153-08d496b19e3eff88&requestid=20261222102257411147742809&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-22T10:52:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088323?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088502,
+      "Title": "[쿠팡] 참 고기엔 참소스 / 300g / 3개 / 4,000원",
+      "ViewCount": 719,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T11:08:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7386203908&itemId=18867063438&vendorItemId=85873583426&traceid=V0-153-e4d3900a8225081b&requestid=20261222111251877121207368&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-22T11:22:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088502?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
