@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-22 10:52:22",
+  "created_date": "2026-12-22 10:52:24",
   "list": [
-    {
-      "No": 15085869,
-      "Title": "[쿠팡] 오뚜기 흰밥 / 210g, 12개 / 8,400원",
-      "ViewCount": 819,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-21T05:46:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9052582961&itemId=24263208524&vendorItemId=80641989278&traceid=V0-153-2ebe9079b13a94d7&requestid=20261221102750766108261478&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T11:16:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15085869?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
-    {
-      "No": 15086373,
-      "Title": "[기타] 오비맥주 브랜드스토어) 카스 제로 / 6캠 / 3500원 / 무배",
-      "ViewCount": 372,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-21T11:06:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5B0y0AMA\r\nhttps://shopping.naver.com/bridge/s/5B0y0AMA",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T11:26:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086373?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15086360,
-      "Title": "[네이버] 원앙싱크 사각싱크볼 풀패키지 (6way수전+대형배수구) / 399000원 / 설치비포함",
-      "ViewCount": 521,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-21T11:03:00",
-      "GetUrl": "https://smartstore.naver.com/amaddamall/products/13959595759",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T11:26:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086360?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086346,
       "Title": "[기타] 국내산 목살 / 500g / 6320원 / 3팩이상 무배",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": "https://link.coupang.com/a/jF6h6IdQWW",
       "SentDate": "2026-12-22T10:52:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088381?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088378,
+      "Title": "[쿠팡] 스낵번들 번쩍스낵 4종 세트 / 8710원",
+      "ViewCount": 848,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-22T10:30:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jF6h7GX0MK",
+      "SentDate": "2026-12-22T10:52:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088378?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088373,
+      "Title": "[쿠팡] 애플피넛버터 / 298g / 1개 / 4870원",
+      "ViewCount": 588,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T10:28:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jF6h8mvh36",
+      "SentDate": "2026-12-22T10:52:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088373?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088323,
+      "Title": "[쿠팡] 일회용치실 대용량 600개입+치실케이스2개 / 5,240원",
+      "ViewCount": 812,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-22T10:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9534169734&itemId=28434829904&vendorItemId=95274712780&traceid=V0-153-08d496b19e3eff88&requestid=20261222102257411147742809&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-22T10:52:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088323?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
