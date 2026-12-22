@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 13:42:25",
+  "created_date": "2026-12-22 13:52:22",
   "list": [
-    {
-      "No": 15086673,
-      "Title": "[쿠팡] 복음자리 딸기잼 / 500g 2개 / 10.330",
-      "ViewCount": 517,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-21T13:07:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEC6QqoVsy",
-      "SentDate": "2026-12-21T14:06:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086673?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15086737,
       "Title": "[쿠팡] 아동용 카라바 시티 점퍼 / 13900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T13:42:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088811?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088781,
+      "Title": "[지마켓] 제주 효돈 타이벡 감귤 / 4kg / 15,870원",
+      "ViewCount": 458,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-22T13:06:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4190022561",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4190022561",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T13:52:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088781?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
