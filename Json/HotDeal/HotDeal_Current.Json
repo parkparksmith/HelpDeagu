@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 10:22:22",
+  "created_date": "2026-12-22 10:52:22",
   "list": [
-    {
-      "No": 15086301,
-      "Title": "[쿠팡] 월튼키즈 아동용 마이도트기모 상하의 세트 / 10190원",
-      "ViewCount": 859,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-21T10:46:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9806457765&itemId=29367040712&vendorItemId=96507321493&traceid=V0-153-6a2de979f21525f0&requestid=20261221105656671294391915&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T10:56:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086301?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15085869,
       "Title": "[쿠팡] 오뚜기 흰밥 / 210g, 12개 / 8,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jF37Ut5Atw",
       "SentDate": "2026-12-22T10:22:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088283?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088381,
+      "Title": "[쿠팡] 사브레 뱅쇼맛 / 84g / 4개 / 6360원",
+      "ViewCount": 834,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-22T10:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jF6h6IdQWW",
+      "SentDate": "2026-12-22T10:52:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088381?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
