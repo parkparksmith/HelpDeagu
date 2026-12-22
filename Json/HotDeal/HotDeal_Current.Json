@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 12:52:22",
+  "created_date": "2026-12-22 12:52:24",
   "list": [
-    {
-      "No": 15086622,
-      "Title": "[지마켓] 고메 함박 스테이크 / 10개 / 17,860원",
-      "ViewCount": 521,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-21T12:47:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4841086552",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4841086552",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T13:16:48",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086622?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086692,
       "Title": "[지마켓] 콜핑 키즈 롱패딩 / 14980원 / 유배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T12:52:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088653?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088377,
+      "Title": "[기타] H몰 상담만 남겨도 3천포인트",
+      "ViewCount": 461,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-22T10:29:00",
+      "GetUrl": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244835366&utm_source=sharedurl&utm_medium=share&utm_campaign=plandetail&utm_content=others\r\nhttps://www.hmall.com/md/pda/itemPtc?slitmCd=2244835366&#38;utm_source=sharedurl&#38;utm_medium=share&#38;utm_campaign=plandetail&#38;utm_content=others\r\nhttps://www.hmall.com",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=hmall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2244835366%26utm_source%3Dsharedurl%26utm_medium%3Dshare%26utm_campaign%3Dplandetail%26utm_content%3Dothers",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T12:52:22",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088377?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
