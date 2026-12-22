@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 15:52:22",
+  "created_date": "2026-12-22 15:52:27",
   "list": [
-    {
-      "No": 15087266,
-      "Title": "[네이버] 한양식품 족살파지 / 300g / 만원",
-      "ViewCount": 565,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-21T17:59:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/IgM7eUF0\r\nhttps://shopping.naver.com/bridge/s/IgM7eUF0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T18:06:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087266?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15087260,
       "Title": "[쿠팡] 닌자 블라스트 포터블 블렌더 / 59,310원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T15:52:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088835?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15089151,
+      "Title": "[지마켓] 폴햄키즈 후드 덕다운 크림만 / 36510원",
+      "ViewCount": 553,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-22T15:46:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4907112658",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4907112658",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T15:52:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089151?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
