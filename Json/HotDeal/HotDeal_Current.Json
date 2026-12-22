@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 11:52:23",
+  "created_date": "2026-12-22 12:02:21",
   "list": [
-    {
-      "No": 15086353,
-      "Title": "[기타] 대림냉장 사조 츠쿠네 2종 1+1 (총 2개) / 2000원 / 무배",
-      "ViewCount": 743,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-21T11:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5qLFLwfP\r\nhttps://shopping.naver.com/bridge/s/5qLFLwfP",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T11:46:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086353?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086299,
       "Title": "[쿠팡] 본사 정품 Motorola 모토로라 모토워치 XT2547-2 스마트워치 GPS / 145,000 / 33% 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T11:52:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088474?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088542,
+      "Title": "[쿠팡] 하루견과 넛츠 앤 요거트 믹스넛 / 20g, 30개 / 14320원",
+      "ViewCount": 652,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-22T11:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jGayiNQCf6",
+      "SentDate": "2026-12-22T12:02:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088542?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
