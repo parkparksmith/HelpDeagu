@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 14:12:21",
+  "created_date": "2026-12-22 14:12:25",
   "list": [
-    {
-      "No": 15086702,
-      "Title": "[쿠팡] 저소음 무선 마우스 / 3620원",
-      "ViewCount": 606,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-21T13:18:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jEDQE6lmUK",
-      "SentDate": "2026-12-21T14:26:44",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086702?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086874,
       "Title": "[쿠팡] 오뚜기 진라면 순한맛 / 120g / 15개 / 6,930원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T14:12:21",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088890?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088883,
+      "Title": "[쿠팡] 곰곰 두유원액 99.9%로 만든 두유 / 190ml × 24개 / 5770원",
+      "ViewCount": 704,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T13:55:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jGlgOUpc4a",
+      "SentDate": "2026-12-22T14:12:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088883?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
