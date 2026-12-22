@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-22 12:52:24",
+  "created_date": "2026-12-22 13:02:29",
   "list": [
-    {
-      "No": 15086692,
-      "Title": "[지마켓] 콜핑 키즈 롱패딩 / 14980원 / 유배",
-      "ViewCount": 477,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-21T13:16:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3256585183",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3256585183",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T13:26:47",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086692?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086718,
       "Title": "[네이버] 리뷰참여 체험 에이썸 글로우 핏 톤업 앤 결 크림 / 100ml / 3,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T12:52:22",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088377?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15088763,
+      "Title": "[쿠팡] 트롤리 애들 가방정리에 좋아요 / 28,210원",
+      "ViewCount": 1008,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T12:58:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1573004214&itemId=2689975548&vendorItemId=70680440296&traceid=V0-153-f94f9b868e5d64c2&requestid=20261222130231316309681056&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-22T13:02:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088763?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
