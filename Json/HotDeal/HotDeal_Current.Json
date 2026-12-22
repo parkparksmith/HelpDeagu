@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-22 12:12:21",
+  "created_date": "2026-12-22 12:12:23",
   "list": [
-    {
-      "No": 15086494,
-      "Title": "[기타] 바르닭 곤약젤리 290원 계란과자 590원 등",
-      "ViewCount": 598,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-21T11:48:00",
-      "GetUrl": "https://m.brand.naver.com/barudak/products/12279753800",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T11:56:50",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086494?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15086348,
-      "Title": "[기타] 유기농 100% 푸룬즙 / 20g 14포, 1개 / 2000원 / 무배",
-      "ViewCount": 384,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-21T11:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/F1auaXUz\r\nhttps://shopping.naver.com/bridge/s/F1auaXUz",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-21T12:06:45",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086348?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15086546,
-      "Title": "[쿠팡] 해찬들 사계절 양념 듬뿍 쌈장 / 300g / 2개 / 1,940원",
-      "ViewCount": 711,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-21T12:14:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8336469069&itemId=24293077713&vendorItemId=91309169618&traceid=V0-153-8e9a3fd24f6aa79d&requestid=20261221121706713044461901&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-21T12:36:46",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15086546?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15086589,
       "Title": "쿠팡 벡셀 베이직 알카라인 건전지 AA 24개 + AAA 24개 콤보팩 12.940원",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-22T12:12:20",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088574?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088523,
+      "Title": "[기타] 더미식 당찬진미 백미밥 / 200g / 24개 / 15680원 / 번쩍타겟",
+      "ViewCount": 491,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-22T11:14:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xqbR593e\r\nhttps://shopping.naver.com/bridge/s/xqbR593e\r\nhttps://app.shopping.naver.com/bridge/s/FyACnq9i\r\nhttps://shopping.naver.com/bridge/s/FyACnq9i\r\nhttps://app.shopping.naver.com/bridge/s/xWIyWDxd\r\nhttps://shopping.naver.com/bridge/s/xWIyWDxd",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T12:12:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088523?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15088464,
+      "Title": "[기타] 벨지오 부라타 1볼 113g x 5개 / 14900원 / 품절",
+      "ViewCount": 590,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-22T10:58:00",
+      "GetUrl": "https://thirtymall.com/detail?id=122173720",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D122173720",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-22T12:12:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088464?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15088463,
+      "Title": "[쿠팡] 오징어땅콩 / 30g, 22개 / 9000원 /",
+      "ViewCount": 584,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-22T10:57:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jF8qOENJ9g",
+      "SentDate": "2026-12-22T12:12:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088463?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
