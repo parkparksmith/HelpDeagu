@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 15:03:31",
+  "created_date": "2026-12-23 15:33:29",
   "list": [
-    {
-      "No": 15088984,
-      "Title": "[쿠팡] 롯데웰푸드 스카치캔디 세가지맛 / 157g / 5개 / 5,500원",
-      "ViewCount": 713,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T14:36:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6536913783&itemId=19081207547&vendorItemId=86203572608&traceid=V0-153-71fbbbf56156a3db&requestid=20261222144253285082848902&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-22T15:22:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088984?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088959,
       "Title": "쿠팡)빼빼로 오리지널 185g 3개 7.680",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8438930802&itemId=25142331717&vendorItemId=81009975841&traceid=V0-153-450ced58901c799e&requestid=20261223133348302250277537&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T15:03:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090945?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090984,
+      "Title": "[네이버] 마르쿠진 스탠다드145 트윙클 실리콘 유아 식기 3종 세트 / 6900원",
+      "ViewCount": 806,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-23T13:52:00",
+      "GetUrl": "https://naver.me/Gy3bCh2j",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T15:33:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090984?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
