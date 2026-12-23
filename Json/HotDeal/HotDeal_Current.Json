@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 13:13:29",
+  "created_date": "2026-12-23 13:23:30",
   "list": [
-    {
-      "No": 15088909,
-      "Title": "[지마켓] 애슐리 탱글모짜 핫도그 / 30개 / 19770원",
-      "ViewCount": 505,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-22T14:05:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4443140981",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4443140981",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T14:22:22",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088909?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088704,
       "Title": "[쿠팡] 오뚜기 옥수수 마아가린 / 200g / 2개 / 3,110원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T13:13:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090873?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090901,
+      "Title": "[기타] [농할쿠폰] 국내산 한돈 돼지 목살 구이용 숯불용 / 1kg / 12,940원 / 번쩍타겟",
+      "ViewCount": 635,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-23T13:13:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xm0Md10I\r\nhttps://shopping.naver.com/bridge/s/xm0Md10I",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T13:23:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090901?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
