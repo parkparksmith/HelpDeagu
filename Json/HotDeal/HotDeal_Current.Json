@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 13:53:32",
+  "created_date": "2026-12-23 14:33:28",
   "list": [
-    {
-      "No": 15088892,
-      "Title": "[기타] 오뚜기 콤비네이션피자 415g + 불고기피자 396g 픽업주문시 / 4980원 / 무배",
-      "ViewCount": 781,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T13:59:00",
-      "GetUrl": "https://abr.ge/8d913a1\r\nhttps://abr.ge/3mdf7u8",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T14:32:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088892?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089018,
       "Title": "[쿠팡] 플레어 A라인 롱 스커트 / 7800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8321229633&itemId=24272920638&vendorItemId=91289410151&traceid=V0-153-29b7bd1e8d48179e&requestid=20261223135334103024297017&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T13:53:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090970?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091017,
+      "Title": "[쿠팡] 기모 원턱 밴딩 와이드 슬랙스 차콜,블랙,카키 / 9,990원",
+      "ViewCount": 986,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-23T14:09:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9763765540&itemId=29223215356&vendorItemId=96142772249&traceid=V0-153-f844884153ee3b55&requestid=20261223141338581306672995&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-23T14:33:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091017?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
