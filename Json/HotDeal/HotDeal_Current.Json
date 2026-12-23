@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-23 14:33:28",
+  "created_date": "2026-12-23 14:33:29",
   "list": [
-    {
-      "No": 15089018,
-      "Title": "[쿠팡] 플레어 A라인 롱 스커트 / 7800원",
-      "ViewCount": 1105,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-22T14:49:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jGoQtSMC1k",
-      "SentDate": "2026-12-22T15:02:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089018?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15089011,
-      "Title": "[쿠팡] 2xl 가능 / 5900원",
-      "ViewCount": 987,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T14:48:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jGoQuGjMOa",
-      "SentDate": "2026-12-22T15:02:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089011?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088971,
       "Title": "[쿠팡] 오리온 다이제 미니 초코 / 240g / 4개 / 5,700원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9763765540&itemId=29223215356&vendorItemId=96142772249&traceid=V0-153-f844884153ee3b55&requestid=20261223141338581306672995&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T14:33:27",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091017?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090947,
+      "Title": "[쿠팡] 고래밥 초코송이 미니믹스 / 20팩 / 8770원 / 40팩 15870원",
+      "ViewCount": 668,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-23T13:33:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1421686681&itemId=2460282952&vendorItemId=70453801357&traceid=V0-153-c0060fcdf0be33e1&requestid=20261223134344669015776692&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-23T14:33:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090947?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090920,
+      "Title": "[기타] 썬키스트 키즈 트리플 구미 이뮨하이(HI) / 60개 1+1+1 / 9900원 / 무배",
+      "ViewCount": 741,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-23T13:20:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xQJ0Ez5Q\r\nhttps://shopping.naver.com/bridge/s/xQJ0Ez5Q",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T14:33:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090920?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
