@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 08:59:15",
+  "created_date": "2026-12-24 08:59:20",
   "list": [
-    {
-      "No": 15090167,
-      "Title": "[쿠팡] 롯데웰푸드 아몬드 군위사과 애플요거트 / 46g / 2개 / 1,780원",
-      "ViewCount": 3123,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-23T07:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jHIvyIZChw",
-      "SentDate": "2026-12-23T09:55:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090167?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15090165,
       "Title": "[쿠팡] 돌체구스토 네오 카페 캡슐 커피머신 + 캡슐 디스펜서 번들팩 세트 / 59,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jJjoikG0s0",
       "SentDate": "2026-12-24T08:59:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092291?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15092290,
+      "Title": "[쿠팡] 오뚜기 X.O.교자 1.008kg, 2개 / 11,300원(농카)",
+      "ViewCount": 1634,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-24T05:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJjoGcj5fo",
+      "SentDate": "2026-12-24T08:59:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092290?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
