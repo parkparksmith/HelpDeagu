@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:54:40",
+  "created_date": "2026-12-23 09:54:45",
   "list": [
-    {
-      "No": 15087961,
-      "Title": "[쿠팡] 수아팜 여아 퍼피크림 긴팔 파자마 세트 / 15,000원",
-      "ViewCount": 2040,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T01:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jFYwYXbCjA",
-      "SentDate": "2026-12-22T08:44:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087961?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15087945,
       "Title": "[네이버] 토이벤져스)포켓몬카드 로켓단의영광 1박스 3만원 정가(배송비 3000원) / 3만원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T09:54:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090240?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090238,
+      "Title": "[쿠팡] 오뚜기 진라면 매운맛 / 120g / 10개 / 5,530원",
+      "ViewCount": 578,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-23T08:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=14111627&itemId=74631711&vendorItemId=85320059113&traceid=V0-153-1b001858135b9383&requestid=20261223095446741090490879&token=31850C%7CGM&pt=0&slot=2",
+      "SentDate": "2026-12-23T09:54:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090238?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
