@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:54:11",
+  "created_date": "2026-12-23 09:54:17",
   "list": [
-    {
-      "No": 15088007,
-      "Title": "[쿠팡] 손목보호대, 블랙, FREE, 2개 / 3,900원",
-      "ViewCount": 1097,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T05:54:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jFYuh03Ws8",
-      "SentDate": "2026-12-22T08:43:54",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088007?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15088006,
       "Title": "[쿠팡] 실내복 상하의 세트 / 5,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T09:54:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090312?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090295,
+      "Title": "[지마켓] 앙쥬봉봉 실내복 / 3,840원",
+      "ViewCount": 958,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-23T08:53:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4065546185",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4065546185",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T09:54:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090295?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
