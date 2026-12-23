@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:56:37",
+  "created_date": "2026-12-23 09:56:43",
   "list": [
-    {
-      "No": 15088378,
-      "Title": "[쿠팡] 스낵번들 번쩍스낵 4종 세트 / 8710원",
-      "ViewCount": 848,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-22T10:30:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jF6h7GX0MK",
-      "SentDate": "2026-12-22T10:52:22",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088378?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088373,
       "Title": "[쿠팡] 애플피넛버터 / 298g / 1개 / 4870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7525816502&itemId=19748354722&vendorItemId=86851899069&traceid=V0-153-e3ba722977163b63&requestid=20261223095638202213483736&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T09:56:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090108?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15090106,
+      "Title": "[쿠팡] 이니스프리 비타민C캡슐 세럼 30ml + 15ml 세트 / 10,640원",
+      "ViewCount": 1220,
+      "LikeCount": 25,
+      "WroteDate": "2026-12-23T02:43:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9724672530&itemId=29101407001&vendorItemId=96026513902&traceid=V0-153-bf0ec28c9b55b0b4&requestid=20261223095643143009861468&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-23T09:56:42",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090106?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
