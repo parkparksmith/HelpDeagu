@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 11:53:41",
+  "created_date": "2026-12-23 11:53:48",
   "list": [
-    {
-      "No": 15088656,
-      "Title": "[쿠팡] 나인웨어 프렌즈 미니접시 4P, 아이보리 + 그레이, 접시 4개, 2세트 / 17,460원",
-      "ViewCount": 948,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-22T12:09:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jGdoPBxph6",
-      "SentDate": "2026-12-22T13:12:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088656?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088565,
       "Title": "[쿠팡] 썸즈마인 컬러 우레탄줄 구슬 비즈 diy 키트, 레드 / 1세트 / 2,770원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T11:53:41",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090716?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090684,
+      "Title": "[기타] 투썸플레이스 5만원권 / 38,000원 / (2천원 쿠폰은 타겟인듯 합니다)",
+      "ViewCount": 1016,
+      "LikeCount": 21,
+      "WroteDate": "2026-12-23T11:32:00",
+      "GetUrl": "https://kko.to/jFzYcrsDz8",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T11:53:48",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090684?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
