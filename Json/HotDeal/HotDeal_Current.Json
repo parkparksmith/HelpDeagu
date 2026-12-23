@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:55:35",
+  "created_date": "2026-12-23 09:55:40",
   "list": [
-    {
-      "No": 15088204,
-      "Title": "[기타] 메가MGC커피 아이스아메리카노 / 1,600원 / 딸기라떼 / 2,840원 / 그외음료",
-      "ViewCount": 990,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T09:26:00",
-      "GetUrl": "https://kko.to/sfztNGsB-I\r\nhttps://kko.to/PrSCkacwKI",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T09:42:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088204?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088220,
       "Title": "[지마켓] 두메산골 냉장 닭다리살 / 2kg / 16,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jHIvTJd5oa",
       "SentDate": "2026-12-23T09:55:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090165?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090162,
+      "Title": "[쿠팡] 서울우유 더진한 순수 플레인 요거트 2.45L / 5,520원",
+      "ViewCount": 2435,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-23T07:15:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jHIweFV48G",
+      "SentDate": "2026-12-23T09:55:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090162?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
