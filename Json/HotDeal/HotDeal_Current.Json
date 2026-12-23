@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:55:59",
+  "created_date": "2026-12-23 09:56:27",
   "list": [
-    {
-      "No": 15088308,
-      "Title": "[기타] 수향미 / 20kg / 59,200원",
-      "ViewCount": 501,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-22T10:08:00",
-      "GetUrl": "https://www.greating.co.kr/market/marketDetail?ctgryId=&itemId=174410&idx=2\r\nhttps://www.greating.co.kr/market/marketDetail?ctgryId=&#38;itemId=174410&#38;idx=2\r\nhttps://www.greating.co.kr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T10:12:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088308?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088283,
       "Title": "[쿠팡] 크리오 덴티메이트 뉴토탈케어 치약 / 150g / 6개 / 3,930원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T09:55:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090152?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090129,
+      "Title": "[쿠팡] 스파오키즈 아동 주니어 공용 하이브리드 다운 오로라 퍼 탈착 후드 푸퍼 140 / 40,520원",
+      "ViewCount": 4052,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-23T06:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jHIzH0L19U",
+      "SentDate": "2026-12-23T09:56:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090129?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
