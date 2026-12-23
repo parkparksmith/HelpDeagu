@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 08:57:45",
+  "created_date": "2026-12-24 08:57:53",
   "list": [
-    {
-      "No": 15090312,
-      "Title": "[네이버] 번쩍위크 쿠폰 받으세요",
-      "ViewCount": 2838,
-      "LikeCount": 23,
-      "WroteDate": "2026-12-23T09:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T09:54:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090312?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090295,
       "Title": "[지마켓] 앙쥬봉봉 실내복 / 3,840원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T08:57:44",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092410?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092383,
+      "Title": "[오름] 쿠팡) 스타벅스 네스프레소 하우스 블렌드 룽고 캡슐커피 / 36개 농카 / 14,740원 (개당409원)",
+      "ViewCount": 938,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-24T08:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJjidw7MSy",
+      "SentDate": "2026-12-24T08:57:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092383?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
