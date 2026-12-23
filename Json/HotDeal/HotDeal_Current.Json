@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 12:13:30",
+  "created_date": "2026-12-23 12:23:30",
   "list": [
-    {
-      "No": 15088800,
-      "Title": "[기타] 13시 배스킨라빈스 / 50프로 받으세요",
-      "ViewCount": 698,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-22T13:17:00",
-      "GetUrl": "https://m.hanacard.co.kr/MKMAGAZINEWM.web?url=/MKEVT1010M.web?EVN_SEQ=60705",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T13:32:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088800?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088818,
       "Title": "[지마켓] 월간쇼핑 / 2000원 / 장바구니 쿠폰 3장 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7503004632&itemId=19644024619&vendorItemId=86750178483&traceid=V0-153-61ef41c87cc86270&requestid=20261223113339086289149155&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T12:13:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090630?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090769,
+      "Title": "[11번가] 오르시떼 성인/아동 잠옷 내의 / 8천원대 부터 / (무배)",
+      "ViewCount": 750,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-23T12:13:00",
+      "GetUrl": "https://www.11st.co.kr/products/3370971357\r\nhttps://doubleshop.co.kr/zftdJH",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3370971357",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T12:23:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090769?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
