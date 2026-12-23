@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:53:59",
+  "created_date": "2026-12-23 09:54:06",
   "list": [
-    {
-      "No": 15088032,
-      "Title": "[기타] CGV무료영화) 12시 <극장판 짱구는 못말려>, 16시<실연당한 사람들을..>",
-      "ViewCount": 2825,
-      "LikeCount": 165,
-      "WroteDate": "2026-12-22T06:59:00",
-      "GetUrl": "https://cgv.co.kr/mShrtU/D6s3Aoj5LX\r\nhttps://cgv.co.kr/mShrtU/k3Ap0Jd4Sm",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T08:43:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088032?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088021,
       "Title": "[쿠팡] 헤어밴드 3종 세트 / 6,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T09:53:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090386?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090313,
+      "Title": "[기타] 캐치테이블 오늘예약 / 5천쿠폰",
+      "ViewCount": 2350,
+      "LikeCount": 30,
+      "WroteDate": "2026-12-23T09:00:00",
+      "GetUrl": "http://app.catchtable.co.kr/ct/event/261223_CPopenrun_645mrbmc?isShareLinkFirst=1&editorTabIndex=0",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T09:54:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090313?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
