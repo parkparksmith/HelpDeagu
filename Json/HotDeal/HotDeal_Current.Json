@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 10:13:38",
+  "created_date": "2026-12-23 10:23:34",
   "list": [
-    {
-      "No": 15088574,
-      "Title": "[지마켓] 난각1번 유정란 / 60구 / 20,940원 / 하나카드 19,940원",
-      "ViewCount": 425,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-22T11:36:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4270286268",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4270286268",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T12:12:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088574?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088523,
       "Title": "[기타] 더미식 당찬진미 백미밥 / 200g / 24개 / 15680원 / 번쩍타겟",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T10:13:38",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090456?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090502,
+      "Title": "[기타] cj더마켓 적립금 룰렛",
+      "ViewCount": 655,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-23T10:19:00",
+      "GetUrl": "https://m.cjthemarket.com/the/gate?o=D&url=%2Fmo%2Fevent%2FeventView%3FevntId%3D609449%26utm_source%3Dbo%26utm_medium%3Dcrm_lms%26utm_campaign%3DPRM_261223_randompoint%253Fdeeplink%253DY\r\nhttps://m.cjthemarket.com/the/gate?o=D&#38;url=%2Fmo%2Fevent%2FeventView%3FevntId%3D609449%26utm_source%3Dbo%26utm_medium%3Dcrm_lms%26utm_campaign%3DPRM_261223_randompoint%253Fdeeplink%253DY",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=cjbrand&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fgate%3Fo%3DD%26url%3D%252Fmo%252Fevent%252FeventView%253FevntId%253D609449%2526utm_source%253Dbo%2526utm_medium%253Dcrm_lms%2526utm_campaign%253DPRM_261223_randompoint%25253Fdeeplink%25253DY",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T10:23:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090502?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
