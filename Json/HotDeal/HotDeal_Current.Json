@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 08:57:39",
+  "created_date": "2026-12-24 08:57:45",
   "list": [
-    {
-      "No": 15090313,
-      "Title": "[기타] 캐치테이블 오늘예약 / 5천쿠폰",
-      "ViewCount": 2350,
-      "LikeCount": 30,
-      "WroteDate": "2026-12-23T09:00:00",
-      "GetUrl": "http://app.catchtable.co.kr/ct/event/261223_CPopenrun_645mrbmc?isShareLinkFirst=1&editorTabIndex=0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T09:54:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090313?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090312,
       "Title": "[네이버] 번쩍위크 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jJjhecsis0",
       "SentDate": "2026-12-24T08:57:39",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092440?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092410,
+      "Title": "[우리동네GS] 편의점픽업전용 버드와이저 / 740ml 15캔 / 26,800원 (1캔 1,787)",
+      "ViewCount": 680,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-24T08:26:00",
+      "GetUrl": "https://abr.ge/htyze1f",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T08:57:44",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092410?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
