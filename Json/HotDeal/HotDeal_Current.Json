@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 20:03:27",
+  "created_date": "2026-12-23 20:13:27",
   "list": [
-    {
-      "No": 15089624,
-      "Title": "[기타] 여아 골지 그래픽 크롭 맨투맨 네이버 경유 / 5,040원 / 무배 (포인트 털기용)",
-      "ViewCount": 678,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T20:42:00",
-      "GetUrl": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254771800&utm_source=sharedurl&utm_medium=share&utm_campaign=productdetail&utm_content=urlcopy\r\nhttps://www.hmall.com/md/pda/itemPtc?slitmCd=2254771800&#38;utm_source=sharedurl&#38;utm_medium=share&#38;utm_campaign=productdetail&#38;utm_content=urlcopy\r\nhttps://www.hmall.com",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=hmall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.hmall.com%2Fmd%2Fpda%2FitemPtc%3FslitmCd%3D2254771800%26utm_source%3Dsharedurl%26utm_medium%3Dshare%26utm_campaign%3Dproductdetail%26utm_content%3Durlcopy",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T21:12:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089624?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089664,
       "Title": "[쿠팡] 농심닭다리 핫숯불바베큐 / 66g, 3개 / 3,230원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T20:03:26",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091718?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091663,
+      "Title": "[기타] 포켓몬공식스토어 파동시커 / 45,000원",
+      "ViewCount": 880,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-23T19:14:00",
+      "GetUrl": "https://m.pokemonstore.co.kr/pages/product/product-detail.html?productNo=139149397",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T20:13:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091663?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
