@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:54:35",
+  "created_date": "2026-12-23 09:54:40",
   "list": [
-    {
-      "No": 15087968,
-      "Title": "[쿠팡] 수아팜 그린나잇 코튼 긴팔 파자마 세트 / 15,000원",
-      "ViewCount": 2522,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-22T01:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9745461048&itemId=29173900136&vendorItemId=96095294466&traceid=V0-153-a3cf61a22569f55f&requestid=20261222084428318010862312&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-22T08:44:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15087968?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15087961,
       "Title": "[쿠팡] 수아팜 여아 퍼피크림 긴팔 파자마 세트 / 15,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9155718515&itemId=26964225902&vendorItemId=93933177547&traceid=V0-153-6f49cf483bdc7c99&requestid=20261223095436781105799243&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T09:54:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090244?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090240,
+      "Title": "[기타] 트레이더스 오프 쿤달 행운의타로 디퓨저320ml 3종 SET / 8940원",
+      "ViewCount": 744,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-23T08:25:00",
+      "GetUrl": "https://emart.kr/16zQe",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T09:54:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090240?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
