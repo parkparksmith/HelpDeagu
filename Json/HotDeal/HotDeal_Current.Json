@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 10:03:40",
+  "created_date": "2026-12-23 10:03:54",
   "list": [
-    {
-      "No": 15088585,
-      "Title": "[쿠팡] 스타벅스 파이크 플레이스 로스트 by 네스프레소 캡슐커피 / 50개 / 23350원 / 특정카드",
-      "ViewCount": 663,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-22T11:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=321981134&itemId=14817389130&vendorItemId=88857357251&traceid=V0-153-734fc1b0bab4d3d6&requestid=20261222114251878317063954&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-22T11:52:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088585?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088474,
       "Title": "[기타] [한정판] 유미의세포들X티젠 콤부차 위클리팩 (70스틱)+유미 스틱파우치 증정 / 12780원 / 번쩍타겟",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T10:03:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090415?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090196,
+      "Title": "[쿠팡] 모던하우스 크리스마스 클래식 볼 24p 세트 / 2,060원",
+      "ViewCount": 3180,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-23T07:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9090928599&itemId=26715725335&vendorItemId=93687361449&traceid=V0-153-99a841a3b24913d0&requestid=20261223100355484214383594&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-23T10:03:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090196?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
