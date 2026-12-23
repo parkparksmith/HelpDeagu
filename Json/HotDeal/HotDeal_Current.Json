@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 12:23:31",
+  "created_date": "2026-12-23 12:33:27",
   "list": [
-    {
-      "No": 15088811,
-      "Title": "[기타] 아무때나 배송받기 / 2만원 이상 무배쿠폰",
-      "ViewCount": 616,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-22T13:20:00",
-      "GetUrl": "http://ssg.li/hBrTDKEKOo",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T13:42:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088811?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088781,
       "Title": "[지마켓] 제주 효돈 타이벡 감귤 / 4kg / 15,870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T12:23:29",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090699?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090783,
+      "Title": "[네이버] 족살파지 / 300g / 10000원",
+      "ViewCount": 929,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-23T12:18:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5Mvk74ex\r\nhttps://shopping.naver.com/bridge/s/5Mvk74ex",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T12:33:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090783?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
