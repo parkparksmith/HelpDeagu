@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 16:53:33",
+  "created_date": "2026-12-23 17:03:29",
   "list": [
-    {
-      "No": 15089204,
-      "Title": "[기타] 레고 시티 드라이브스루 세차장 / 63,990",
-      "ViewCount": 760,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-22T16:06:00",
-      "GetUrl": "https://www.costco.co.kr/p/695411",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T16:22:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089204?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089177,
       "Title": "[쿠팡] 루나 하이퍼 핏 필터 쿠션 본품 + 리필 세트 / 01 바닐라 / 6,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T16:53:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091380?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091225,
+      "Title": "[지마켓] 하리보 골드베어 사우어 / 870g / 10620원 / (27년3월까지)",
+      "ViewCount": 710,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-23T15:35:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4941009777",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941009777",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T17:03:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091225?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
