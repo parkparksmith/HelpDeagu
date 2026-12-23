@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 16:03:28",
+  "created_date": "2026-12-23 16:23:28",
   "list": [
-    {
-      "No": 15088983,
-      "Title": "[네이버] 끼리 27.01.04. 래핑카우 벨큐브24 파티믹스 / 125g / 3개 / 10,900원",
-      "ViewCount": 593,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T14:36:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xbKmZRR4\r\nhttps://shopping.naver.com/bridge/s/xbKmZRR4",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T15:32:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088983?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089086,
       "Title": "[쿠팡] 마가렛트 오리지널 / 8봉입, 176g, 2개 3,600원 / 352g 1개 3,450원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=222511802&itemId=19272804074&vendorItemId=86387960461&traceid=V0-153-07b1edf59d43f0ac&requestid=20261223155351283127685115&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T16:03:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091251?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091152,
+      "Title": "[기타] 포미트/포치즈피자 / 332g x 6판 / 17,990원",
+      "ViewCount": 584,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-23T15:03:00",
+      "GetUrl": "https://thirtymall.com/detail?id=139149346",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D139149346",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T16:23:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091152?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
