@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 18:03:35",
+  "created_date": "2026-12-23 18:13:28",
   "list": [
-    {
-      "No": 15089046,
-      "Title": "[네이버] 티니핑 미니폰 퍼플 핑크 / 51800원 / 유배3000원",
-      "ViewCount": 1137,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T15:02:00",
-      "GetUrl": "https://naver.me/5MvkG3YP\r\nhttps://naver.me/I5wp03le\r\nhttps://naver.me/F1auw7wr\r\nhttps://naver.me/xJcEpVHJ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T18:22:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089046?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089394,
       "Title": "[쿠팡] 롯데웰푸드 짱셔요 터프츄잉 후르츠 / 51g / 24개 / 10,200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jIhn4KOzCu",
       "SentDate": "2026-12-23T18:03:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091552?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091500,
+      "Title": "[지마켓] 국내산 당일손질 닭정육 냉장 닭다리살 / 2kg / 16,360원",
+      "ViewCount": 413,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-23T17:34:00",
+      "GetUrl": "https://www.gmarket.co.kr/n/smilehome?spm=gmktpc.home.0.0.319c486aj7UuFL",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktpc.home.0.0.319c486aj7UuFL",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T18:13:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091500?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
