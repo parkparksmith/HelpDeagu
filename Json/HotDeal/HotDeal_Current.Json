@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 10:43:29",
+  "created_date": "2026-12-23 11:23:27",
   "list": [
-    {
-      "No": 15088463,
-      "Title": "[쿠팡] 오징어땅콩 / 30g, 22개 / 9000원 /",
-      "ViewCount": 584,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T10:57:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jF8qOENJ9g",
-      "SentDate": "2026-12-22T12:12:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088463?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15088606,
       "Title": "[기타] 임박몰 갈바니 후레쉬 모짜렐라 슬라이스 치즈 / 453g * 6개 / 36000원 / 27.01.06.",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=5991973685&itemId=10656313319&vendorItemId=77937164197&traceid=V0-153-0ab50e6836aed160&requestid=20261223095729366218161240&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T10:43:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090373?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090607,
+      "Title": "[기타] 버거킹 코리아) 불고기와퍼주니어+콜라R+쉐이킹프라이 스윗어니언+21치즈스틱 / 6400원 / 무배",
+      "ViewCount": 790,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-23T11:06:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xQJ04VWh\r\nhttps://shopping.naver.com/bridge/s/xQJ04VWh",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T11:23:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090607?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
