@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 12:43:32",
+  "created_date": "2026-12-23 13:13:29",
   "list": [
-    {
-      "No": 15088883,
-      "Title": "[쿠팡] 곰곰 두유원액 99.9%로 만든 두유 / 190ml × 24개 / 5770원",
-      "ViewCount": 704,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T13:55:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jGlgOUpc4a",
-      "SentDate": "2026-12-22T14:12:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088883?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088909,
       "Title": "[지마켓] 애슐리 탱글모짜 핫도그 / 30개 / 19770원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jHLW0SeCTk",
       "SentDate": "2026-12-23T12:43:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090545?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090873,
+      "Title": "[11번가] 베베드피노/아이스비스킷 / 15760원",
+      "ViewCount": 983,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-23T12:58:00",
+      "GetUrl": "https://www.11st.co.kr/products/9777765697\r\nhttps://doubleshop.co.kr/RQp1BN",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9777765697",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T13:13:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090873?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
