@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:56:43",
+  "created_date": "2026-12-23 09:56:48",
   "list": [
-    {
-      "No": 15088373,
-      "Title": "[쿠팡] 애플피넛버터 / 298g / 1개 / 4870원",
-      "ViewCount": 588,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-22T10:28:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jF6h8mvh36",
-      "SentDate": "2026-12-22T10:52:22",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088373?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088323,
       "Title": "[쿠팡] 일회용치실 대용량 600개입+치실케이스2개 / 5,240원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9724672530&itemId=29101407001&vendorItemId=96026513902&traceid=V0-153-bf0ec28c9b55b0b4&requestid=20261223095643143009861468&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-23T09:56:42",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090106?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15090084,
+      "Title": "[쿠팡] 게토레이 레몬 / 300ml / 24개 / 8,320원",
+      "ViewCount": 1935,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-23T01:42:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1650278&itemId=28707244556&vendorItemId=95648164351&traceid=V0-153-146e6bf32c3f5ab0&requestid=20261223095649210044463834&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-23T09:56:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090084?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
