@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 19:13:34",
+  "created_date": "2026-12-23 19:13:38",
   "list": [
-    {
-      "No": 15089534,
-      "Title": "[쿠팡] 웅진빅토리아 썸머스노우 탄산음료 / 500ml / 20개 / 7,570원",
-      "ViewCount": 806,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-22T19:36:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7426622216&itemId=22489696009&vendorItemId=86351916632&traceid=V0-153-ba5ecc355e6130cd&requestid=20261222194229760254359988&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-22T20:42:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15089534?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089386,
       "Title": "옥션) 샘표 국수 칼국수 4종 12개 기획세트 10900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jImoacQz7c",
       "SentDate": "2026-12-23T19:13:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091647?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15091644,
+      "Title": "[쿠팡] 햇반 백미밥 / 210g / 36개 / 29,700원",
+      "ViewCount": 329,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-23T19:10:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jImoumzf9U",
+      "SentDate": "2026-12-23T19:13:38",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091644?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
