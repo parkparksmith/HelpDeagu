@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 23:43:34",
+  "created_date": "2026-12-24 00:13:27",
   "list": [
-    {
-      "No": 15090003,
-      "Title": "[네이버] 홀리데이 쿠폰 받으세요",
-      "ViewCount": 1678,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-23T00:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/x4lgpBKe\r\nhttps://shopping.naver.com/bridge/s/x4lgpBKe",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T00:12:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090003?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090024,
       "Title": "화려한우 육회400g 소스미포함 15.920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T23:43:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092131?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092167,
+      "Title": "[기타] 애플진 경북직송 시나노골드 황금 햇사과 세척사과 / 2kg / 8,000원",
+      "ViewCount": 651,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-24T00:00:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1068751&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025405&ctgryCd=101202301\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1068751&#38;pavlnDivCd=02&#38;goodsDispTypeCd=03&#38;goodsDispTypeDtlCd=10025405&#38;ctgryCd=101202301",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T00:13:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092167?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
