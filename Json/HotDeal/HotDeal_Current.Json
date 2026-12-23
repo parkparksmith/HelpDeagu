@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 08:58:44",
+  "created_date": "2026-12-24 08:58:49",
   "list": [
-    {
-      "No": 15090218,
-      "Title": "[기타] 홈플 익스프레스 전단지",
-      "ViewCount": 1479,
-      "LikeCount": 22,
-      "WroteDate": "2026-12-23T08:03:00",
-      "GetUrl": "https://m.my.homeplus.co.kr/leaflet?storId=805&storDivCd=E",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T09:54:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090218?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15090205,
       "Title": "[쿠팡] 킨더 부에노 미니 / 97g / 1개 / 3,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T08:58:43",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092323?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15092317,
+      "Title": "[쿠팡] 크리넥스 3겹 데코 앤 소프트 수딩 25m 30개입 1개 / 12,500원",
+      "ViewCount": 2082,
+      "LikeCount": 26,
+      "WroteDate": "2026-12-24T06:56:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJjmoOWUA8",
+      "SentDate": "2026-12-24T08:58:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092317?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
