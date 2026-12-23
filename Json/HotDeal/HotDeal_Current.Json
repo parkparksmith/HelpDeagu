@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 00:13:27",
+  "created_date": "2026-12-24 00:23:30",
   "list": [
-    {
-      "No": 15090024,
-      "Title": "화려한우 육회400g 소스미포함 15.920원",
-      "ViewCount": 850,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-23T00:11:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xjY3lCfO\r\nhttps://shopping.naver.com/bridge/s/xjY3lCfO",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T00:22:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090024?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090036,
       "Title": "[기타] 샤워메이트 프레시 바디워시 / 1.2kg X3개+말랑이 핸드워시 500ml / 10900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T00:13:27",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092167?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092171,
+      "Title": "[기타] 통영 이순신수산 깐 생굴 / 1kg / 9,520원",
+      "ViewCount": 663,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T00:02:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1017001&pavlnDivCd=02&goodsDispTypeCd=03&goodsDispTypeDtlCd=10025405&ctgryCd=102207302\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1017001&#38;pavlnDivCd=02&#38;goodsDispTypeCd=03&#38;goodsDispTypeDtlCd=10025405&#38;ctgryCd=102207302",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T00:23:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092171?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
