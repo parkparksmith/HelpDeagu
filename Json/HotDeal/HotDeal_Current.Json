@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 10:23:34",
+  "created_date": "2026-12-23 10:33:37",
   "list": [
-    {
-      "No": 15088523,
-      "Title": "[기타] 더미식 당찬진미 백미밥 / 200g / 24개 / 15680원 / 번쩍타겟",
-      "ViewCount": 491,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-22T11:14:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xqbR593e\r\nhttps://shopping.naver.com/bridge/s/xqbR593e\r\nhttps://app.shopping.naver.com/bridge/s/FyACnq9i\r\nhttps://shopping.naver.com/bridge/s/FyACnq9i\r\nhttps://app.shopping.naver.com/bridge/s/xWIyWDxd\r\nhttps://shopping.naver.com/bridge/s/xWIyWDxd",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T12:12:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088523?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088464,
       "Title": "[기타] 벨지오 부라타 1볼 113g x 5개 / 14900원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T10:23:34",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090502?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090512,
+      "Title": "[롯데온] 안동학가산 김치7키로 / 29,950원",
+      "ViewCount": 677,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-23T10:24:00",
+      "GetUrl": "https://on.lotteon.com/d1hkb7v\r\nhttps://lotteon.com/d1hkb7v",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=lotteon&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fon.lotteon.com%2Fd1hkb7v",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T10:33:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090512?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
