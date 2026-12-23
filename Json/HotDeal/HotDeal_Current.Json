@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 09:55:40",
+  "created_date": "2026-12-23 09:55:45",
   "list": [
-    {
-      "No": 15088220,
-      "Title": "[지마켓] 두메산골 냉장 닭다리살 / 2kg / 16,400원",
-      "ViewCount": 752,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-22T09:34:00",
-      "GetUrl": "https://appgate.gmarket.com/?app=gmkt&link=https%3A%2F%2Fm.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktapp.home.today_shortcut0.dthumbnail0&store=false\r\nhttps://appgate.gmarket.com/?app=gmkt&#38;link=https%3A%2F%2Fm.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktapp.home.today_shortcut0.dthumbnail0&#38;store=false",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T09:42:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088220?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088168,
       "Title": "[쿠팡] 포켓몬카드 배틀파트너스 / 3만 / 유배3500원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jHIweFV48G",
       "SentDate": "2026-12-23T09:55:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090162?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15090160,
+      "Title": "[쿠팡] 잔망루피 피규어 랜덤발송 캔디 / 9g / 2개 / 5,000원",
+      "ViewCount": 1726,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-23T07:12:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jHIwANIg69",
+      "SentDate": "2026-12-23T09:55:44",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090160?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
