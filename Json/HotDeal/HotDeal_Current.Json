@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 15:33:29",
+  "created_date": "2026-12-23 15:53:30",
   "list": [
-    {
-      "No": 15088959,
-      "Title": "쿠팡)빼빼로 오리지널 185g 3개 7.680",
-      "ViewCount": 705,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-22T14:27:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jGnquSUCD6",
-      "SentDate": "2026-12-22T15:22:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088959?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15089040,
       "Title": "[쿠팡] 누네띠네 / 12g / 120개 / 14,780원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T15:33:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090984?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15091201,
+      "Title": "[쿠팡] 빼빼로 화이트쿠키 / 40개 / 19,600원",
+      "ViewCount": 788,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-23T15:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jH6F7HHMTA",
+      "SentDate": "2026-12-23T15:53:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091201?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
