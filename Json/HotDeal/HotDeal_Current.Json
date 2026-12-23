@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-23 10:03:35",
+  "created_date": "2026-12-23 10:03:40",
   "list": [
-    {
-      "No": 15088470,
-      "Title": "[기타] 오라덴스 개별포장 일회용 치실 Y형 / 100개입, 1개 / 2천원 / 체감가1천원",
-      "ViewCount": 551,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-22T11:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FOR6V4pF\r\nhttps://shopping.naver.com/bridge/s/FOR6V4pF",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-22T11:42:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15088470?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15088585,
       "Title": "[쿠팡] 스타벅스 파이크 플레이스 로스트 by 네스프레소 캡슐커피 / 50개 / 23350원 / 특정카드",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-23T10:03:35",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090442?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15090415,
+      "Title": "카카오톡딜) 대상웰라이프 먹기 편한 루테인플러스 2박스 2900원",
+      "ViewCount": 734,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-23T09:50:00",
+      "GetUrl": "https://store.kakao.com/dswellife/products/829853382?ref=ORDER_COMPLETE_SHARE_URL&ad=onedayprice",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-23T10:03:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090415?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
