@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 18:37:17",
+  "created_date": "2026-12-24 18:57:18",
   "list": [
-    {
-      "No": 15091061,
-      "Title": "[쿠팡] 라네즈 주스팝박스 립틴트+키링세트 / 6900원",
-      "ViewCount": 817,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-23T14:26:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jH2nMrQ4Cy",
-      "SentDate": "2026-12-23T14:43:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091061?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091054,
       "Title": "[쿠팡] 모리나가 소금카라멜 시오카라멜 / 83g X 3개 / 5,100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T18:37:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093680?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093702,
+      "Title": "[기타] 콕콕가든 PDRN 카멜리아 히알 모이스처 앰플 세럼 + 크림 파우치 세트 /  / 천원 / 무배",
+      "ViewCount": 642,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-24T18:40:00",
+      "GetUrl": "https://m.smartstore.naver.com/kokkokgarden/products/13951273609",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T18:57:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093702?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
