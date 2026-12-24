@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 12:07:16",
+  "created_date": "2026-12-24 12:17:19",
   "list": [
-    {
-      "No": 15090598,
-      "Title": "[기타] 유동 번데기 / 280g, 6개 / 6810원 / 사은품 네멤 무배",
-      "ViewCount": 769,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-23T11:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/x52EoaDW\r\nhttps://shopping.naver.com/bridge/s/x52EoaDW",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T11:33:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090598?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090636,
       "Title": "[웅진식품] 더 빅토리아 탄산수 / 500mL / 40개 / 13870원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T12:07:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092921?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092909,
+      "Title": "[네이버] 아쿠아플라넷 입장권 / (~1/31) /",
+      "ViewCount": 595,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-24T11:49:00",
+      "GetUrl": "https://naver.me/GDc5XdDe",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T12:17:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092909?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
