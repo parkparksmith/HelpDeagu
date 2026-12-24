@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 11:17:18",
+  "created_date": "2026-12-24 11:17:20",
   "list": [
-    {
-      "No": 15090456,
-      "Title": "[기타] 온살 모공세럼 / 990원 / 선착",
-      "ViewCount": 1712,
-      "LikeCount": 35,
-      "WroteDate": "2026-12-23T10:05:00",
-      "GetUrl": "https://naver.me/IDkLUHy5",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T10:13:38",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090456?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090502,
       "Title": "[기타] cj더마켓 적립금 룰렛",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T11:17:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092750?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092734,
+      "Title": "[쿠팡] 고로고로 마루용 플로어클린 조인트트레이 본품 +리필1개 / 13.500원",
+      "ViewCount": 705,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-24T10:45:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8799407850&itemId=25620319875&vendorItemId=88685944498&traceid=V0-153-23d6eab1ad7904fe&requestid=20261224104738205050621933&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-24T11:17:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092734?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
