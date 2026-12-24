@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 22:37:17",
+  "created_date": "2026-12-24 22:37:22",
   "list": [
-    {
-      "No": 15091225,
-      "Title": "[지마켓] 하리보 골드베어 사우어 / 870g / 10620원 / (27년3월까지)",
-      "ViewCount": 710,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-23T15:35:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4941009777",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941009777",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T17:03:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091225?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091403,
       "Title": "[쿠팡] 구운감자 블랙 트러플 / 24g / 4개 / 5100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T22:37:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093985?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093998,
+      "Title": "[기타] 정관장 에브리타임 샷 스트롱 / 20ml / 3병 / 5,500원",
+      "ViewCount": 641,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T22:29:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FsotASF2\r\nhttps://shopping.naver.com/bridge/s/FsotASF2",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T22:37:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093998?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
