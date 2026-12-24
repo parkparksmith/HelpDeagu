@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 10:07:20",
+  "created_date": "2026-12-24 10:37:19",
   "list": [
-    {
-      "No": 15090442,
-      "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요",
-      "ViewCount": 717,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-23T10:00:00",
-      "GetUrl": "https://naver.me/xLN80Dnv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T10:03:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090442?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090415,
       "Title": "카카오톡딜) 대상웰라이프 먹기 편한 루테인플러스 2박스 2900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T10:07:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092597?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092659,
+      "Title": "[기타] 성수310 폭신 피자설기 / 80g / 1700원 / 50%할인 (오늘픽업)",
+      "ViewCount": 796,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-24T10:14:00",
+      "GetUrl": "https://play.google.com/store/apps/details?id=kr.co.emart24.everse",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T10:37:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092659?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
