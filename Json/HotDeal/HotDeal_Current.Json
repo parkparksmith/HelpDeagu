@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 12:17:19",
+  "created_date": "2026-12-24 12:27:17",
   "list": [
-    {
-      "No": 15090636,
-      "Title": "[웅진식품] 더 빅토리아 탄산수 / 500mL / 40개 / 13870원 / 무배",
-      "ViewCount": 659,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-23T11:15:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://app.shopping.naver.com/bridge/s/Gjy7fBrL\r\nhttps://shopping.naver.com/bridge/s/Gjy7fBrL\r\nhttps://app.shopping.naver.com/bridge/s/FQuJXlQx\r\nhttps://shopping.naver.com/bridge/s/FQuJXlQx",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T11:43:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090636?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090592,
       "Title": "[쿠팡] 자가리코 사라다맛 12개 한박스 쟈가리코 사라다맛 가루비 카루비 / 57g, 12개 / 15670원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T12:17:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092909?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092969,
+      "Title": "[쿠팡] 오리온 치킨팝 닭강정맛 / 65g / 20개 / 11,800원",
+      "ViewCount": 580,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T12:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJxyvgNvpc",
+      "SentDate": "2026-12-24T12:27:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092969?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
