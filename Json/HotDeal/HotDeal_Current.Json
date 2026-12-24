@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 09:57:24",
+  "created_date": "2026-12-24 10:07:18",
   "list": [
-    {
-      "No": 15090056,
-      "Title": "[기타] 9아바 3종 패키지 / 9개 / 4,900원 / 무배",
-      "ViewCount": 2275,
-      "LikeCount": 38,
-      "WroteDate": "2026-12-23T00:39:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GzdAmYGn\r\nhttps://shopping.naver.com/bridge/s/GzdAmYGn",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T09:56:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090056?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15090402,
       "Title": "[지마켓] 라즈키즈 플러스 1년권 영어도서관 / 30,970원 / (삼성, 롯데, 농협 등 일부 카드 한정)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T09:57:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092605?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092613,
+      "Title": "[11번가] 파리바게뜨 윈터 메리베리 롤케익 / 12670원 / 무배 (10분러시)",
+      "ViewCount": 929,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-24T09:56:00",
+      "GetUrl": "http://www.11st.co.kr/products/9785437744/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785437744%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T10:07:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092613?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
