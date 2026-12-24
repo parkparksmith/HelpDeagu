@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 16:27:17",
+  "created_date": "2026-12-24 16:37:16",
   "list": [
-    {
-      "No": 15090715,
-      "Title": "[쿠팡] 첫맛 만능 비빔 무침 양념 / 1.1kg, 1개 / 5,750원",
-      "ViewCount": 590,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T11:45:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6456445363&itemId=14035029714&vendorItemId=92672193422&traceid=V0-153-2539a14074c375ce&requestid=20261223115401122197934720&token=31850C%7CGM&pt=0&slot=2",
-      "SentDate": "2026-12-23T13:43:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090715?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090970,
       "Title": "[쿠팡] 삼성전자 김치플러스 스탠드형 3도어 냉장고 / 328L / 802,010원 / 하나카드",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jJK8qqHAR2",
       "SentDate": "2026-12-24T16:27:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093340?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093442,
+      "Title": "[쿠팡] 태원식품 스노윙시즈닝 TW / 1kg / 10400원",
+      "ViewCount": 826,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T16:01:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1334771757&itemId=2360324846&vendorItemId=71092614468&traceid=V0-153-49e7c52a4a171309&requestid=20261224160728674051143875&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-24T16:37:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093442?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
