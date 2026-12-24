@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 00:07:19",
+  "created_date": "2026-12-25 00:07:23",
   "list": [
-    {
-      "No": 15091384,
-      "Title": "[쿠팡] 고구마형 과자 / 1250원",
-      "ViewCount": 727,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T16:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jIc6s7DMbI",
-      "SentDate": "2026-12-23T17:13:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091384?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091501,
       "Title": "[기타] 착한낙지세트 4팩(손질낙지4팩+양 념 4팩) / 9,842원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T00:07:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094013?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094147,
+      "Title": "[네이버] 홀리데이 쿠폰 받으세요",
+      "ViewCount": 959,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-25T00:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GWWlRHA0\r\nhttps://shopping.naver.com/bridge/s/GWWlRHA0",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T00:07:23",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094147?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
