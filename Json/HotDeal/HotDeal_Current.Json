@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 10:07:18",
+  "created_date": "2026-12-24 10:07:20",
   "list": [
-    {
-      "No": 15090402,
-      "Title": "[지마켓] 라즈키즈 플러스 1년권 영어도서관 / 30,970원 / (삼성, 롯데, 농협 등 일부 카드 한정)",
-      "ViewCount": 467,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-23T09:41:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3204905440",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3204905440",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T10:03:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090402?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090442,
       "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T10:07:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092613?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092597,
+      "Title": "[톡딜] 파리바게뜨 초코쫀득츄로스 / 2개 / 3900원 / 무배 (10시 오픈)",
+      "ViewCount": 864,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-24T09:50:00",
+      "GetUrl": "https://kko.to/eGJfKzgJtu",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T10:07:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092597?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
