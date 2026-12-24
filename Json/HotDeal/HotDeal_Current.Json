@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 21:47:16",
+  "created_date": "2026-12-24 22:37:17",
   "list": [
-    {
-      "No": 15091380,
-      "Title": "[네이버] 프로넛 자일리톨 캔디+젤리 / 1090원",
-      "ViewCount": 709,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-23T16:43:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xzHU5HpV\r\nhttps://shopping.naver.com/bridge/s/xzHU5HpV\r\nhttps://app.shopping.naver.com/bridge/s/GrgWBgQW\r\nhttps://shopping.naver.com/bridge/s/GrgWBgQW",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T16:53:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091380?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091225,
       "Title": "[지마켓] 하리보 골드베어 사우어 / 870g / 10620원 / (27년3월까지)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T21:47:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093864?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093985,
+      "Title": "[기타] 피지오겔 콜라겐 체험딜 / 2500원",
+      "ViewCount": 1061,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T22:18:00",
+      "GetUrl": "https://m.physiogel.co.kr/product/detail.html?product_no=3053",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T22:37:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093985?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
