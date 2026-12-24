@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 18:17:18",
+  "created_date": "2026-12-24 18:17:22",
   "list": [
-    {
-      "No": 15090947,
-      "Title": "[쿠팡] 고래밥 초코송이 미니믹스 / 20팩 / 8770원 / 40팩 15870원",
-      "ViewCount": 668,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-23T13:33:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1421686681&itemId=2460282952&vendorItemId=70453801357&traceid=V0-153-c0060fcdf0be33e1&requestid=20261223134344669015776692&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-23T14:33:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090947?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090920,
       "Title": "[기타] 썬키스트 키즈 트리플 구미 이뮨하이(HI) / 60개 1+1+1 / 9900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8244033639&itemId=28837014677&vendorItemId=92531341779&traceid=V0-153-af6022948124e8b7&requestid=20261224180735460237049014&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-24T18:17:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093631?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093656,
+      "Title": "[기타] 네이버이마트몰 50프로쿠폰 3장 받으세요",
+      "ViewCount": 472,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-24T18:13:00",
+      "GetUrl": "https://m.shopping.naver.com/market/emart/event/20050332?branchDeliveryType=TODAY_DELIVERY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T18:17:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093656?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
