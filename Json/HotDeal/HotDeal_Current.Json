@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 15:27:20",
+  "created_date": "2026-12-24 15:37:17",
   "list": [
-    {
-      "No": 15090545,
-      "Title": "[쿠팡] 존쿡델리미트 사각 잠봉 / 400g / 2개 / 12,830원 / (농카)",
-      "ViewCount": 870,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-23T10:40:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jHLW0SeCTk",
-      "SentDate": "2026-12-23T12:43:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090545?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15090873,
       "Title": "[11번가] 베베드피노/아이스비스킷 / 15760원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jJIgTWzhOC",
       "SentDate": "2026-12-24T15:27:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093225?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093346,
+      "Title": "[쿠팡] 말랑카우 밀크 츄잉캔디 / 79g 6개 / 8,800원",
+      "ViewCount": 939,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-24T15:15:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJKqmPozmu",
+      "SentDate": "2026-12-24T15:37:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093346?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
