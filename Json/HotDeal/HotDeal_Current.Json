@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 00:17:18",
+  "created_date": "2026-12-25 00:17:23",
   "list": [
-    {
-      "No": 15091481,
-      "Title": "[기타] 화명동쌀떡 가래떡 부산떡볶이 쌀떡볶이 밀키트 / 3팩 / 18,800원",
-      "ViewCount": 678,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T17:28:00",
-      "GetUrl": "https://smartstore.naver.com/ssaltteok/products/9243811110",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T17:53:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091481?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091552,
       "Title": "[쿠팡] 델라이프 에어 전신 바디드라이어 / 23,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T00:17:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094159?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094161,
+      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
+      "ViewCount": 1295,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-25T00:08:00",
+      "GetUrl": "https://get.toss.im/_m/DLGGUBAu\r\nhttps://toss.im/_m/DLGGUBAu",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T00:17:23",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094161?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
