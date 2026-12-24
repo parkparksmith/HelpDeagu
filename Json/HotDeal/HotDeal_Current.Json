@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 10:37:19",
+  "created_date": "2026-12-24 10:37:21",
   "list": [
-    {
-      "No": 15090415,
-      "Title": "카카오톡딜) 대상웰라이프 먹기 편한 루테인플러스 2박스 2900원",
-      "ViewCount": 734,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-23T09:50:00",
-      "GetUrl": "https://store.kakao.com/dswellife/products/829853382?ref=ORDER_COMPLETE_SHARE_URL&ad=onedayprice",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T10:03:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090415?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090196,
       "Title": "[쿠팡] 모던하우스 크리스마스 클래식 볼 24p 세트 / 2,060원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T10:37:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092659?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15092633,
+      "Title": "[네이버] 한양식품 족살파지 / 300g / 10000원 / 품절 유배(5개이상 무배)",
+      "ViewCount": 943,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-24T10:07:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5Ne24nKn\r\nhttps://shopping.naver.com/bridge/s/5Ne24nKn",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T10:37:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092633?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
