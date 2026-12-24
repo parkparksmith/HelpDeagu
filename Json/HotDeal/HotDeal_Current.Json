@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 10:47:19",
+  "created_date": "2026-12-24 11:17:18",
   "list": [
-    {
-      "No": 15090458,
-      "Title": "[기타] 씨유.삼성월렛 머니,포인트로 가공유 구매시 / 50%(+씨유큐알)",
-      "ViewCount": 396,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-23T10:06:00",
-      "GetUrl": "https://www.pocketcu.co.kr/deepLink/checkAppInstall?viewType=1&viewUrl=/event/eventView/9005261211818",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T10:13:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090458?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090456,
       "Title": "[기타] 온살 모공세럼 / 990원 / 선착",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=181699807&itemId=520561494&vendorItemId=85694345825&traceid=V0-153-81e5ee4cf0a4cd21&requestid=20261224090049706110769446&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-24T10:47:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092433?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15092750,
+      "Title": "[기타] 떠리몰 로투스 벨기에 와플(오리지널/초코) / 10개 / 5900원 / 26.12.30.",
+      "ViewCount": 450,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-24T10:52:00",
+      "GetUrl": "https://thirtymall.com/detail?id=139159681",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D139159681",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-24T11:17:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092750?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
