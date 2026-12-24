@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 13:17:19",
+  "created_date": "2026-12-24 13:57:21",
   "list": [
-    {
-      "No": 15090706,
-      "Title": "요기요) 30일 미주문고객 피자헛 19000원 할인 (포장)",
-      "ViewCount": 587,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-23T11:42:00",
-      "GetUrl": "https://ws.yogiyo.co.kr/4v0q2vu",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T11:53:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15090706?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090716,
       "Title": "[기타] 오!! 어린이 삼국지 8권 사실 분! / 9,300원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T13:17:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093040?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093120,
+      "Title": "[쿠팡] 어퓨 과즙팡 틴트 BE01 무심결에무화과 x 3.5g / 3780원 / 와우무배",
+      "ViewCount": 886,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-24T13:28:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6627270840&itemId=15093621421&vendorItemId=3945516842&traceid=V0-153-ec01db590991deeb&requestid=20261224133735047140671996&token=31850C%7CGM&pt=0&slot=2",
+      "SentDate": "2026-12-24T13:57:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093120?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
