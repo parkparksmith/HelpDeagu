@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 00:17:23",
+  "created_date": "2026-12-25 00:27:17",
   "list": [
-    {
-      "No": 15091552,
-      "Title": "[쿠팡] 델라이프 에어 전신 바디드라이어 / 23,800원",
-      "ViewCount": 809,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-23T17:58:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jIhn4KOzCu",
-      "SentDate": "2026-12-23T18:03:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091552?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091500,
       "Title": "[지마켓] 국내산 당일손질 닭정육 냉장 닭다리살 / 2kg / 16,360원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T00:17:23",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094161?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094166,
+      "Title": "[기타] 배스킨라빈스 골라먹는 미니 와츄원 / 1000원 / 무배 (10시 오픈)",
+      "ViewCount": 399,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-25T00:12:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=c19196d583c47e7b52a8029ec5a234d5&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=c19196d583c47e7b52a8029ec5a234d5&#38;share=Y",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T00:27:17",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094166?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
