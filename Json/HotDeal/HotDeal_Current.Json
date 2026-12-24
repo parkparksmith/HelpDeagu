@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 00:27:17",
+  "created_date": "2026-12-25 00:27:22",
   "list": [
-    {
-      "No": 15091500,
-      "Title": "[지마켓] 국내산 당일손질 닭정육 냉장 닭다리살 / 2kg / 16,360원",
-      "ViewCount": 413,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-23T17:34:00",
-      "GetUrl": "https://www.gmarket.co.kr/n/smilehome?spm=gmktpc.home.0.0.319c486aj7UuFL",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsmilehome%3Fspm%3Dgmktpc.home.0.0.319c486aj7UuFL",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T18:13:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091500?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091559,
       "Title": "[기타] 깨끗한 돌김자반 오리지널 / 40g / 10봉 / 11,900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T00:27:17",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094166?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094187,
+      "Title": "[쿠팡] 오뚜기 가뿐한끼 저당 매콤닭가슴살 카레 / 130g, 6개 / 5,700원 / 와우무배",
+      "ViewCount": 151,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-25T00:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jKnIyKheXk",
+      "SentDate": "2026-12-25T00:27:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094187?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
