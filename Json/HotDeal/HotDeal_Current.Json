@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-24 20:27:18",
+  "created_date": "2026-12-24 20:37:23",
   "list": [
-    {
-      "No": 15091152,
-      "Title": "[기타] 포미트/포치즈피자 / 332g x 6판 / 17,990원",
-      "ViewCount": 584,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T15:03:00",
-      "GetUrl": "https://thirtymall.com/detail?id=139149346",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D139149346",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T16:23:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091152?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15090973,
       "Title": "[쿠팡] 벨르아망 베이비 잔망루피 리본 피규어 차량용 방향제, 플라윗 / 3개 / 18,600원 / 가격오름",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-24T20:27:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093811?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15093829,
+      "Title": "[쿠팡] 클룹 제로소다 레몬 / 250ml / 24개 / 9,900원",
+      "ViewCount": 558,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-24T20:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jJ7hABnh0e",
+      "SentDate": "2026-12-24T20:37:23",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093829?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
