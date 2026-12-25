@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 00:03:01",
+  "created_date": "2026-12-26 00:12:56",
   "list": [
-    {
-      "No": 15093572,
-      "Title": "[쿠팡] 칸초 핫딜 / 6개 / 11,280원",
-      "ViewCount": 864,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-24T17:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9355738365&itemId=29534657716&vendorItemId=84994376299&traceid=V0-153-72f187e4082ccc75&requestid=20261224171729372132087930&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-24T17:27:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093572?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093631,
       "Title": "[쿠팡] 이치란 라멘 하카타 가는 면 / 5개입 / 18970원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9856591309&itemId=29522219916&vendorItemId=92335580332&traceid=V0-153-2adcc40b95221583&requestid=20261226000303513178998441&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-26T00:03:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095632?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095637,
+      "Title": "[기타] 요기요 랜덤 포인트 / /",
+      "ViewCount": 1176,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-26T00:00:00",
+      "GetUrl": "https://ws.yogiyo.co.kr/oakme7v",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T00:12:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095637?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
