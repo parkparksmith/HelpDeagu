@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 15:12:56",
+  "created_date": "2026-12-25 16:03:01",
   "list": [
-    {
-      "No": 15092605,
-      "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요 (10시 오픈)",
-      "ViewCount": 621,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-24T09:52:00",
-      "GetUrl": "https://naver.me/xLN80Dnv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T09:57:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092605?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092613,
       "Title": "[11번가] 파리바게뜨 윈터 메리베리 롤케익 / 12670원 / 무배 (10분러시)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jLdA1lzKUe",
       "SentDate": "2026-12-25T15:12:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094766?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095037,
+      "Title": "[쿠팡] 강고집 20가지 국산 자연재료 진한맛 스틱 육수한포 / 20개입 2개 / 7,450원",
+      "ViewCount": 605,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-25T15:56:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLszTWoUiO",
+      "SentDate": "2026-12-25T16:03:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095037?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
