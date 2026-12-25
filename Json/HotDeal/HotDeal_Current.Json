@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:13:05",
+  "created_date": "2026-12-25 11:32:56",
   "list": [
-    {
-      "No": 15092317,
-      "Title": "[쿠팡] 크리넥스 3겹 데코 앤 소프트 수딩 25m 30개입 1개 / 12,500원",
-      "ViewCount": 2082,
-      "LikeCount": 26,
-      "WroteDate": "2026-12-24T06:56:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJjmoOWUA8",
-      "SentDate": "2026-12-24T08:58:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092317?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15092296,
       "Title": "[쿠팡] 스낵번들 번쩍스낵 4종 세트 170g, 3세트 / 9,110원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jK7Re9qeOW",
       "SentDate": "2026-12-25T11:13:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094564?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094649,
+      "Title": "[기타] 이마트 룰렛쿠폰",
+      "ViewCount": 743,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-25T11:15:00",
+      "GetUrl": "https://eapp.emart.com/roulette/detail/2612CPNRL122.do",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:32:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094649?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
