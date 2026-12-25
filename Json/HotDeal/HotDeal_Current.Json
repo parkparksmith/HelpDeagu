@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:04:14",
+  "created_date": "2026-12-25 11:04:19",
   "list": [
-    {
-      "No": 15092085,
-      "Title": "[쿠팡] 신라면 더 레드 / 125g, 32개 / 16540원",
-      "ViewCount": 318,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-23T23:06:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7506292867&itemId=19665673897&vendorItemId=95133170114&traceid=V0-153-e2f4308b7e911720&requestid=20261223231335103217477766&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-23T23:13:31",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092085?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092131,
       "Title": "[기타] 핀다이렉트 KT망 5G / 30GB+1Mbps / 9900원 / 통문무 평생",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T11:04:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094426?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15094425,
+      "Title": "[네이버] 주말배송 , 번쩍위크 쿠폰 받으세요",
+      "ViewCount": 2588,
+      "LikeCount": 39,
+      "WroteDate": "2026-12-25T09:01:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:04:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094425?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
