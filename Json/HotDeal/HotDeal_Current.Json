@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 17:42:57",
+  "created_date": "2026-12-25 17:42:59",
   "list": [
-    {
-      "No": 15092633,
-      "Title": "[네이버] 한양식품 족살파지 / 300g / 10000원 / 품절 유배(5개이상 무배)",
-      "ViewCount": 943,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-24T10:07:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5Ne24nKn\r\nhttps://shopping.naver.com/bridge/s/5Ne24nKn",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T10:37:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092633?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092433,
       "Title": "[쿠팡] 밀크바오밥 바디워시 화이트머스크향 / 1L 1개 / 8,340원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T17:42:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095111?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095105,
+      "Title": "[쿠팡] 쁘띠 스위트콘 / 100g / 6개 / 6,960원",
+      "ViewCount": 872,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-25T16:42:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLvstCpoKO",
+      "SentDate": "2026-12-25T17:42:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095105?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
