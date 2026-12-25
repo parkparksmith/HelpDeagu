@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:03:57",
+  "created_date": "2026-12-25 11:04:02",
   "list": [
-    {
-      "No": 15091785,
-      "Title": "[11번가] 아이 겨울옷 젤리스푼 / 4900원 / 무배(샤원피스있음)",
-      "ViewCount": 603,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T20:19:00",
-      "GetUrl": "http://www.11st.co.kr/products/1007156210/share\r\nhttps://www.11st.co.kr",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1007156210%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T21:13:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091785?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091767,
       "Title": "[쿠팡] 완전두유 검은콩 17곡 고칼슘 / 190ml / 24개 / 7900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jK7cMXq5v2",
       "SentDate": "2026-12-25T11:03:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094480?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094476,
+      "Title": "[지마켓] 해피콜 라이트 IH 궁중팬 / 28cm / 4,750원",
+      "ViewCount": 1734,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-25T09:36:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4922633021",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4922633021",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:04:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094476?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
