@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 14:22:55",
+  "created_date": "2026-12-25 14:22:57",
   "list": [
-    {
-      "No": 15092359,
-      "Title": "[쿠팡] 비비고 더 고소한 참기름김 / 54g 4개 / 14,580원",
-      "ViewCount": 662,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-24T07:37:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJjveiwDNk",
-      "SentDate": "2026-12-24T09:17:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092359?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092513,
       "Title": "[쿠팡] 네파키즈 아동용 베이직 레깅스 2종 세트 / 2,510원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jLjieXgMJo",
       "SentDate": "2026-12-25T14:22:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094883?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094708,
+      "Title": "[기타] 새콤달콤 포도 / 딸기 / 280원 / 무배",
+      "ViewCount": 461,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-25T11:50:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5B0yQUue\r\nhttps://shopping.naver.com/bridge/s/5B0yQUue\r\nhttps://app.shopping.naver.com/bridge/s/x52EtBZ4\r\nhttps://shopping.naver.com/bridge/s/x52EtBZ4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T14:22:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094708?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
