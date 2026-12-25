@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:04:06",
+  "created_date": "2026-12-25 11:04:10",
   "list": [
-    {
-      "No": 15091943,
-      "Title": "[쿠팡] 밀양한천 양갱 종합 세트 3호 + 쇼핑백 / 945g / 1개 / 14,300원",
-      "ViewCount": 728,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-23T21:54:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9192489312&itemId=1070956166&vendorItemId=74150911303&traceid=V0-153-19b17eced48442dd&requestid=20261223220340725284160493&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-23T22:43:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091943?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092077,
       "Title": "[쿠팡] 누들핏 육개장사발면맛 / 35.5g / 8개 / 5570원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T11:04:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094461?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094440,
+      "Title": "[지마켓] 시그니앙75 오션 / 70매 20팩 캡형 75g 고평량 엠보 / 15720원",
+      "ViewCount": 454,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-25T09:08:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3094789285",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3094789285",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:04:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094440?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
