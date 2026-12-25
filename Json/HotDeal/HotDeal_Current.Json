@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 13:52:57",
+  "created_date": "2026-12-25 13:52:59",
   "list": [
-    {
-      "No": 15092456,
-      "Title": "[쿠팡] 롯데웰푸드 씨리얼 초코 / 42g 6개 / 4,780원",
-      "ViewCount": 1029,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-24T08:51:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJjYxnZoVo",
-      "SentDate": "2026-12-24T09:07:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092456?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092480,
       "Title": "[네이버] 번쩍위크 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jLizRqjPdk",
       "SentDate": "2026-12-25T13:52:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094864?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094764,
+      "Title": "[쿠팡] 프레시지 중식대가 여경래 왕만두 / 420g, 4개 / 10,800원",
+      "ViewCount": 741,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-25T12:28:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLdA1TgRIy",
+      "SentDate": "2026-12-25T13:52:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094764?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
