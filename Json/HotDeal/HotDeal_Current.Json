@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 14:22:57",
+  "created_date": "2026-12-25 14:52:55",
   "list": [
-    {
-      "No": 15092513,
-      "Title": "[쿠팡] 네파키즈 아동용 베이직 레깅스 2종 세트 / 2,510원",
-      "ViewCount": 1420,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-24T09:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJlo2Qrc0i",
-      "SentDate": "2026-12-24T09:27:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092513?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092533,
       "Title": "[쿠팡] 롯데웰푸드 빈츠 / 204g / 1개 / 3290원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T14:22:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094708?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094927,
+      "Title": "[쿠팡] 모던하우스 포르타 정리함 / 민트는 2개 / 9000원 / 5000원",
+      "ViewCount": 1036,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-25T14:35:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1629823500&itemId=20920299974&vendorItemId=4145321114&traceid=V0-153-292c4632b7d25ba1&requestid=20261225144303201001952480&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-25T14:52:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094927?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
