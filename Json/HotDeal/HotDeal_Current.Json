@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 20:52:56",
+  "created_date": "2026-12-25 21:02:56",
   "list": [
-    {
-      "No": 15093178,
-      "Title": "이마트) 지네전구 200구 3021원 400구 4731원",
-      "ViewCount": 492,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-24T14:03:00",
-      "GetUrl": "http://ssg.li/4HhY3gVBhz\r\nhttp://ssg.li/eL3Orak4Fo",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T14:27:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093178?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093157,
       "Title": "[기타] 투쿨포스쿨 에어핏 쿠션 / 7,900",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T20:52:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095360?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095354,
+      "Title": "[쿠팡] 일본 calbee 가루비 쟈가리코 과자 치즈 / 55g / 12개 / 14,030원",
+      "ViewCount": 783,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-25T20:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLJJKLEWzt",
+      "SentDate": "2026-12-25T21:02:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095354?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
