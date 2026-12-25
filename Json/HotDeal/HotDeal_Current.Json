@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:05:24",
+  "created_date": "2026-12-25 11:05:34",
   "list": [
-    {
-      "No": 15092351,
-      "Title": "[쿠팡] 꿀이구마 고소한 보리건빵 / 50g 30개 / 7,350원",
-      "ViewCount": 592,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-24T07:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJjjk3ZRim",
-      "SentDate": "2026-12-24T08:58:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092351?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092345,
       "Title": "[쿠팡] 마가렛트 롯데제과 오리지널 / 352g 1개 / 3,450원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jK7jfFgaPY",
       "SentDate": "2026-12-25T11:05:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094330?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15094236,
+      "Title": "[기타] 핀다이렉트 SKT 100G+5Mbps 4개월 / 990원",
+      "ViewCount": 1350,
+      "LikeCount": 61,
+      "WroteDate": "2026-12-25T01:13:00",
+      "GetUrl": "https://www.pindirectshop.com/deal-view/event/290026b8-3541-42c5-a9ea-95caa40a14ed\r\nhttps://www.pindirectshop.com",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:05:34",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094236?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
