@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 18:02:57",
+  "created_date": "2026-12-25 18:13:02",
   "list": [
-    {
-      "No": 15092750,
-      "Title": "[기타] 떠리몰 로투스 벨기에 와플(오리지널/초코) / 10개 / 5900원 / 26.12.30.",
-      "ViewCount": 450,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-24T10:52:00",
-      "GetUrl": "https://thirtymall.com/detail?id=139159681",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D139159681",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T11:17:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092750?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092734,
       "Title": "[쿠팡] 고로고로 마루용 플로어클린 조인트트레이 본품 +리필1개 / 13.500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jLuJYCiVfo",
       "SentDate": "2026-12-25T18:02:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095087?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095226,
+      "Title": "[쿠팡] 마루짱 완탕 간장 맛 라면 / 32g / 12개, 12개 / 11,130원",
+      "ViewCount": 133,
+      "LikeCount": 1,
+      "WroteDate": "2026-12-25T18:09:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLBRUo1V36",
+      "SentDate": "2026-12-25T18:13:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095226?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
