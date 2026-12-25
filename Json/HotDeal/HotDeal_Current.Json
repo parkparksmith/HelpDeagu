@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:03:27",
+  "created_date": "2026-12-25 11:03:32",
   "list": [
-    {
-      "No": 15091777,
-      "Title": "[쿠팡] 햇반 백미밥 / 210g / 30개 / 24,750원",
-      "ViewCount": 1,
-      "LikeCount": 0,
-      "WroteDate": "2026-12-23T20:13:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jIqF1iadwa",
-      "SentDate": "2026-12-23T20:13:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091777?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091761,
       "Title": "[쿠팡] Kitat F1 초콜릿 3p / 3bg / 3개 / 6120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T11:03:27",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094534?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094512,
+      "Title": "[쿠팡] 카누 다크 로스트 아메리카노 / 60개 / 11400원",
+      "ViewCount": 1007,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-25T09:53:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jK7aWGteTI",
+      "SentDate": "2026-12-25T11:03:31",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094512?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
