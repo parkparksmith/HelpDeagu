@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 13:32:54",
+  "created_date": "2026-12-25 13:42:56",
   "list": [
-    {
-      "No": 15092251,
-      "Title": "쿠팡) 게토레이 300ml 24개 8.940원",
-      "ViewCount": 1688,
-      "LikeCount": 22,
-      "WroteDate": "2026-12-24T01:16:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJjqcLkPHE",
-      "SentDate": "2026-12-24T08:59:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092251?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15092449,
       "Title": "[쿠팡] bay-b 아동용 방한팬츠 / 18,670원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T13:32:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094792?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094765,
+      "Title": "[네이버] 북앤라이프 도서문화상품권 / 5만원권 / 46250원",
+      "ViewCount": 350,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-25T12:28:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5RA16Dq4\r\nhttps://shopping.naver.com/bridge/s/5RA16Dq4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T13:42:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094765?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
