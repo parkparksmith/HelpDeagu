@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:03:41",
+  "created_date": "2026-12-25 11:03:46",
   "list": [
-    {
-      "No": 15091810,
-      "Title": "[기타] 서울우유 트리플 슈레드 치즈 / 1kg / 7,495원",
-      "ViewCount": 1070,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-23T20:36:00",
-      "GetUrl": "https://lottemartzetta.com/products/\r\nhttps://lottemartzetta.com/products/서울우유-트리플-슈레드-치즈--1KG/OS8801115615392",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T20:53:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091810?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15091829,
       "Title": "쿠팡)포토 키링 카드지갑 3650원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T11:03:41",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094507?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15094504,
+      "Title": "[톡딜] 이디야커피 아메리카노 ICED (L) / 1900원 / 무배 (10시 오픈)",
+      "ViewCount": 801,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-25T09:51:00",
+      "GetUrl": "https://kko.to/LQDrFXnTOu",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-25T11:03:46",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094504?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
