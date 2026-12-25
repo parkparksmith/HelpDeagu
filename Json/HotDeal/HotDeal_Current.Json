@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 20:22:55",
+  "created_date": "2026-12-25 20:32:55",
   "list": [
-    {
-      "No": 15093040,
-      "Title": "[기타] 유동골뱅이 유동 뚝배기 번데기탕 구수한맛 / 280g, 6개 / 6810원 / 무배",
-      "ViewCount": 372,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-24T12:51:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5LQ2rY9w\r\nhttps://shopping.naver.com/bridge/s/5LQ2rY9w",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T13:17:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093040?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093120,
       "Title": "[쿠팡] 어퓨 과즙팡 틴트 BE01 무심결에무화과 x 3.5g / 3780원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jLJJLqxbiK",
       "SentDate": "2026-12-25T20:22:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095342?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095297,
+      "Title": "[쿠팡] 가루비 카타아게 포테이토 간사이 국물간장 맛 / 63g / 12개 / 15,540원",
+      "ViewCount": 666,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-25T19:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jLGTWkbFlc",
+      "SentDate": "2026-12-25T20:32:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095297?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
