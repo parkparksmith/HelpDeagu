@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:03:09",
+  "created_date": "2026-12-25 11:03:13",
   "list": [
-    {
-      "No": 15091182,
-      "Title": "[기타] 스벅 돌체구스토 네오 아아 / 12입 / 5,450원 / 품절",
-      "ViewCount": 937,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-23T15:15:00",
-      "GetUrl": "http://ssg.li/PnsqdqEMrr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-23T19:23:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15091182?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15091718,
       "Title": "[기타] 격주배송 초등잡지, 과학동아 / 1년 / 월 16800원 / 34%체감가",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-25T11:03:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094150?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
+    },
+    {
+      "No": 15094570,
+      "Title": "[쿠팡] 리유저블백 / 2p / 4750원",
+      "ViewCount": 1730,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-25T10:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jK69xJZ3DM",
+      "SentDate": "2026-12-25T11:03:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094570?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
