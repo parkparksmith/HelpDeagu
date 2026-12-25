@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-25 11:05:16",
+  "created_date": "2026-12-25 11:05:20",
   "list": [
-    {
-      "No": 15092370,
-      "Title": "[신세계백화점앱] F&B 5천원 할인쿠폰(내일까지 사용가능)",
-      "ViewCount": 925,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-24T07:48:00",
-      "GetUrl": "https://deptapp.shinsegae.com/5kjjo43",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T08:57:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15092370?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15092361,
       "Title": "[쿠팡] 발을씻자 풋샴푸 자몽민트향 리필 / 500ml 3개 / 13,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jK7iBgxI4G",
       "SentDate": "2026-12-25T11:05:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094340?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15094334,
+      "Title": "[쿠팡] 유니레버 식기세척기용 세제 50개입 2개 / 11,620원(농카)",
+      "ViewCount": 742,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-25T07:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jK7iVaQdNY",
+      "SentDate": "2026-12-25T11:05:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094334?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
