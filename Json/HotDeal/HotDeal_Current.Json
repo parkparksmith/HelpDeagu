@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 14:12:57",
+  "created_date": "2026-12-26 14:22:58",
   "list": [
-    {
-      "No": 15094425,
-      "Title": "[네이버] 주말배송 , 번쩍위크 쿠폰 받으세요",
-      "ViewCount": 2588,
-      "LikeCount": 39,
-      "WroteDate": "2026-12-25T09:01:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T11:04:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094425?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15094419,
       "Title": "롯데온) 만석닭강정 뼈 18000원 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMXtYQW4qG",
       "SentDate": "2026-12-26T14:12:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096257?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096289,
+      "Title": "[쿠팡] 시오콘부 쿠라콘 / 130g / 3개 / 18,540원",
+      "ViewCount": 640,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-26T14:07:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMZDySmNfo",
+      "SentDate": "2026-12-26T14:22:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096289?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
