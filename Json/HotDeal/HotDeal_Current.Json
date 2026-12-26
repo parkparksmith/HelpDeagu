@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:03:21",
+  "created_date": "2026-12-26 10:03:25",
   "list": [
-    {
-      "No": 15093726,
-      "Title": "[쿠팡] 해태 자유시간 쿠키앤크림 미니 / 272g 1개 / 4,980원",
-      "ViewCount": 828,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-24T19:05:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJ0RiEhib6",
-      "SentDate": "2026-12-24T19:17:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093726?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093719,
       "Title": "쿠팡)스파오키즈 파스텔푸퍼 하이브리드 농카38385원 없을땐 40410원 아이보리 /실버는 120 사이즈만있어요(실버가격오름)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:03:20",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095891?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095874,
+      "Title": "[이마트 수지점+강릉점] 퓨리얼 직수형 정수기 / 29000원",
+      "ViewCount": 693,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T09:31:00",
+      "GetUrl": "https://m.brand.naver.com/pureal/products/12733092327\r\nhttps://emart.kr/18jWD",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:03:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095874?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
