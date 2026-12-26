@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 18:52:58",
+  "created_date": "2026-12-26 19:42:58",
   "list": [
-    {
-      "No": 15094345,
-      "Title": "[쿠팡] 국내제조 실리콘 도마, 바이올렛, 대(420×300) / 1개 / 10650원",
-      "ViewCount": 1416,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-25T07:36:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jK7hBJnSWi",
-      "SentDate": "2026-12-25T11:05:02",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094345?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15094343,
       "Title": "[쿠팡] 베네통키즈 아동용 플리스 배색 보온 트루퍼캡 QCCPP1461 / 15250원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7009514684&itemId=23343998452&vendorItemId=91306844899&traceid=V0-153-55b296e6c2da3daf&requestid=20261226183309746069994143&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-26T18:52:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096591?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096635,
+      "Title": "[톡딜] 체험팩.함소아 쿵푸팬더 프로틴 / 3팩 / 3,000원",
+      "ViewCount": 845,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-26T19:04:00",
+      "GetUrl": "https://store.kakao.com/hamsoa/products/572589588",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T19:42:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096635?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
