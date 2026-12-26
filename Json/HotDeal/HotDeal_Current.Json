@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:03:16",
+  "created_date": "2026-12-26 10:03:21",
   "list": [
-    {
-      "No": 15093685,
-      "Title": "[쿠팡] 아웃도어프로덕츠 중목 양말 5종 세트 / 4,400원",
-      "ViewCount": 808,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-24T18:28:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jJYIxgkTtc",
-      "SentDate": "2026-12-24T18:57:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093685?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093726,
       "Title": "[쿠팡] 해태 자유시간 쿠키앤크림 미니 / 272g 1개 / 4,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:03:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095903?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095891,
+      "Title": "[네이버] 상생페스타 50% 쿠폰 받으세요 (10시 오픈)",
+      "ViewCount": 1748,
+      "LikeCount": 40,
+      "WroteDate": "2026-12-26T09:42:00",
+      "GetUrl": "https://naver.me/xLN80Dnv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:03:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095891?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
