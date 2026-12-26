@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 11:12:58",
+  "created_date": "2026-12-26 11:22:58",
   "list": [
-    {
-      "No": 15094570,
-      "Title": "[쿠팡] 리유저블백 / 2p / 4750원",
-      "ViewCount": 1730,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-25T10:25:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jK69xJZ3DM",
-      "SentDate": "2026-12-25T11:03:12",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094570?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094560,
       "Title": "[쿠팡] 확장형 대용량 레더 파우치 / 2300원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMJXrMU3RQ",
       "SentDate": "2026-12-26T11:12:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095966?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096043,
+      "Title": "[지마켓] 고평량 시그니앙 블랙라벨 20팩 캡형 엠보 70매 아기물티슈 / 82g / 20,900",
+      "ViewCount": 599,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-26T11:06:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=3717877195",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D3717877195",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T11:22:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096043?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
