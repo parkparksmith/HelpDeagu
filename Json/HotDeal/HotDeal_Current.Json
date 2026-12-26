@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 16:23:02",
+  "created_date": "2026-12-26 18:52:58",
   "list": [
-    {
-      "No": 15094352,
-      "Title": "[쿠팡] 베이스알파에센셜 화장품 파우치 / 3940원",
-      "ViewCount": 1547,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-25T07:46:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7476144070&itemId=19518108038&vendorItemId=86626802346&traceid=V0-153-1281d5e3978582e5&requestid=20261225110458293197321977&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-25T11:04:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094352?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15094345,
       "Title": "[쿠팡] 국내제조 실리콘 도마, 바이올렛, 대(420×300) / 1개 / 10650원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T16:23:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096448?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096591,
+      "Title": "[쿠팡] 일본 롯데 파이노미 초콜릿파이 / 73g / 10개 / 14930원 / 핫딜",
+      "ViewCount": 868,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T18:30:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7009514684&itemId=23343998452&vendorItemId=91306844899&traceid=V0-153-55b296e6c2da3daf&requestid=20261226183309746069994143&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-26T18:52:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096591?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
