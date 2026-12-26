@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:04:16",
+  "created_date": "2026-12-26 10:04:31",
   "list": [
-    {
-      "No": 15094147,
-      "Title": "[네이버] 홀리데이 쿠폰 받으세요",
-      "ViewCount": 959,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-25T00:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GWWlRHA0\r\nhttps://shopping.naver.com/bridge/s/GWWlRHA0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T00:07:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094147?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094159,
       "Title": "[네이버] 지금배달 이마트몰,트레이더스 50프로 쿠폰 / 3장씩",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMHQotu8js",
       "SentDate": "2026-12-26T10:04:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095775?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15095734,
+      "Title": "[쿠팡] 직구 일본 스토어 이치란 10개입 / 32,880원, 피노31,170원 ~ 외",
+      "ViewCount": 4172,
+      "LikeCount": 24,
+      "WroteDate": "2026-12-26T02:27:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMHRtUGP8u",
+      "SentDate": "2026-12-26T10:04:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095734?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
