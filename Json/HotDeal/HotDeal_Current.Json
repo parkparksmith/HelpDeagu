@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:04:02",
+  "created_date": "2026-12-26 10:04:07",
   "list": [
-    {
-      "No": 15093985,
-      "Title": "[기타] 피지오겔 콜라겐 체험딜 / 2500원",
-      "ViewCount": 1061,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-24T22:18:00",
-      "GetUrl": "https://m.physiogel.co.kr/product/detail.html?product_no=3053",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T22:37:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093985?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093998,
       "Title": "[기타] 정관장 에브리타임 샷 스트롱 / 20ml / 3병 / 5,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMHPmaPih2",
       "SentDate": "2026-12-26T10:04:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095817?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15095800,
+      "Title": "[쿠팡] 조지루시 코끼리 보온 도시락 SL-XE20-AD 일본 발매 / 26,140원",
+      "ViewCount": 3740,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-26T08:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMHPIzL6aW",
+      "SentDate": "2026-12-26T10:04:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095800?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
