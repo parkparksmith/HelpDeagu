@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:03:43",
+  "created_date": "2026-12-26 10:03:47",
   "list": [
-    {
-      "No": 15093811,
-      "Title": "[기타] 네이버 지금배달 트레이더스 / 3장 / 50%쿠폰",
-      "ViewCount": 657,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-24T20:12:00",
-      "GetUrl": "https://naver.me/GB3wSXXv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T20:27:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093811?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093829,
       "Title": "[쿠팡] 클룹 제로소다 레몬 / 250ml / 24개 / 9,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:03:43",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095842?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095836,
+      "Title": "[예스24] 주말쿠폰5천원까지 올인원 초등연산 4학년세트 / 15,700원(개인차있음)",
+      "ViewCount": 827,
+      "LikeCount": 35,
+      "WroteDate": "2026-12-26T08:53:00",
+      "GetUrl": "https://event.yes24.com/yesWeek\r\nhttps://event.yes24.com/278844\r\nhttps://event.yes24.com/earlyReader\r\nhttps://event.yes24.com/detail?eventNo=269634\r\nhttps://event.yes24.com/detail?eventNo=268544\r\nhttps://event.yes24.com/bookfair/2026\r\nhttps://event.yes24.com/template?eventNo=278803\r\nhttps://m.yes24.com/goods/detail/201101383",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=yes24&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fevent.yes24.com%2FyesWeek",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:03:47",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095836?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
