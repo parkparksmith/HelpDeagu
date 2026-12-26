@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 19:53:08",
+  "created_date": "2026-12-26 20:02:59",
   "list": [
-    {
-      "No": 15094334,
-      "Title": "[쿠팡] 유니레버 식기세척기용 세제 50개입 2개 / 11,620원(농카)",
-      "ViewCount": 742,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-25T07:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jK7iVaQdNY",
-      "SentDate": "2026-12-25T11:05:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094334?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15094330,
       "Title": "[쿠팡] 첫맛 만능 비빔 무침 양념, 1.1kg, 1개 / 3,220원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T19:53:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096682?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096677,
+      "Title": "[기타] 더바른한끼 호떡쌀군만두 / 960g+960g / 8,340원 / 가격오름",
+      "ViewCount": 662,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-26T19:39:00",
+      "GetUrl": "https://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1071767&pavlnDivCd=02&goodsDispTypeCd=&goodsDispTypeDtlCd=&ctgryCd=104206000&searchTermCd=%EA%B5%B0%EB%A7%8C%EB%91%90\r\nhttps://mall.epost.go.kr/mo/goods/goodsDetailView.do?goodsCd=EA1071767&#38;pavlnDivCd=02&#38;goodsDispTypeCd=&#38;goodsDispTypeDtlCd=&#38;ctgryCd=104206000&#38;searchTermCd=%EA%B5%B0%EB%A7%8C%EB%91%90",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T20:02:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096677?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
