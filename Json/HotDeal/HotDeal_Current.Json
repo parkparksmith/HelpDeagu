@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:52:57",
+  "created_date": "2026-12-26 11:03:00",
   "list": [
-    {
-      "No": 15094151,
-      "Title": "[기타] 제품교환권 1만원권 / 7500원",
-      "ViewCount": 496,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-25T00:04:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5xgvmHSK\r\nhttps://shopping.naver.com/bridge/s/5xgvmHSK",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T11:03:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094151?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15094150,
       "Title": "[기타] 홀리데이 스트로베리 퀸 / 38000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMJXq65qzA",
       "SentDate": "2026-12-26T10:52:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095969?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096010,
+      "Title": "[쿠팡] 해태제과 에이스 크래커 / 2개 / 5,340원",
+      "ViewCount": 718,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-26T10:50:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMLl3iyhxY",
+      "SentDate": "2026-12-26T11:02:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096010?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
