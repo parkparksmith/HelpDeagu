@@ -1,30 +1,6 @@
 {
-  "created_date": "2026-12-26 10:12:59",
+  "created_date": "2026-12-26 10:13:00",
   "list": [
-    {
-      "No": 15094166,
-      "Title": "[기타] 배스킨라빈스 골라먹는 미니 와츄원 / 1000원 / 무배 (10시 오픈)",
-      "ViewCount": 399,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-25T00:12:00",
-      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=c19196d583c47e7b52a8029ec5a234d5&share=Y\r\nhttps://napi.happypointcard.com/page/event/event-view.spc?eventseq=c19196d583c47e7b52a8029ec5a234d5&#38;share=Y",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T00:27:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094166?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
-    {
-      "No": 15094187,
-      "Title": "[쿠팡] 오뚜기 가뿐한끼 저당 매콤닭가슴살 카레 / 130g, 6개 / 5,700원 / 와우무배",
-      "ViewCount": 151,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-25T00:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jKnIyKheXk",
-      "SentDate": "2026-12-25T00:27:21",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094187?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094158,
       "Title": "[기타] 윈터 메리베리 롤케익 / 16900원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:12:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095921?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095887,
+      "Title": "오름/쿠팡)녹차원 향기담은 허브차 8종 9,570원",
+      "ViewCount": 794,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-26T09:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMHYjsfCKa",
+      "SentDate": "2026-12-26T10:12:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095887?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095824,
+      "Title": "[알리] 잡곡 6봉 / 8720원",
+      "ViewCount": 450,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-26T08:45:00",
+      "GetUrl": "https://a.aliexpress.com/_c3oNaxOK",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:12:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095824?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
