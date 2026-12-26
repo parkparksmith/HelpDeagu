@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 20:02:59",
+  "created_date": "2026-12-26 20:03:07",
   "list": [
-    {
-      "No": 15094330,
-      "Title": "[쿠팡] 첫맛 만능 비빔 무침 양념, 1.1kg, 1개 / 3,220원",
-      "ViewCount": 1477,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-25T07:14:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jK7jfFgaPY",
-      "SentDate": "2026-12-25T11:05:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094330?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15094236,
       "Title": "[기타] 핀다이렉트 SKT 100G+5Mbps 4개월 / 990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T20:02:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096677?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096704,
+      "Title": "[기타] 돈마호크 / 150g / 10개입 / 1.5kg / 19900원",
+      "ViewCount": 714,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T19:58:00",
+      "GetUrl": "https://naver.me/GgUbM0OJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T20:03:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096704?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
