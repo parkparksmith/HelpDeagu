@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:03:25",
+  "created_date": "2026-12-26 10:03:30",
   "list": [
-    {
-      "No": 15093719,
-      "Title": "쿠팡)스파오키즈 파스텔푸퍼 하이브리드 농카38385원 없을땐 40410원 아이보리 /실버는 120 사이즈만있어요(실버가격오름)",
-      "ViewCount": 915,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-24T18:58:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9239454006&itemId=27319699556&vendorItemId=96470222197&traceid=V0-153-a668e8a5b0695bcd&requestid=20261224190732785294661338&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-24T19:17:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093719?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093751,
       "Title": "[11번가] 26년 국내산 햇감자 중 / 2kg (50 - 80g) / 3320원 / 신한카드 무배 (온누리 3360원)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:03:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095874?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095863,
+      "Title": "[11번가] 10시 10분러시/메가MGC커피 (HOT)아메리카노 / 1,270원",
+      "ViewCount": 1012,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-26T09:20:00",
+      "GetUrl": "http://www.11st.co.kr/products/9785230676/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785230676%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:03:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095863?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
