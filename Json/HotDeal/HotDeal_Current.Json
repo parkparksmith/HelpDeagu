@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:04:31",
+  "created_date": "2026-12-26 10:04:41",
   "list": [
-    {
-      "No": 15094159,
-      "Title": "[네이버] 지금배달 이마트몰,트레이더스 50프로 쿠폰 / 3장씩",
-      "ViewCount": 1065,
-      "LikeCount": 23,
-      "WroteDate": "2026-12-25T00:06:00",
-      "GetUrl": "https://naver.me/GB3wSXXv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T00:17:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094159?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094161,
       "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMHRtUGP8u",
       "SentDate": "2026-12-26T10:04:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095734?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15095711,
+      "Title": "[쿠팡] 상하목장 얼려먹는 아이스크림 밀크, 85ml, 24개 카할 10,520원 / 오름",
+      "ViewCount": 1187,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T01:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMHSeqcRwq",
+      "SentDate": "2026-12-26T10:04:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095711?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
