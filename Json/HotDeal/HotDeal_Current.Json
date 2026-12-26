@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 22:02:57",
+  "created_date": "2026-12-26 22:22:57",
   "list": [
-    {
-      "No": 15094649,
-      "Title": "[기타] 이마트 룰렛쿠폰",
-      "ViewCount": 743,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-25T11:15:00",
-      "GetUrl": "https://eapp.emart.com/roulette/detail/2612CPNRL122.do",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T11:32:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094649?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094686,
       "Title": "[쿠팡] 하림 크런치킹 치킨너겟 (냉동) / 1kg / 2개 / 10,370원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T22:02:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096843?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096838,
+      "Title": "터블 소독세정티슈4개 10.440원(체감가 7천원대)",
+      "ViewCount": 457,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-26T21:45:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FLE7CEa2\r\nhttps://shopping.naver.com/bridge/s/FLE7CEa2\r\nhttps://app.shopping.naver.com/bridge/s/F2L25XWV\r\nhttps://shopping.naver.com/bridge/s/F2L25XWV",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T22:22:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096838?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
