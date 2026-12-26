@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 23:02:57",
+  "created_date": "2026-12-26 23:12:57",
   "list": [
-    {
-      "No": 15094768,
-      "Title": "[쿠팡] 프레시지 중식대가 여경래의 짬뽕 / 2인분 3개 / 18,700원",
-      "ViewCount": 775,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T12:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLdA0PHwFE",
-      "SentDate": "2026-12-25T12:42:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094768?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094617,
       "Title": "[쿠팡] 포스트 콘푸라이트 시리얼 / 1.1kg, 2개 / 9,130원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jNzmGPEfOC",
       "SentDate": "2026-12-26T23:02:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096909?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15096929,
+      "Title": "[쿠팡] 쪼꼬모찌모양 마시멜로 초코 / 3900원",
+      "ViewCount": 1285,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T22:50:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jNANrdX3KK",
+      "SentDate": "2026-12-26T23:12:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096929?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
