@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 10:03:30",
+  "created_date": "2026-12-26 10:03:43",
   "list": [
-    {
-      "No": 15093751,
-      "Title": "[11번가] 26년 국내산 햇감자 중 / 2kg (50 - 80g) / 3320원 / 신한카드 무배 (온누리 3360원)",
-      "ViewCount": 359,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-24T19:22:00",
-      "GetUrl": "http://www.11st.co.kr/products/9419739349/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9419739349%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-24T19:47:17",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15093751?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15093811,
       "Title": "[기타] 네이버 지금배달 트레이더스 / 3장 / 50%쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-26T10:03:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095863?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095842,
+      "Title": "[카카오페이] 스타벅스 블랙글레이즈드 라떼 1+1 쿠폰",
+      "ViewCount": 1639,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-26T08:57:00",
+      "GetUrl": "https://link.kakaopay.com/__/n_yJuOe",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-26T10:03:43",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095842?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
