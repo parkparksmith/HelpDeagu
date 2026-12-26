@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-26 11:03:00",
+  "created_date": "2026-12-26 11:12:58",
   "list": [
-    {
-      "No": 15094150,
-      "Title": "[기타] 홀리데이 스트로베리 퀸 / 38000원",
-      "ViewCount": 1161,
-      "LikeCount": 24,
-      "WroteDate": "2026-12-25T00:03:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FoXKfUMx\r\nhttps://shopping.naver.com/bridge/s/FoXKfUMx\r\nhttps://app.shopping.naver.com/bridge/s/IFEvt3e5\r\nhttps://shopping.naver.com/bridge/s/IFEvt3e5",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T11:03:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094150?boardtype=L&menuid=2&referrerAllArticles=false&page=5"
-    },
     {
       "No": 15094570,
       "Title": "[쿠팡] 리유저블백 / 2p / 4750원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jMLl3iyhxY",
       "SentDate": "2026-12-26T11:02:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096010?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15095966,
+      "Title": "[쿠팡] 바지 / 2개 / 9,900원",
+      "ViewCount": 739,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-26T10:31:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jMJXrMU3RQ",
+      "SentDate": "2026-12-26T11:12:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095966?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
