@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:33:50",
+  "created_date": "2026-12-27 10:33:52",
   "list": [
-    {
-      "No": 15095342,
-      "Title": "[쿠팡] 모리나가 제과 하이츄 프리미엄 거봉 / 32g×10봉 / 12,620원",
-      "ViewCount": 788,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T19:54:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLJJLqxbiK",
-      "SentDate": "2026-12-25T20:22:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095342?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095297,
       "Title": "[쿠팡] 가루비 카타아게 포테이토 간사이 국물간장 맛 / 63g / 12개 / 15,540원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:33:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097302?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097188,
+      "Title": "[쿠팡] 야마에이 이소노하나 다시마 젤리, 250g, 1개 / 10610원 / 와우무배",
+      "ViewCount": 790,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-27T08:48:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9696453490&itemId=23807142378&vendorItemId=90830982640&traceid=V0-153-6adae856b8cdbd60&requestid=20261227100621657144087639&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-27T10:33:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097188?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
