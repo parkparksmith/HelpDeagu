@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:33:52",
+  "created_date": "2026-12-27 10:43:49",
   "list": [
-    {
-      "No": 15095297,
-      "Title": "[쿠팡] 가루비 카타아게 포테이토 간사이 국물간장 맛 / 63g / 12개 / 15,540원",
-      "ViewCount": 666,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-25T19:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLGTWkbFlc",
-      "SentDate": "2026-12-25T20:32:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095297?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095360,
       "Title": "[11번가] 착 붙는 자석 가방 12종 선택구매 / 11090원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9696453490&itemId=23807142378&vendorItemId=90830982640&traceid=V0-153-6adae856b8cdbd60&requestid=20261227100621657144087639&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-27T10:33:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097188?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097319,
+      "Title": "[기타] 카카오페이 결제시 영화 8천원, 팝콘 CGV콤보 6천원, 싱글세트 4천원 할인!",
+      "ViewCount": 344,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-27T10:29:00",
+      "GetUrl": "https://cgv.co.kr/mShrtU/3Gsx6TD1n4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T10:43:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097319?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
