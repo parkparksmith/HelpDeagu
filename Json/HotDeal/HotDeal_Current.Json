@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 00:23:51",
+  "created_date": "2026-12-28 00:23:53",
   "list": [
-    {
-      "No": 15095966,
-      "Title": "[쿠팡] 바지 / 2개 / 9,900원",
-      "ViewCount": 739,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-26T10:31:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jMJXrMU3RQ",
-      "SentDate": "2026-12-26T11:12:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095966?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096043,
       "Title": "[지마켓] 고평량 시그니앙 블랙라벨 20팩 캡형 엠보 70매 아기물티슈 / 82g / 20,900",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T00:23:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098444?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098426,
+      "Title": "요기요) 이번주도 400포 받으세요",
+      "ViewCount": 648,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-28T00:00:00",
+      "GetUrl": "https://ws.yogiyo.co.kr/f9uaei\r\nhttps://ws.yogiyo.co.kr/f9uaeid",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T00:23:51",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098426?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
