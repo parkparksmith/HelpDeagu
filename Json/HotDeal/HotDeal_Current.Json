@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:04:53",
+  "created_date": "2026-12-27 10:04:58",
   "list": [
-    {
-      "No": 15095087,
-      "Title": "[쿠팡] 아이비 황치즈 12p / 270g / 4730원",
-      "ViewCount": 795,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-25T16:31:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLuJYCiVfo",
-      "SentDate": "2026-12-25T18:02:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095087?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095226,
       "Title": "[쿠팡] 마루짱 완탕 간장 맛 라면 / 32g / 12개, 12개 / 11,130원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jOmNd7YgbQ",
       "SentDate": "2026-12-27T10:04:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097158?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097149,
+      "Title": "[쿠팡] CJ 햇반컵반 황태국밥 4개 / 7,100원",
+      "ViewCount": 1541,
+      "LikeCount": 16,
+      "WroteDate": "2026-12-27T07:44:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOmNyXAhGK",
+      "SentDate": "2026-12-27T10:04:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097149?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
