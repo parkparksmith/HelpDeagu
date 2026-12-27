@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:05:15",
+  "created_date": "2026-12-27 10:05:19",
   "list": [
-    {
-      "No": 15095063,
-      "Title": "[쿠팡] 현미유 카사바칩 / 40g / 3개 / 4500원",
-      "ViewCount": 737,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T16:18:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLt1d5yPng",
-      "SentDate": "2026-12-25T19:32:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095063?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15095221,
       "Title": "[쿠팡] 가루비 자가리코 쟈가리코 사라다맛 bits 대용량 12개 / 100g / 12개 / 20,130원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jOmOQudiea",
       "SentDate": "2026-12-27T10:05:15",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097126?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15097124,
+      "Title": "[쿠팡] 오름천하장사 오리지날 간식 소시지 / 600g / 5개 / 18,210원",
+      "ViewCount": 909,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-27T04:50:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOmPaitVT2",
+      "SentDate": "2026-12-27T10:05:19",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097124?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
