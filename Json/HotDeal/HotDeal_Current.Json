@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:04:16",
+  "created_date": "2026-12-27 10:04:21",
   "list": [
-    {
-      "No": 15094927,
-      "Title": "[쿠팡] 모던하우스 포르타 정리함 / 민트는 2개 / 9000원 / 5000원",
-      "ViewCount": 1036,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-25T14:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=1629823500&itemId=20920299974&vendorItemId=4145321114&traceid=V0-153-292c4632b7d25ba1&requestid=20261225144303201001952480&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-25T14:52:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094927?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094766,
       "Title": "[쿠팡] 해찬들 저당 초고추장 / 280g, 1개 / 3,990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:04:16",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097235?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097208,
+      "Title": "[쿠팡] 롯데 크랭키 아몬드 초콜릿 쁘띠 팩 45g×10개 / 14170원 / 와우무배",
+      "ViewCount": 1514,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-27T09:11:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6883435494&itemId=24484745365&vendorItemId=91498104839&traceid=V0-153-e349e128d360d2f7&requestid=20261227100422093014824227&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-27T10:04:21",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097208?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
