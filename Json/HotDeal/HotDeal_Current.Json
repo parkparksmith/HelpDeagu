@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 13:23:53",
+  "created_date": "2026-12-27 14:33:54",
   "list": [
-    {
-      "No": 15095472,
-      "Title": "[지마켓] 래핑차일드 푸퍼다운 실버 / 22730원 / 유배",
-      "ViewCount": 971,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-25T21:36:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4817656096",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4817656096",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T21:52:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095472?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095250,
       "Title": "[쿠팡] 마루짱 멘노스케 소스 야키소바 / 113g×12개 / 12개 / 13,340원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T13:23:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097548?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097646,
+      "Title": "[기타] 유황한돈 수육용 삼겹살 / 1kg / 17,210원",
+      "ViewCount": 227,
+      "LikeCount": 0,
+      "WroteDate": "2026-12-27T14:24:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5su197A6\r\nhttps://shopping.naver.com/bridge/s/5su197A6",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T14:33:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097646?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
