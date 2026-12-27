@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 23:23:51",
+  "created_date": "2026-12-27 23:43:51",
   "list": [
-    {
-      "No": 15095824,
-      "Title": "[알리] 잡곡 6봉 / 8720원",
-      "ViewCount": 450,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-26T08:45:00",
-      "GetUrl": "https://a.aliexpress.com/_c3oNaxOK",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T10:12:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095824?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15095795,
       "Title": "[쿠팡] 롯데제과 칙촉 오리지널 / 168g 4개 / 8,410원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jPdCZzfbAO",
       "SentDate": "2026-12-27T23:23:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098284?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098390,
+      "Title": "[쿠팡] 삼현 써지리뉴 알콜스왑 / 100p / 100매입 / 6개 / 6560원 / 와우무배",
+      "ViewCount": 509,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-27T23:30:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jPiCGOJIey",
+      "SentDate": "2026-12-27T23:43:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098390?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
