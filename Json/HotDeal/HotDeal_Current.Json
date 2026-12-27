@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:05:38",
+  "created_date": "2026-12-27 10:05:42",
   "list": [
-    {
-      "No": 15095244,
-      "Title": "[쿠팡] 묘조 챠루메라 치이카와 라멘 쇼유 맛 35g / 15개 / 15,960원",
-      "ViewCount": 638,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-25T18:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8597288746&itemId=24928528150&vendorItemId=91934722949&traceid=V0-153-f691685dd18bbdd3&requestid=20261225184324686253117297&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-25T19:52:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095244?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095247,
       "Title": "[쿠팡] 닛신 돈베이 키츠네 우동 서일본편 95g / 12개 / 17,940원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:05:37",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097075?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15097072,
+      "Title": "[11번가] 스킨푸드 패드 / 30매리필 + 마스크팩 2장 / 3,560원",
+      "ViewCount": 1429,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-27T00:56:00",
+      "GetUrl": "https://naver.me/GcAziqxP?tc=shared_link\r\nhttp://www.11st.co.kr/products/9221040230/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T10:05:42",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097072?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
