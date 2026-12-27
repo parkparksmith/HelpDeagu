@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:04:44",
+  "created_date": "2026-12-27 10:04:49",
   "list": [
-    {
-      "No": 15095111,
-      "Title": "[기타] 에스티로더 갈색병 / 50mL / 76,360원",
-      "ViewCount": 481,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-25T16:46:00",
-      "GetUrl": "http://ssg.li/BJrQ6FHmwT",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T17:42:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095111?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095105,
       "Title": "[쿠팡] 쁘띠 스위트콘 / 100g / 6개 / 6,960원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9858349909&itemId=28868360708&vendorItemId=96489634611&traceid=V0-153-3650d7524d47af71&requestid=20261227100445088283751770&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-27T10:04:44",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097187?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097166,
+      "Title": "[쿠팡] 발가락양말 5켤레 / 5900원",
+      "ViewCount": 1206,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-27T08:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOmMTLkXbE",
+      "SentDate": "2026-12-27T10:04:48",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097166?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
