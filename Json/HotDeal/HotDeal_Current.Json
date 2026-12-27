@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 17:43:51",
+  "created_date": "2026-12-27 17:53:49",
   "list": [
-    {
-      "No": 15095637,
-      "Title": "[기타] 요기요 랜덤 포인트 / /",
-      "ViewCount": 1176,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-26T00:00:00",
-      "GetUrl": "https://ws.yogiyo.co.kr/oakme7v",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T00:12:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095637?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095617,
       "Title": "[쿠팡] 큐큣토 내추럴 데이즈 + 주방세제 리필용 / 700ml. / 16개 / 31,850원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T17:43:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097796?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097886,
+      "Title": "[기타] 아이스트공홈 톤업썬크림 / 4100원 / 1000원 신규100원 2가지",
+      "ViewCount": 465,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-27T17:22:00",
+      "GetUrl": "https://i-st.shop/product/타임특가-uv-디펜스-t24-톤업-선크림-40ml/531/",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T17:53:48",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097886?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
