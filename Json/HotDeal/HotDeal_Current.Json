@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:04:11",
+  "created_date": "2026-12-27 10:04:16",
   "list": [
-    {
-      "No": 15094708,
-      "Title": "[기타] 새콤달콤 포도 / 딸기 / 280원 / 무배",
-      "ViewCount": 461,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-25T11:50:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5B0yQUue\r\nhttps://shopping.naver.com/bridge/s/5B0yQUue\r\nhttps://app.shopping.naver.com/bridge/s/x52EtBZ4\r\nhttps://shopping.naver.com/bridge/s/x52EtBZ4",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-25T14:22:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15094708?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15094927,
       "Title": "[쿠팡] 모던하우스 포르타 정리함 / 민트는 2개 / 9000원 / 5000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:04:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097242?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097235,
+      "Title": "[네이버] 상생페스타 50% 쿠폰 받으세요 (10시오픈)",
+      "ViewCount": 1950,
+      "LikeCount": 46,
+      "WroteDate": "2026-12-27T09:30:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FYrZMK4F\r\nhttps://shopping.naver.com/bridge/s/FYrZMK4F",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T10:04:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097235?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
