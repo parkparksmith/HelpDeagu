@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:05:29",
+  "created_date": "2026-12-27 10:05:38",
   "list": [
-    {
-      "No": 15095214,
-      "Title": "[쿠팡] 오후의홍차 밀크티 / 1.5L / 8개 / 13,830원",
-      "ViewCount": 676,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-25T18:04:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLBTzCL6GG",
-      "SentDate": "2026-12-25T19:42:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095214?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095244,
       "Title": "[쿠팡] 묘조 챠루메라 치이카와 라멘 쇼유 맛 35g / 15개 / 15,960원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:05:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097086?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15097075,
+      "Title": "[기타] 주말적립금4000원받으세요~초등예쁜말어휘따라쓰기 / 12,020원",
+      "ViewCount": 2181,
+      "LikeCount": 58,
+      "WroteDate": "2026-12-27T00:58:00",
+      "GetUrl": "https://event.yes24.com/yesbenefit\r\nhttps://m.yes24.com/goods/detail/207220820",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=yes24&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fevent.yes24.com%2Fyesbenefit",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T10:05:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097075?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
