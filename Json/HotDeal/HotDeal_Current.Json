@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 16:33:53",
+  "created_date": "2026-12-27 17:23:54",
   "list": [
-    {
-      "No": 15095527,
-      "Title": "[쿠팡] 두마리 통닭 백숙용 / 1.1kg / 7770원",
-      "ViewCount": 805,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T22:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9171750896&itemId=27031943765&vendorItemId=94000479756&traceid=V0-153-107a6a8520df0f4a&requestid=20261225222308255111181323&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-25T23:52:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095527?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095632,
       "Title": "[쿠팡] 이치란 라면 치지레면 / 15개 / 36,420원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T16:33:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097650?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097874,
+      "Title": "[쿠팡] 바겐슈타이거 인덕션 스칼 스텐 곰솥냄비 / 19,420원",
+      "ViewCount": 690,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-27T17:13:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOSanJ0w8W",
+      "SentDate": "2026-12-27T17:23:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097874?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
