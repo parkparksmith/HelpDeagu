@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:05:02",
+  "created_date": "2026-12-27 10:05:06",
   "list": [
-    {
-      "No": 15095224,
-      "Title": "[쿠팡] 카루비 캇파에비센 26g x 24봉지 / 26g / 1개 / 5,900원",
-      "ViewCount": 483,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-25T18:09:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLBTxW7j08",
-      "SentDate": "2026-12-25T18:42:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095224?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095252,
       "Title": "[쿠팡] 마루짱 고츠모리 돈코츠라멘 컵라면 / 115g / 12개 / 14,550원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jOmNS2W8uy",
       "SentDate": "2026-12-27T10:05:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097144?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15097143,
+      "Title": "[쿠팡] 트윅스 미니스 초코바 990g 1개 / 12,170원",
+      "ViewCount": 1220,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-27T07:05:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOmOct0bWm",
+      "SentDate": "2026-12-27T10:05:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097143?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
