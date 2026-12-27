@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 16:33:51",
+  "created_date": "2026-12-27 16:33:53",
   "list": [
-    {
-      "No": 15095567,
-      "Title": "[쿠팡] 유씨씨 블렌드 커피 카페오레 / 185g / 30개 / 14,980원",
-      "ViewCount": 951,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T22:57:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLXkaGuWui",
-      "SentDate": "2026-12-25T23:22:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095567?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095527,
       "Title": "[쿠팡] 두마리 통닭 백숙용 / 1.1kg / 7770원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T16:33:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097757?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097650,
+      "Title": "[기타] 유황한돈 목살 구이용 / 1kg / 17,520원",
+      "ViewCount": 589,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-27T14:27:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GrgRSKDx\r\nhttps://shopping.naver.com/bridge/s/GrgRSKDx",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T16:33:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097650?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
