@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 23:13:50",
+  "created_date": "2026-12-27 23:23:51",
   "list": [
-    {
-      "No": 15095887,
-      "Title": "오름/쿠팡)녹차원 향기담은 허브차 8종 9,570원",
-      "ViewCount": 794,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-26T09:41:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jMHYjsfCKa",
-      "SentDate": "2026-12-26T10:12:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095887?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095824,
       "Title": "[알리] 잡곡 6봉 / 8720원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T23:13:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098323?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098284,
+      "Title": "[쿠팡] 마이노멀 저당 마요네즈 / 260g / 6060원 / 와우무배",
+      "ViewCount": 635,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-27T22:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jPdCZzfbAO",
+      "SentDate": "2026-12-27T23:23:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098284?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
