@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 21:43:49",
+  "created_date": "2026-12-27 22:23:51",
   "list": [
-    {
-      "No": 15095775,
-      "Title": "[쿠팡] 팝코너스 씨솔트 콘스낵 / 142g 1개 / 2,590원",
-      "ViewCount": 1284,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-26T07:33:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jMHQotu8js",
-      "SentDate": "2026-12-26T10:04:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095775?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15095734,
       "Title": "[쿠팡] 직구 일본 스토어 이치란 10개입 / 32,880원, 피노31,170원 ~ 외",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T21:43:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098191?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098268,
+      "Title": "[네이버] 브라운 라이프 대용량 핫팩 / 160g / 30개 / 11,900원",
+      "ViewCount": 879,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-27T22:06:00",
+      "GetUrl": "https://naver.me/FHOjBgAJ",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T22:23:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098268?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
