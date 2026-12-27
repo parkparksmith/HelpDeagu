@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:04:49",
+  "created_date": "2026-12-27 10:04:53",
   "list": [
-    {
-      "No": 15095105,
-      "Title": "[쿠팡] 쁘띠 스위트콘 / 100g / 6개 / 6,960원",
-      "ViewCount": 872,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-25T16:42:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLvstCpoKO",
-      "SentDate": "2026-12-25T17:42:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095105?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095087,
       "Title": "[쿠팡] 아이비 황치즈 12p / 270g / 4730원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jOmMTLkXbE",
       "SentDate": "2026-12-27T10:04:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097166?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097158,
+      "Title": "[쿠팡] 오리온 배배 80g 10개 / 7,600원",
+      "ViewCount": 1390,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-27T08:09:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jOmNd7YgbQ",
+      "SentDate": "2026-12-27T10:04:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097158?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
