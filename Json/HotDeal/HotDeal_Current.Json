@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 15:53:49",
+  "created_date": "2026-12-27 16:33:51",
   "list": [
-    {
-      "No": 15095438,
-      "Title": "[쿠팡] 가루비 자가리코 매콤 명란 치즈맛 / 38g 12 봉지 / 16,020원",
-      "ViewCount": 892,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-25T21:11:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLOJDKRO3g",
-      "SentDate": "2026-12-25T23:12:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095438?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095567,
       "Title": "[쿠팡] 유씨씨 블렌드 커피 카페오레 / 185g / 30개 / 14,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jOGKqqu0OG",
       "SentDate": "2026-12-27T15:53:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097660?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097757,
+      "Title": "[이마트] G7 퓨어블랙라이트 기획팩 110입 2개 + 로아커 웨하스 5개 / 17480원",
+      "ViewCount": 884,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-27T15:39:00",
+      "GetUrl": "http://ssg.li/NxltJGnyZL",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T16:33:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097757?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
