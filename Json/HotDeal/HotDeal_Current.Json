@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:53:49",
+  "created_date": "2026-12-27 11:13:51",
   "list": [
-    {
-      "No": 15095354,
-      "Title": "[쿠팡] 일본 calbee 가루비 쟈가리코 과자 치즈 / 55g / 12개 / 14,030원",
-      "ViewCount": 783,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-25T20:00:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLJJKLEWzt",
-      "SentDate": "2026-12-25T21:02:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095354?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095291,
       "Title": "[쿠팡] 가루비 자가피리카 소금맛 / 180g / 3개 / 28,000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:53:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097341?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097369,
+      "Title": "[오라덴스] 오왕칫솔 에코그린 / 8개입, 1개 / 2,000원 / 품절",
+      "ViewCount": 831,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-27T11:01:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GdTDWAbw\r\nhttps://shopping.naver.com/bridge/s/GdTDWAbw",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T11:13:51",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097369?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
