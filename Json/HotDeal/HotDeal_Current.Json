@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 10:23:52",
+  "created_date": "2026-12-27 10:33:50",
   "list": [
-    {
-      "No": 15095296,
-      "Title": "[쿠팡] 하이츄 슷파이츄 엄청 맛있는 레몬 맛 / 55.2g 12개 / 11,640원",
-      "ViewCount": 677,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-25T19:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLHAsVz8DI",
-      "SentDate": "2026-12-25T20:12:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095296?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095342,
       "Title": "[쿠팡] 모리나가 제과 하이츄 프리미엄 거봉 / 32g×10봉 / 12,620원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T10:23:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097256?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097302,
+      "Title": "[기타] 스타벅스 SS 옐로우 나수 텀블러 +에코텀블러음료쿠폰 2장 / 355ml / 23,600원 / 카톡 선물하기) 무배",
+      "ViewCount": 1034,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-27T10:19:00",
+      "GetUrl": "https://kko.to/nO0HgWJuLI",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T10:33:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097302?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
