@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-27 11:13:51",
+  "created_date": "2026-12-27 13:03:50",
   "list": [
-    {
-      "No": 15095291,
-      "Title": "[쿠팡] 가루비 자가피리카 소금맛 / 180g / 3개 / 28,000원",
-      "ViewCount": 739,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-25T19:18:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jLGTWTFwBg",
-      "SentDate": "2026-12-25T21:02:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095291?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15095419,
       "Title": "[쿠팡] 바세린 프로텍팅 젤리 멀티밤 / 50ml / 72개 / 28,570원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-27T11:13:51",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097369?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15097507,
+      "Title": "[기타] 타이 업 커버 틴트 (3colors) / 2700원",
+      "ViewCount": 733,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-27T12:34:00",
+      "GetUrl": "https://s.zigzag.kr/UZdh8OQrC9",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-27T13:03:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097507?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
