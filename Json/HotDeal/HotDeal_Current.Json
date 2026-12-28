@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 18:33:08",
+  "created_date": "2026-12-28 18:43:09",
   "list": [
-    {
-      "No": 15097874,
-      "Title": "[쿠팡] 바겐슈타이거 인덕션 스칼 스텐 곰솥냄비 / 19,420원",
-      "ViewCount": 690,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-27T17:13:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOSanJ0w8W",
-      "SentDate": "2026-12-27T17:23:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097874?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097796,
       "Title": "[기타] [체험팩] 솔브앤고 씨든 식물성 프로틴 당케어 / 40g 3개 / 5900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9708699575&itemId=29052213861&vendorItemId=95978973391&traceid=V0-153-12f35b770b011f25&requestid=20261228180333987235557592&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-28T18:33:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099858?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099867,
+      "Title": "[기타] 끼리 크림치즈 딥앤크런치 통밀 / 105g(35g*3입) x 3개 / 9990원 / 무료배송 27.01.18",
+      "ViewCount": 739,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-28T18:02:00",
+      "GetUrl": "https://thirtymall.com/detail?id=122230086",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D122230086",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T18:43:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099867?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
