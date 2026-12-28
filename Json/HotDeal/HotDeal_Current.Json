@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-28 12:53:10",
+  "created_date": "2026-12-28 12:53:12",
   "list": [
-    {
-      "No": 15097138,
-      "Title": "[가격오름/쿠팡] 벨르아망 빨강머리 앤 차량용 방향제 미니미앤, 플라윗, 1개 / 6,200원",
-      "ViewCount": 1415,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-27T06:59:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=5991973685&itemId=10656313319&vendorItemId=77937164197&traceid=V0-153-0ab50e6836aed160&requestid=20261227100511665049476088&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-27T10:05:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097138?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15097126,
-      "Title": "[품절/쿠팡] 발 지압판 매트 75*45cm / 5,440원",
-      "ViewCount": 1987,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-27T05:11:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOmOQudiea",
-      "SentDate": "2026-12-27T10:05:15",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097126?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15097124,
-      "Title": "[쿠팡] 오름천하장사 오리지날 간식 소시지 / 600g / 5개 / 18,210원",
-      "ViewCount": 909,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-27T04:50:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOmPaitVT2",
-      "SentDate": "2026-12-27T10:05:19",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097124?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15097086,
       "Title": "[11번가] 겨울 노지 시금치 / 1kg / 2,990원",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7009514684&itemId=23343998452&vendorItemId=96432525464&traceid=V0-153-55b296e6c2da3daf&requestid=20261228123331469203684830&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-28T12:53:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099219?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099191,
+      "Title": "[쿠팡] 모모야 라유 / 4개 / 11890원",
+      "ViewCount": 603,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-28T12:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7007366750&itemId=23050247662&vendorItemId=96360313364&traceid=V0-153-e1e2f1fafc37b5aa&requestid=20261228122323511268997747&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-28T12:53:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099191?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099165,
+      "Title": "[쿠팡] 일본 롯데 SASHA 사샤 초콜릿 69g, 10개 / 22900원 / 와우무배",
+      "ViewCount": 793,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-28T12:06:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQaUlSmMdU",
+      "SentDate": "2026-12-28T12:53:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099165?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15099160,
+      "Title": "[쿠팡] 일본 롯데 파이노미 초콜릿 과자 파이 대용량 124g / 5400원 / 와우무배",
+      "ViewCount": 779,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-28T12:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQaUms7W1I",
+      "SentDate": "2026-12-28T12:53:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099160?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
