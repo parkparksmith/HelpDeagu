@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:13:51",
+  "created_date": "2026-12-28 10:14:06",
   "list": [
-    {
-      "No": 15096147,
-      "Title": "[쿠팡] 이금기 저당굴소스 / 290g 1개 / 3,640원",
-      "ViewCount": 728,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-26T12:11:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jMQ3EIsrHU",
-      "SentDate": "2026-12-26T12:32:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096147?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096153,
       "Title": "[기타] 리얼 신선계란 / 15구 / 3,540원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T10:13:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098743?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098691,
+      "Title": "[네이버] 지금배달)50% 쿠폰사용시 콘푸라이트 600g 1,940원 / 3개 5,840원(4만 이상 무배) /",
+      "ViewCount": 2406,
+      "LikeCount": 35,
+      "WroteDate": "2026-12-28T08:27:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5XcrpJIt\r\nhttps://shopping.naver.com/bridge/s/5XcrpJIt\r\nhttps://naver.me/GB3wSXXv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T10:14:05",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098691?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
