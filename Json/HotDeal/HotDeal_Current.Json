@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 11:33:13",
+  "created_date": "2026-12-28 11:53:14",
   "list": [
-    {
-      "No": 15097235,
-      "Title": "[네이버] 상생페스타 50% 쿠폰 받으세요 (10시오픈)",
-      "ViewCount": 1950,
-      "LikeCount": 46,
-      "WroteDate": "2026-12-27T09:30:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FYrZMK4F\r\nhttps://shopping.naver.com/bridge/s/FYrZMK4F",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:04:16",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097235?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097208,
       "Title": "[쿠팡] 롯데 크랭키 아몬드 초콜릿 쁘띠 팩 45g×10개 / 14170원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T11:33:13",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099082?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099123,
+      "Title": "[지마켓] 아무리 봐도 그리스로마신화는 이거요. <이현세 그리스로마신화 10권 세트> / 72,000원 / 무배",
+      "ViewCount": 790,
+      "LikeCount": 57,
+      "WroteDate": "2026-12-28T11:45:00",
+      "GetUrl": "https://naver.me/FoXxXLsD?tc=shared_link",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T11:53:13",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099123?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
