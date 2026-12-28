@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 15:43:07",
+  "created_date": "2026-12-28 15:53:07",
   "list": [
-    {
-      "No": 15097663,
-      "Title": "[쿠팡] 오뚜기 육개장 컵 / 104g, 6개 / 4760원",
-      "ViewCount": 466,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-27T14:36:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOGKoxVID6",
-      "SentDate": "2026-12-27T15:13:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097663?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097671,
       "Title": "[쿠팡] 통감자스틱 소금맛 / 40g, 4개 / 5200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T15:43:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099542?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099169,
+      "Title": "[쿠팡] 칸로 금의 밀크 캔디 진한 사치 / 80g, 6개 / 10610원 / 와우무배",
+      "ViewCount": 864,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-28T12:08:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQaUlhTrs4",
+      "SentDate": "2026-12-28T15:53:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099169?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
