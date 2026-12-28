@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 00:23:11",
+  "created_date": "2026-12-29 00:33:09",
   "list": [
-    {
-      "No": 15098284,
-      "Title": "[쿠팡] 마이노멀 저당 마요네즈 / 260g / 6060원 / 와우무배",
-      "ViewCount": 635,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-27T22:16:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jPdCZzfbAO",
-      "SentDate": "2026-12-27T23:23:50",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098284?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098390,
       "Title": "[쿠팡] 삼현 써지리뉴 알콜스왑 / 100p / 100매입 / 6개 / 6560원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T00:23:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100469?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100411,
+      "Title": "[네이버] 트레이더스 마미손 고무장갑 / 6입 / 5,340원 / 50쿠폰종료, 유배",
+      "ViewCount": 818,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-28T23:30:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8e4d7Z\r\nhttps://shopping.naver.com/bridge/s/5c8e4d7Z",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T00:33:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100411?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
