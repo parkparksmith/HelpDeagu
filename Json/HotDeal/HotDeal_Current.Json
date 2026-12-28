@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:15:40",
+  "created_date": "2026-12-28 10:15:45",
   "list": [
-    {
-      "No": 15096595,
-      "Title": "[네이버] 할리스 공식스토어 아메리카노 미니 마일드 30T+미니(다크) 30T / 8,990원",
-      "ViewCount": 504,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-26T18:32:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xM5V9d6T\r\nhttps://shopping.naver.com/bridge/s/xM5V9d6T",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T20:22:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096595?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096794,
       "Title": "[쿠팡] 일본직구 피노 헤어팩 / 230g x 6 / 29160원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP2s0m2Foq",
       "SentDate": "2026-12-28T10:15:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098566?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15098505,
+      "Title": "네이버 경유)헤드스파7 파란눈 트리트먼트 7920원",
+      "ViewCount": 3040,
+      "LikeCount": 67,
+      "WroteDate": "2026-12-28T01:05:00",
+      "GetUrl": "https://msearch.shopping.naver.com/search/all?adQuery=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&freeDelivery=true&frm=MOSCPRO&origQuery=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&pagingIndex=1&pagingSize=40&productSet=total&query=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&sort=price_asc&viewType=list\r\nhttps://shopping.naver.com/search/all?adQuery=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&freeDelivery=true&frm=MOSCPRO&origQuery=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&pagingIndex=1&pagingSize=40&productSet=total&query=%ED%97%A4%EB%93%9C%EC%8A%A4%ED%8C%8C7%20%ED%8C%8C%EB%9E%80%EB%88%88%20%ED%8A%B8%EB%A6%AC%ED%8A%B8%EB%A8%BC%ED%8A%B8&sort=price_asc&viewType=list",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T10:15:45",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098505?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
