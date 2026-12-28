@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 15:33:14",
+  "created_date": "2026-12-28 15:43:07",
   "list": [
-    {
-      "No": 15097675,
-      "Title": "[쿠팡] 물없이 싸먹는 월남쌈 사각 16cm / 120g, 3개 / 4850원",
-      "ViewCount": 862,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-27T14:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOHsciem4G",
-      "SentDate": "2026-12-27T15:03:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097675?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097663,
       "Title": "[쿠팡] 오뚜기 육개장 컵 / 104g, 6개 / 4760원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jQo93JZObQ",
       "SentDate": "2026-12-28T15:33:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099576?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099542,
+      "Title": "[기타] LG U+ (회원아니여도됨) 새해맞이 이벤트 / 2027명",
+      "ViewCount": 886,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-28T15:08:00",
+      "GetUrl": "https://app.lguplus.com/apcm/html-push?url=%2Fplus%2Fdetail%2F475",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T15:43:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099542?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
