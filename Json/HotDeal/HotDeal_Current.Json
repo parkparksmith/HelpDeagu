@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 16:03:08",
+  "created_date": "2026-12-28 16:23:08",
   "list": [
-    {
-      "No": 15097660,
-      "Title": "[쿠팡] 양념듬뿍 쌈장 / 500g, 1개 / 2920원",
-      "ViewCount": 459,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-27T14:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOGKqqu0OG",
-      "SentDate": "2026-12-27T15:53:48",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097660?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097757,
       "Title": "[이마트] G7 퓨어블랙라이트 기획팩 110입 2개 + 로아커 웨하스 5개 / 17480원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T16:03:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099568?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099652,
+      "Title": "[기타] 간편하게 바삭‚ 유린기 / 5,990원 / 쿠폰랜덤",
+      "ViewCount": 798,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-28T16:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHE5XXrs\r\nhttps://shopping.naver.com/bridge/s/xHE5XXrs\r\nhttps://app.shopping.naver.com/bridge/s/xONXULfa\r\nhttps://shopping.naver.com/bridge/s/xONXULfa",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T16:23:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099652?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
