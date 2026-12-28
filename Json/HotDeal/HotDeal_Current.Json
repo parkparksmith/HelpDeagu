@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 16:23:08",
+  "created_date": "2026-12-28 17:03:08",
   "list": [
-    {
-      "No": 15097757,
-      "Title": "[이마트] G7 퓨어블랙라이트 기획팩 110입 2개 + 로아커 웨하스 5개 / 17480원",
-      "ViewCount": 884,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-27T15:39:00",
-      "GetUrl": "http://ssg.li/NxltJGnyZL",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T16:33:50",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097757?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097650,
       "Title": "[기타] 유황한돈 목살 구이용 / 1kg / 17,520원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T16:23:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099652?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099725,
+      "Title": "[기타] 미국산 초이스등급 LA꽃갈비 선물세트 / 2kg / 48,500원",
+      "ViewCount": 516,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-28T16:43:00",
+      "GetUrl": "https://thirtymall.com/detail?id=139146438",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D139146438",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T17:03:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099725?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
