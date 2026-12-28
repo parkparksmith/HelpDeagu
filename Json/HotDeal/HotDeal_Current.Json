@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:15:31",
+  "created_date": "2026-12-28 10:15:40",
   "list": [
-    {
-      "No": 15096704,
-      "Title": "[기타] 돈마호크 / 150g / 10개입 / 1.5kg / 19900원",
-      "ViewCount": 714,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-26T19:58:00",
-      "GetUrl": "https://naver.me/GgUbM0OJ",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T20:03:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096704?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096595,
       "Title": "[네이버] 할리스 공식스토어 아메리카노 미니 마일드 30T+미니(다크) 30T / 8,990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP2smmDSwL",
       "SentDate": "2026-12-28T10:15:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098594?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15098566,
+      "Title": "쿠팡)청우 참소라형 과자, 120g, 8개 5400원",
+      "ViewCount": 1062,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-28T03:07:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP2s0m2Foq",
+      "SentDate": "2026-12-28T10:15:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098566?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
