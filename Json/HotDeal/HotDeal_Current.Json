@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:15:56",
+  "created_date": "2026-12-28 10:16:01",
   "list": [
-    {
-      "No": 15096843,
-      "Title": "[네이버] 에잇세컨즈 슈퍼세일 니트베스트 / 9880원외 다수",
-      "ViewCount": 1197,
-      "LikeCount": 20,
-      "WroteDate": "2026-12-26T21:48:00",
-      "GetUrl": "https://naver.me/xrz5Mkef",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T22:02:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096843?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096838,
       "Title": "터블 소독세정티슈4개 10.440원(체감가 7천원대)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T10:15:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098496?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15098491,
+      "Title": "쿠팡)맨투맨 상하복 세트 11900원",
+      "ViewCount": 3160,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-28T00:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP2uyTNhQG",
+      "SentDate": "2026-12-28T10:16:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098491?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
