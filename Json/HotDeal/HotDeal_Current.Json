@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 13:33:10",
+  "created_date": "2026-12-28 14:03:08",
   "list": [
-    {
-      "No": 15097319,
-      "Title": "[기타] 카카오페이 결제시 영화 8천원, 팝콘 CGV콤보 6천원, 싱글세트 4천원 할인!",
-      "ViewCount": 344,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-27T10:29:00",
-      "GetUrl": "https://cgv.co.kr/mShrtU/3Gsx6TD1n4",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:43:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097319?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097341,
       "Title": "[SSF] 스파오키즈 오로라 푸퍼 / 31,722원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jQc1iPIjzo",
       "SentDate": "2026-12-28T13:33:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099229?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099211,
+      "Title": "[쿠팡] 용각산 목캔디 / 100g / 10개 / 19440원 / 와우무배",
+      "ViewCount": 726,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-28T12:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQcjLhfvtQ",
+      "SentDate": "2026-12-28T14:03:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099211?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
