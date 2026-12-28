@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:15:09",
+  "created_date": "2026-12-28 10:15:18",
   "list": [
-    {
-      "No": 15096635,
-      "Title": "[톡딜] 체험팩.함소아 쿵푸팬더 프로틴 / 3팩 / 3,000원",
-      "ViewCount": 845,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-26T19:04:00",
-      "GetUrl": "https://store.kakao.com/hamsoa/products/572589588",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T19:42:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096635?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096684,
       "Title": "[쿠팡] 다시다 명품골드 조개 / 300g / 2개 / 8,700원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP2qGp8VDU",
       "SentDate": "2026-12-28T10:15:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098611?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15098605,
+      "Title": "쿠팡프레시)풀무원 황금밥알 새우 갈릭 볶음밥 840g 2개 10,950원",
+      "ViewCount": 1766,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-28T07:07:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP2roeYTeK",
+      "SentDate": "2026-12-28T10:15:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098605?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
