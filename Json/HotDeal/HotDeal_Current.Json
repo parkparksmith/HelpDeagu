@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 12:23:11",
+  "created_date": "2026-12-28 12:43:08",
   "list": [
-    {
-      "No": 15097149,
-      "Title": "[쿠팡] CJ 햇반컵반 황태국밥 4개 / 7,100원",
-      "ViewCount": 1541,
-      "LikeCount": 16,
-      "WroteDate": "2026-12-27T07:44:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOmNyXAhGK",
-      "SentDate": "2026-12-27T10:04:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097149?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15097144,
       "Title": "[쿠팡타임딜] 크래프트 아보카도 오일 마요네즈 354ml 2개 / 5,180원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP999GEm0i",
       "SentDate": "2026-12-28T12:23:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099153?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099222,
+      "Title": "[기타] 담양장터 30%쿠폰 신규적립금2천받고 특등급 햅쌀 / 25300원 / 30%쿠폰 신규적립금2천받고",
+      "ViewCount": 1159,
+      "LikeCount": 29,
+      "WroteDate": "2026-12-28T12:30:00",
+      "GetUrl": "https://naver.me/xD8H8g6e",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T12:43:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099222?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
