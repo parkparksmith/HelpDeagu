@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:14:06",
+  "created_date": "2026-12-28 10:14:14",
   "list": [
-    {
-      "No": 15096153,
-      "Title": "[기타] 리얼 신선계란 / 15구 / 3,540원",
-      "ViewCount": 533,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-26T12:17:00",
-      "GetUrl": "https://m.woodongs.com/link?view=eventDetail&brandGubunCd=01&eventTypeCd=30&eventCd=2026120023\r\nhttps://m.woodongs.com/link?view=eventDetail&#38;brandGubunCd=01&#38;eventTypeCd=30&#38;eventCd=2026120023",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T13:22:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096153?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096236,
       "Title": "[기타] 투썸플레이스 케이크 교환권 / 39000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T10:14:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098691?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098682,
+      "Title": "[쿠팡] 랩신 베이비 마일드 손소독 티슈 휴대형, 30매, 2개 2,900원 /",
+      "ViewCount": 1653,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T08:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP2mDLQ148",
+      "SentDate": "2026-12-28T10:14:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098682?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
