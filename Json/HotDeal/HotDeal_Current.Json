@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 14:33:10",
+  "created_date": "2026-12-28 15:33:10",
   "list": [
-    {
-      "No": 15097548,
-      "Title": "[기타] 배민.꾸브라꼬숯불치킨 양념꾸브 / 50% 쿠폰",
-      "ViewCount": 1084,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-27T13:00:00",
-      "GetUrl": "https://naver.me/Fz8UHIMm?tc=shared_link",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T13:23:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097548?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097646,
       "Title": "[기타] 유황한돈 수육용 삼겹살 / 1kg / 17,210원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jQbAQLKbTM",
       "SentDate": "2026-12-28T14:33:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099187?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099562,
+      "Title": "[쿠팡] 보풀제거기 세탁소용 충전식 쌍날 / 7,900원",
+      "ViewCount": 910,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-28T15:16:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQor0TaDmu",
+      "SentDate": "2026-12-28T15:33:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099562?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
