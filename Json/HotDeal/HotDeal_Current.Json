@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 13:13:10",
+  "created_date": "2026-12-28 13:13:11",
   "list": [
-    {
-      "No": 15097256,
-      "Title": "[카톡 선물하기] 메머드익스프레스 ICE 아메리카노 M (10시오픈) / 990원",
-      "ViewCount": 652,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-27T09:50:00",
-      "GetUrl": "https://kko.to/0KysGM6CZE",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:23:51",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097256?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097302,
       "Title": "[기타] 스타벅스 SS 옐로우 나수 텀블러 +에코텀블러음료쿠폰 2장 / 355ml / 23,600원 / 카톡 선물하기) 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jQer29zG5Q",
       "SentDate": "2026-12-28T13:13:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099273?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099215,
+      "Title": "[쿠팡] 마토메쥬 묶음 머리 스틱 왁스 스트롱 홀드 / 13g / 3개 / 10600원 / 와우무배",
+      "ViewCount": 519,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T12:28:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQcjKEoMvI",
+      "SentDate": "2026-12-28T13:13:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099215?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
