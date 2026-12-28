@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 12:13:13",
+  "created_date": "2026-12-28 12:13:16",
   "list": [
-    {
-      "No": 15097193,
-      "Title": "[11번가] 메가MGC커피 (HOT) 카페라떼 / 2170원 / 무배 (10분러시)",
-      "ViewCount": 956,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-27T08:53:00",
-      "GetUrl": "http://www.11st.co.kr/products/9785235502/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785235502%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:04:39",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097193?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097187,
       "Title": "[쿠팡] 부르봉 루만도 12개입 3봉지 세트, 88g, 3개 / 6,830원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T12:13:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099092?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099161,
+      "Title": "[쿠팡] 큐큣토 클리어 주방세제 레몬 향 리필용 / 1.25L, 2개 / 11,590원",
+      "ViewCount": 642,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T12:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jQaR3ggKMS",
+      "SentDate": "2026-12-28T12:13:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099161?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
