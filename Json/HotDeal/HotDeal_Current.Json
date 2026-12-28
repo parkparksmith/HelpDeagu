@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:14:59",
+  "created_date": "2026-12-28 10:15:04",
   "list": [
-    {
-      "No": 15096448,
-      "Title": "[네이버] 브랜드 뽑기 (요기요 주문 하실분들)",
-      "ViewCount": 410,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-26T16:15:00",
-      "GetUrl": "https://mkt-npay.naver.com/npay/branddraw/apply/?t=1798269237.761",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T16:23:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096448?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096591,
       "Title": "[쿠팡] 일본 롯데 파이노미 초콜릿파이 / 73g / 10개 / 14930원 / 핫딜",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP2pYsAyGq",
       "SentDate": "2026-12-28T10:14:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098634?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15098614,
+      "Title": "끝/쿠팡)브레프 파워액티브 프로방스 라벤더향, 100g, 1개 1,960원",
+      "ViewCount": 1615,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T07:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP2qkhvWhg",
+      "SentDate": "2026-12-28T10:15:04",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098614?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
