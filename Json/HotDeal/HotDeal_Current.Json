@@ -1,42 +1,6 @@
 {
-  "created_date": "2026-12-28 11:23:11",
+  "created_date": "2026-12-28 11:23:13",
   "list": [
-    {
-      "No": 15097045,
-      "Title": "[쿠팡] 애플망고 다이스 / 1kg / 3개 / 8,350원",
-      "ViewCount": 1940,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-27T00:24:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jNHXgvxaQ8",
-      "SentDate": "2026-12-27T10:04:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097045?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15097033,
-      "Title": "[쿠팡] 닛신 돈베이 키츠네 우동 서일본편 / 95g, 12개 / 17940원 / 와우무배",
-      "ViewCount": 1260,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-27T00:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jNGwhy2ZSC",
-      "SentDate": "2026-12-27T10:04:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097033?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
-    {
-      "No": 15097262,
-      "Title": "[네이버] 주말배송 , 번쩍위크 쿠폰 받으세요",
-      "ViewCount": 713,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-27T09:57:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://app.shopping.naver.com/bridge/s/G3vEXYKG\r\nhttps://shopping.naver.com/bridge/s/G3vEXYKG",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:04:06",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097262?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097242,
       "Title": "[오케이캐시백] 컴포즈 아이스아메리카노 / 1,300원",
@@ -1200,6 +1164,42 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T11:23:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099041?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098922,
+      "Title": "쿠팡)로스티드 어니언 크림 컵수프, 60g, 3개 4720원",
+      "ViewCount": 765,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-28T10:22:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP24X2eZTU",
+      "SentDate": "2026-12-28T11:23:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098922?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098918,
+      "Title": "쿠팡)머쉬룸 크림 컵수프, 20g, 6개 6960원",
+      "ViewCount": 757,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-28T10:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jP24YJcgPA",
+      "SentDate": "2026-12-28T11:23:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098918?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098896,
+      "Title": "트레이더스 오프) 동결건조 프렌치어니언스프 10.9g*12개 3980원",
+      "ViewCount": 734,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-28T10:13:00",
+      "GetUrl": "https://emart.kr/1i7EY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T11:23:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098896?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
