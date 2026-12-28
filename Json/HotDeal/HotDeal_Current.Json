@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:33:08",
+  "created_date": "2026-12-28 10:33:13",
   "list": [
-    {
-      "No": 15096929,
-      "Title": "[쿠팡] 쪼꼬모찌모양 마시멜로 초코 / 3900원",
-      "ViewCount": 1285,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-26T22:50:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jNANrdX3KK",
-      "SentDate": "2026-12-26T23:12:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096929?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096923,
       "Title": "[쿠팡] 일본 기꼬만 진한 국물 혼쯔유 간장 / 1L / 3개 / 11,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T10:33:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098872?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15098937,
+      "Title": "[기타] 배라 / 50% 할인쿠폰",
+      "ViewCount": 570,
+      "LikeCount": 15,
+      "WroteDate": "2026-12-28T10:26:00",
+      "GetUrl": "https://napi.happypointcard.com/page/event/event-view.spc?eventseq=ae6f4ca9a9a8aab6b1e327dd7d9aad85",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T10:33:13",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098937?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
