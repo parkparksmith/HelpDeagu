@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 23:23:10",
+  "created_date": "2026-12-28 23:23:14",
   "list": [
-    {
-      "No": 15098191,
-      "Title": "[11번가] 국내산 원육 1등급 양념갈비 / 1KG 2개 / 16,900원",
-      "ViewCount": 596,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-27T21:06:00",
-      "GetUrl": "http://www.11st.co.kr/products/9779964410/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9779964410%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T21:43:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098191?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098268,
       "Title": "[네이버] 브라운 라이프 대용량 핫팩 / 160g / 30개 / 11,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T23:23:10",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100374?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100364,
+      "Title": "[네이버] 이마트 듀라셀 디럭스 건전지 AAA / 16입/AA 16입 / 4,950원",
+      "ViewCount": 676,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T23:00:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8e4d7Z\r\nhttps://shopping.naver.com/bridge/s/5c8e4d7Z",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T23:23:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100364?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
