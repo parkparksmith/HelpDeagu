@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 20:53:08",
+  "created_date": "2026-12-28 21:03:09",
   "list": [
-    {
-      "No": 15097985,
-      "Title": "[쿠팡] 베베프렌즈 티셔츠 / 5380원",
-      "ViewCount": 985,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-27T18:38:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jOXS8rGTnw",
-      "SentDate": "2026-12-27T19:03:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097985?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097857,
       "Title": "[기타] 데자와 밀크티 스틱 / 20개입+머들러,메모지 / 7,840원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T20:53:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100025?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100149,
+      "Title": "[기타] 어린이화상영어 북미+테솔원어민 브이아이피키드 / 월 16만원대 / 50%할인",
+      "ViewCount": 394,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-28T20:40:00",
+      "GetUrl": "https://item.cjonstyle.com/nfront/item/2096010647?infl_cd=I4218",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T21:03:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100149?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
