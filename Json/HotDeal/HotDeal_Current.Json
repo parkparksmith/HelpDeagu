@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:13:19",
+  "created_date": "2026-12-28 10:13:24",
   "list": [
-    {
-      "No": 15095884,
-      "Title": "오름/쿠팡)크라운 콘칲 3p 카라멜콘 땅콩 3p 못말리는 신짱 3p 죠리퐁 3p 6,720원",
-      "ViewCount": 796,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-26T09:39:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jMHYj1rSSa",
-      "SentDate": "2026-12-26T11:52:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15095884?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15096108,
       "Title": "[쿠팡] 안녕오리 무선 C타입 충전 책상 지우개 진공청소기 / 7,200원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7196702728&itemId=22833379568&vendorItemId=90437401189&traceid=V0-153-ff5e96dc0f792c04&requestid=20261228003401349225908414&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-28T10:13:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098472?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15098869,
+      "Title": "[기타] 카톡선물) 한촌설렁탕 8팩 / 20,900원",
+      "ViewCount": 580,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-28T10:01:00",
+      "GetUrl": "https://kko.to/C6IuevC11Y",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T10:13:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098869?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
