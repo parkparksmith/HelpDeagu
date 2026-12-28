@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 10:16:01",
+  "created_date": "2026-12-28 10:23:08",
   "list": [
-    {
-      "No": 15096838,
-      "Title": "터블 소독세정티슈4개 10.440원(체감가 7천원대)",
-      "ViewCount": 457,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-26T21:45:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FLE7CEa2\r\nhttps://shopping.naver.com/bridge/s/FLE7CEa2\r\nhttps://app.shopping.naver.com/bridge/s/F2L25XWV\r\nhttps://shopping.naver.com/bridge/s/F2L25XWV",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-26T22:22:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15096838?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15096906,
       "Title": "[쿠팡] 해남 고구마 라떼 20T / 5990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jP2uyTNhQG",
       "SentDate": "2026-12-28T10:16:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098491?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15098873,
+      "Title": "[기타] 오케이캐시백)메가 아이스 아메리카노 / 1,500원",
+      "ViewCount": 702,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-28T10:03:00",
+      "GetUrl": "https://m.okcashbag.com/g/w/v2/shopping/group-purchase/1647",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T10:23:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098873?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
