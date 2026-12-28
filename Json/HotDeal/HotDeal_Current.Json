@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 14:03:08",
+  "created_date": "2026-12-28 14:13:11",
   "list": [
-    {
-      "No": 15097341,
-      "Title": "[SSF] 스파오키즈 오로라 푸퍼 / 31,722원",
-      "ViewCount": 781,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-27T10:41:00",
-      "GetUrl": "http://ssg.li/CLskFmgwVc",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T10:53:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097341?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097369,
       "Title": "[오라덴스] 오왕칫솔 에코그린 / 8개입, 1개 / 2,000원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jQcjLhfvtQ",
       "SentDate": "2026-12-28T14:03:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099211?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099366,
+      "Title": "[기타] 덴티스테 치약 / 20g 3개 / 3ml / 2600원",
+      "ViewCount": 864,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-28T13:44:00",
+      "GetUrl": "https://m.dentistestore.kr/product/\r\nhttps://m.dentistestore.kr/product/%ED%9A%8C%EC%9B%90%EC%A0%84%EC%9A%A9-%EB%8D%B4%ED%8B%B0%EC%8A%A4%ED%85%8C-%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%ED%82%A4%ED%8A%B8/87/category/69/\r\nhttps://m.dentistestore.kr/product/회원전용-덴티스테-무료체험키트/87/category/69/",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T14:13:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099366?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
