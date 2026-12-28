@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 11:03:09",
+  "created_date": "2026-12-28 11:23:11",
   "list": [
-    {
-      "No": 15097028,
-      "Title": "[톡딜] CGV 싱글세트 (팝콘L 1개 + 탄산M 1개) / 6000원 / 무배",
-      "ViewCount": 327,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-27T00:08:00",
-      "GetUrl": "https://kko.to/Zc7fbuPThT",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T00:22:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097028?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097045,
       "Title": "[쿠팡] 애플망고 다이스 / 1kg / 3개 / 8,350원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T11:03:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098933?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15099041,
+      "Title": "[기타] 고래잇페스타 룰렛쿠폰",
+      "ViewCount": 1061,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-28T11:04:00",
+      "GetUrl": "https://eapp.emart.com/roulette/detail/2701_grt_rl1.do",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-28T11:23:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099041?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
