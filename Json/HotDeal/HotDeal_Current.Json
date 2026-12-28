@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-28 21:03:09",
+  "created_date": "2026-12-28 21:03:11",
   "list": [
-    {
-      "No": 15097857,
-      "Title": "[기타] 데자와 밀크티 스틱 / 20개입+머들러,메모지 / 7,840원",
-      "ViewCount": 661,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-27T17:04:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xnORvSzy\r\nhttps://shopping.naver.com/bridge/s/xnORvSzy",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-27T19:03:49",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15097857?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15097772,
       "Title": "[기타] 연세 알파CD 레몬워터 / 24개입, 1개 / 8720원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-28T21:03:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100149?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100102,
+      "Title": "[쿠팡] 유한락스 멀티액션 락스와세제 고농축 다목적세정용 / 755ml / 2420원",
+      "ViewCount": 753,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-28T20:20:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9816570226&itemId=26050516867&vendorItemId=89113659749&traceid=V0-153-f2e31ce46db0e970&requestid=20261228202321788106393029&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-28T21:03:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100102?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
