@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 18:14:25",
+  "created_date": "2026-12-29 18:44:26",
   "list": [
-    {
-      "No": 15099229,
-      "Title": "[쿠팡] EBISU 프리미엄 케어 6열 레귤러 칫솔 단단한 모 랜덤발송 / 1개입, 4개 / 8010원 / 와우무배",
-      "ViewCount": 672,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-28T12:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQc1iPIjzo",
-      "SentDate": "2026-12-28T13:33:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099229?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099211,
       "Title": "[쿠팡] 용각산 목캔디 / 100g / 10개 / 19440원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T18:14:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101837?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101870,
+      "Title": "[떠리몰] 마시는 요거트 / 1.8L x 2팩 / 7990원 / 무료배송",
+      "ViewCount": 512,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-29T18:06:00",
+      "GetUrl": "https://thirtymall.com/detail?id=137184496",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D137184496",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T18:44:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101870?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
