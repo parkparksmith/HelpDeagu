@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:35:12",
+  "created_date": "2026-12-29 11:35:19",
   "list": [
-    {
-      "No": 15098862,
-      "Title": "[쿠팡] 프릴 알로에베라 주방세제 1L 1개 / 2,700원",
-      "ViewCount": 859,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-28T09:57:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jP2jkx0UsC",
-      "SentDate": "2026-12-28T10:13:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098862?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098811,
       "Title": "[쿠팡] 바겐슈타이거 연마제 없는 스텐 사각트레이세트 PC커버, 소밧드 + 랙 + 트 2세트 / 15,430원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8283886435&itemId=23884357724&vendorItemId=90907192579&traceid=V0-153-a2bea923878776e1&requestid=20261229113513203225657767&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-29T11:35:12",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100823?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100821,
+      "Title": "[기타] 담양장터 30%쿠폰 재입고 신규적립금2천원 특등급 쌀 / 25,300원",
+      "ViewCount": 3232,
+      "LikeCount": 69,
+      "WroteDate": "2026-12-29T10:04:00",
+      "GetUrl": "https://naver.me/IDksgKAN",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T11:35:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100821?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
