@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 17:04:25",
+  "created_date": "2026-12-29 17:04:30",
   "list": [
-    {
-      "No": 15099135,
-      "Title": "[네이버] 글로벌나이프 3종세트 / 159,080원 / 적립금 26,855원",
-      "ViewCount": 553,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-28T11:50:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/IFEJE2ma\r\nhttps://shopping.naver.com/bridge/s/IFEJE2ma",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T13:03:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099135?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15099273,
       "Title": "[쿠팡] 마루코메 요리정의 맛 / 24개입 / 4개 / 13,860원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T17:04:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101530?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101712,
+      "Title": "[기타] 트레이더스 오프 조셉조셉 샐러드스피너 4p세트 / 11,400원",
+      "ViewCount": 788,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-29T16:44:00",
+      "GetUrl": "https://emart.kr/17t2Q\r\nhttps://m.brand.naver.com/josephjoseph/products/6141713616",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T17:04:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101712?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
