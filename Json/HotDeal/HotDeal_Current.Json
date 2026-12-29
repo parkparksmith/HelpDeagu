@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 20:24:26",
+  "created_date": "2026-12-29 20:24:28",
   "list": [
-    {
-      "No": 15099568,
-      "Title": "[기타] 벨지오 부라타 / 1볼 113g x 5개 / 15900원 / 무료배송",
-      "ViewCount": 825,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-28T15:18:00",
-      "GetUrl": "https://thirtymall.com/detail?id=122173720",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D122173720",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T16:03:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099568?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099652,
       "Title": "[기타] 간편하게 바삭‚ 유린기 / 5,990원 / 쿠폰랜덤",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jSoaZLQXcG",
       "SentDate": "2026-12-29T20:24:26",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102080?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101904,
+      "Title": "[쿠팡] 식자재왕 파스타 비노 링귀니 / 500g 4개 / 5,680원",
+      "ViewCount": 797,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-29T18:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jSg2wqDjHg",
+      "SentDate": "2026-12-29T20:24:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101904?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
