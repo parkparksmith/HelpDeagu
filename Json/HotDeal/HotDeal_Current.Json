@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:37:05",
+  "created_date": "2026-12-29 11:37:10",
   "list": [
-    {
-      "No": 15098566,
-      "Title": "쿠팡)청우 참소라형 과자, 120g, 8개 5400원",
-      "ViewCount": 1062,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-28T03:07:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jP2s0m2Foq",
-      "SentDate": "2026-12-28T10:15:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098566?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15098505,
       "Title": "네이버 경유)헤드스파7 파란눈 트리트먼트 7920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRNbNjuZfU",
       "SentDate": "2026-12-29T11:37:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100588?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15100578,
+      "Title": "[쿠팡] 흔드는 어린이 핫팩, 40개 / 6,870원",
+      "ViewCount": 3741,
+      "LikeCount": 45,
+      "WroteDate": "2026-12-29T07:06:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jRNb8UzMPI",
+      "SentDate": "2026-12-29T11:37:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100578?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
