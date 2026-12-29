@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:36:56",
+  "created_date": "2026-12-29 11:37:01",
   "list": [
-    {
-      "No": 15098602,
-      "Title": "쿠팡)햇반컵반 스팸마요 덮밥 5개 9,750원",
-      "ViewCount": 2361,
-      "LikeCount": 35,
-      "WroteDate": "2026-12-28T07:02:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jP2r3q0nXU",
-      "SentDate": "2026-12-28T10:15:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098602?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15098594,
       "Title": "쿠팡)해태 자유시간 미니 로얄밀크티맛 300g 1개 5,470원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRNa7AbgDQ",
       "SentDate": "2026-12-29T11:36:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100596?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15100589,
+      "Title": "[지마켓] 네파 키즈 겨울 신상 파격특가 BEST. 85% / 33,320",
+      "ViewCount": 7472,
+      "LikeCount": 71,
+      "WroteDate": "2026-12-29T07:18:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1896130592",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1896130592",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T11:37:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100589?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
