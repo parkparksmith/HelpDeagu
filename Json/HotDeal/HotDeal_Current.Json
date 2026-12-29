@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:34:35",
+  "created_date": "2026-12-29 11:34:38",
   "list": [
-    {
-      "No": 15098420,
-      "Title": "네이버 지금배달)50% 쿠폰사용시 콘푸라이트 600g 1,940원 / 3개 5,840원",
-      "ViewCount": 753,
-      "LikeCount": 12,
-      "WroteDate": "2026-12-27T23:59:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xk9vI7Xx\r\nhttps://shopping.naver.com/bridge/s/xk9vI7Xx\r\nhttps://naver.me/GB3wSXXv",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T00:04:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098420?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098444,
       "Title": "[기타] 이마트몰 쿠폰 받으세요",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6538434553&itemId=28005634902&vendorItemId=94963079732&traceid=V0-153-0660c01be21ebedf&requestid=20261229005319007234480473&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-29T11:34:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100499?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15100994,
+      "Title": "[쿠팡] 쿠첸 brain 풀스테인리스 듀얼프레셔 IH 전기압력밥솥 / 6인용 / 156,990원",
+      "ViewCount": 1216,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-29T11:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jRM0WjCO8O",
+      "SentDate": "2026-12-29T11:34:38",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100994?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
