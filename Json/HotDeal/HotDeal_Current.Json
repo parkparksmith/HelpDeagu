@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:34:43",
+  "created_date": "2026-12-29 11:34:50",
   "list": [
-    {
-      "No": 15098426,
-      "Title": "요기요) 이번주도 400포 받으세요",
-      "ViewCount": 648,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-28T00:00:00",
-      "GetUrl": "https://ws.yogiyo.co.kr/f9uaei\r\nhttps://ws.yogiyo.co.kr/f9uaeid",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T00:23:51",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098426?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098446,
       "Title": "[기타] 카카오멤버십 1개월 무료 이용권 / 무료",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRM1fYIsmG",
       "SentDate": "2026-12-29T11:34:42",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100991?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100954,
+      "Title": "[네이버] 앙블랑 인디핑크 휴대용 물티슈 / 12팩 / 4,900원 / 네멤무배",
+      "ViewCount": 1068,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-29T11:02:00",
+      "GetUrl": "https://m.brand.naver.com/enblanc/products/13971930801",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T11:34:49",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100954?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
