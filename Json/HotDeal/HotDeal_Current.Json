@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 14:54:25",
+  "created_date": "2026-12-29 15:04:26",
   "list": [
-    {
-      "No": 15099172,
-      "Title": "[쿠팡] 아지노모토 맛소금 / 60g, 4개 / 4,300원",
-      "ViewCount": 804,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-28T12:09:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQaUkIWsCq",
-      "SentDate": "2026-12-28T12:23:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099172?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099153,
       "Title": "[쿠팡] 구마노유지 금목서 핸드크림 / 80g / 2개 / 6000원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jR0AzXo1L2",
       "SentDate": "2026-12-29T14:54:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101410?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101440,
+      "Title": "[쿠팡] 파스타 접시 4개 / 9,840원",
+      "ViewCount": 1234,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-29T14:49:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jR1jgBIStw",
+      "SentDate": "2026-12-29T15:04:25",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101440?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
