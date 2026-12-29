@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 13:44:25",
+  "created_date": "2026-12-29 13:44:27",
   "list": [
-    {
-      "No": 15098918,
-      "Title": "쿠팡)머쉬룸 크림 컵수프, 20g, 6개 6960원",
-      "ViewCount": 757,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-28T10:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jP24YJcgPA",
-      "SentDate": "2026-12-28T11:23:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098918?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098896,
       "Title": "트레이더스 오프) 동결건조 프렌치어니언스프 10.9g*12개 3980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRVAhl83H2",
       "SentDate": "2026-12-29T13:44:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101262?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101104,
+      "Title": "[네이버] 옵티프리 공식스토어 에이오셉 / 360ml 1개 + 익스프레스 470ml 1개 / 17,900원",
+      "ViewCount": 734,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-29T12:04:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/5wrR3mn2\r\nhttps://shopping.naver.com/bridge/s/5wrR3mn2",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T13:44:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101104?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
