@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 17:14:26",
+  "created_date": "2026-12-29 17:24:30",
   "list": [
-    {
-      "No": 15099215,
-      "Title": "[쿠팡] 마토메쥬 묶음 머리 스틱 왁스 스트롱 홀드 / 13g / 3개 / 10600원 / 와우무배",
-      "ViewCount": 519,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-28T12:28:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQcjKEoMvI",
-      "SentDate": "2026-12-28T13:13:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099215?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099281,
       "Title": "[기타] 산해직송 가정용 시나노골드사과 미니 / 2키로 / 1900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T17:14:26",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101720?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101791,
+      "Title": "[토스] 뚜레쥬르 50% 12/31 (3만이상 1.5만)",
+      "ViewCount": 662,
+      "LikeCount": 39,
+      "WroteDate": "2026-12-29T17:17:00",
+      "GetUrl": "https://m.tlj.co.kr:8008/community/event_tpl/view.asp?eventkey=922",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T17:24:29",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101791?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
