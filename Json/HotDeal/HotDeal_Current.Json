@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:36:00",
+  "created_date": "2026-12-29 11:36:09",
   "list": [
-    {
-      "No": 15098646,
-      "Title": "[쿠팡] 포카칩 오리온 황치즈, 60g, 10개 10,260원 /",
-      "ViewCount": 698,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-28T07:53:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9702148649&itemId=29192638798&vendorItemId=96113422783&traceid=V0-153-f49bcc8f5087517f&requestid=20261228101433723235558878&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-28T10:14:33",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098646?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15098645,
       "Title": "[쿠팡] 생활공작소 식기세척기 세제 60p 1개 4,970원 /",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRM6Z15qeG",
       "SentDate": "2026-12-29T11:36:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100734?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15100718,
+      "Title": "[네이버] 상생페스타 50%쿠폰 받으세요 / 10시 오픈",
+      "ViewCount": 4876,
+      "LikeCount": 104,
+      "WroteDate": "2026-12-29T09:22:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://app.shopping.naver.com/bridge/s/GXFZ663B\r\nhttps://shopping.naver.com/bridge/s/GXFZ663B",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T11:36:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100718?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
