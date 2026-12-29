@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:37:31",
+  "created_date": "2026-12-29 12:24:31",
   "list": [
-    {
-      "No": 15098873,
-      "Title": "[기타] 오케이캐시백)메가 아이스 아메리카노 / 1,500원",
-      "ViewCount": 702,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-28T10:03:00",
-      "GetUrl": "https://m.okcashbag.com/g/w/v2/shopping/group-purchase/1647",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T10:23:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098873?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098610,
       "Title": "쿠팡프레시)참프레 동물복지 인증 우리쌀 치킨텐더 500g 3개 8,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T11:37:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100526?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15101124,
+      "Title": "[기타] 아빠식당 츄러스 / 220g (10개입) / 3725원 / 무배",
+      "ViewCount": 759,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-29T12:15:00",
+      "GetUrl": "https://m.brand.naver.com/papamall/products/8230298871",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T12:24:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101124?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
