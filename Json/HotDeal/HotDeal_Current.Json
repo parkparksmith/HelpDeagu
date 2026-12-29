@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 15:34:25",
+  "created_date": "2026-12-29 16:04:24",
   "list": [
-    {
-      "No": 15099165,
-      "Title": "[쿠팡] 일본 롯데 SASHA 사샤 초콜릿 69g, 10개 / 22900원 / 와우무배",
-      "ViewCount": 793,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-28T12:06:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQaUlSmMdU",
-      "SentDate": "2026-12-28T12:53:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099165?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15099160,
       "Title": "[쿠팡] 일본 롯데 파이노미 초콜릿 과자 파이 대용량 124g / 5400원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T15:34:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101501?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101485,
+      "Title": "[네이버] 피지오겔 페이셜 크림 2개 / 37900원",
+      "ViewCount": 530,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-29T15:11:00",
+      "GetUrl": "https://naver.me/5PWXHs8S",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T16:04:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101485?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
