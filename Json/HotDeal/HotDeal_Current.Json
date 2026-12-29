@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 19:54:32",
+  "created_date": "2026-12-29 20:04:30",
   "list": [
-    {
-      "No": 15099542,
-      "Title": "[기타] LG U+ (회원아니여도됨) 새해맞이 이벤트 / 2027명",
-      "ViewCount": 886,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-28T15:08:00",
-      "GetUrl": "https://app.lguplus.com/apcm/html-push?url=%2Fplus%2Fdetail%2F475",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T15:43:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099542?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099169,
       "Title": "[쿠팡] 칸로 금의 밀크 캔디 진한 사치 / 80g, 6개 / 10610원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jSmJLakFtA",
       "SentDate": "2026-12-29T19:54:30",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102033?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15102053,
+      "Title": "[쿠팡] 엄마 조끼 / 6,930원",
+      "ViewCount": 917,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-29T19:58:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9096906874&itemId=26739907796&vendorItemId=93720275896&traceid=V0-153-6a2772cd5171d17a&requestid=20261229200432257251452698&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-29T20:04:30",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102053?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
