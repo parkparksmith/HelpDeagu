@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 18:44:26",
+  "created_date": "2026-12-29 18:54:28",
   "list": [
-    {
-      "No": 15099211,
-      "Title": "[쿠팡] 용각산 목캔디 / 100g / 10개 / 19440원 / 와우무배",
-      "ViewCount": 726,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-28T12:26:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQcjLhfvtQ",
-      "SentDate": "2026-12-28T14:03:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099211?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099366,
       "Title": "[기타] 덴티스테 치약 / 20g 3개 / 3ml / 2600원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T18:44:25",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101870?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101874,
+      "Title": "[떠리몰] 훈제 족발 / 200g*5팩 / 9900원 / 무료배송",
+      "ViewCount": 674,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-29T18:08:00",
+      "GetUrl": "https://thirtymall.com/detail?id=131703750",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D131703750",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T18:54:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101874?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
