@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:35:33",
+  "created_date": "2026-12-29 11:35:37",
   "list": [
-    {
-      "No": 15098775,
-      "Title": "[네이버] 상생페스타 50% 쿠폰 받으세요 (10시 오픈) /",
-      "ViewCount": 3910,
-      "LikeCount": 100,
-      "WroteDate": "2026-12-28T09:17:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://shopping.naver.com/bridge/s/GEdoNeDi",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T10:13:45",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098775?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098743,
       "Title": "[기타] 고래잇페스타 전단지 /",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRM4ZWGvLw",
       "SentDate": "2026-12-29T11:35:33",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100777?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100774,
+      "Title": "[쿠팡] 모던하우스 와우 자주쓰는 접시, 5개 / 10,130원",
+      "ViewCount": 2686,
+      "LikeCount": 17,
+      "WroteDate": "2026-12-29T09:45:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jRM5iMSx7A",
+      "SentDate": "2026-12-29T11:35:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100774?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
