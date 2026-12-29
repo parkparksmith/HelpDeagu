@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 17:04:30",
+  "created_date": "2026-12-29 17:14:26",
   "list": [
-    {
-      "No": 15099273,
-      "Title": "[쿠팡] 마루코메 요리정의 맛 / 24개입 / 4개 / 13,860원",
-      "ViewCount": 850,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-28T13:00:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jQer29zG5Q",
-      "SentDate": "2026-12-28T13:13:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099273?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15099215,
       "Title": "[쿠팡] 마토메쥬 묶음 머리 스틱 왁스 스트롱 홀드 / 13g / 3개 / 10600원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T17:04:29",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101712?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101720,
+      "Title": "[SSF] 프라다 글로우밤 / 30,810원",
+      "ViewCount": 548,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-29T16:47:00",
+      "GetUrl": "http://ssg.li/gICv7rqU8n",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T17:14:26",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101720?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
