@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:34:50",
+  "created_date": "2026-12-29 11:34:55",
   "list": [
-    {
-      "No": 15098446,
-      "Title": "[기타] 카카오멤버십 1개월 무료 이용권 / 무료",
-      "ViewCount": 526,
-      "LikeCount": 26,
-      "WroteDate": "2026-12-28T00:13:00",
-      "GetUrl": "https://pf.kakao.com/_dsxmxad/coupons/1058959\r\nhttps://kakao.com/_dsxmxad/coupons/1058959",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T00:23:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098446?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098277,
       "Title": "[쿠팡] 이금기 저당굴소스 / 290g / 1개 / 3640원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T11:34:49",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100954?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100895,
+      "Title": "[네멤] 라카 아이팔레트 / 3,000원 / 무배",
+      "ViewCount": 1556,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-29T10:36:00",
+      "GetUrl": "https://naver.me/Gjy0JXuN",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-29T11:34:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100895?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
