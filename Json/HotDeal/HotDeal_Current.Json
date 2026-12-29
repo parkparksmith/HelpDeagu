@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 13:24:24",
+  "created_date": "2026-12-29 13:34:25",
   "list": [
-    {
-      "No": 15099041,
-      "Title": "[기타] 고래잇페스타 룰렛쿠폰",
-      "ViewCount": 1061,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-28T11:04:00",
-      "GetUrl": "https://eapp.emart.com/roulette/detail/2701_grt_rl1.do",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T11:23:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15099041?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098922,
       "Title": "쿠팡)로스티드 어니언 크림 컵수프, 60g, 3개 4720원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T13:24:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101156?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101208,
+      "Title": "[쿠팡] [2개 세트] 니베아 리치 케어 & 컬러 립 스모키 로즈 / 2g / 10560원",
+      "ViewCount": 815,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-29T13:06:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jRT9qt4usK",
+      "SentDate": "2026-12-29T13:34:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101208?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
