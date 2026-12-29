@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 11:35:08",
+  "created_date": "2026-12-29 11:35:12",
   "list": [
-    {
-      "No": 15098869,
-      "Title": "[기타] 카톡선물) 한촌설렁탕 8팩 / 20,900원",
-      "ViewCount": 580,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-28T10:01:00",
-      "GetUrl": "https://kko.to/C6IuevC11Y",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T10:13:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098869?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098862,
       "Title": "[쿠팡] 프릴 알로에베라 주방세제 1L 1개 / 2,700원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-29T11:35:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100832?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15100823,
+      "Title": "[쿠팡] 베네통키즈 아동용 퀄팅 보냉 크로스백 QCBGP1441 / 7,830원",
+      "ViewCount": 2364,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-29T10:05:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8283886435&itemId=23884357724&vendorItemId=90907192579&traceid=V0-153-a2bea923878776e1&requestid=20261229113513203225657767&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-29T11:35:12",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100823?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
