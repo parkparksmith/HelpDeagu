@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 13:34:25",
+  "created_date": "2026-12-29 13:44:25",
   "list": [
-    {
-      "No": 15098922,
-      "Title": "쿠팡)로스티드 어니언 크림 컵수프, 60g, 3개 4720원",
-      "ViewCount": 765,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-28T10:22:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jP24X2eZTU",
-      "SentDate": "2026-12-28T11:23:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15098922?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15098918,
       "Title": "쿠팡)머쉬룸 크림 컵수프, 20g, 6개 6960원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jRT9qt4usK",
       "SentDate": "2026-12-29T13:34:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101208?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15101262,
+      "Title": "[쿠팡] 오뚜기 컵밥 톡톡김치알밥 / 12개 / 18,690원",
+      "ViewCount": 651,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-29T13:29:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jRVAhl83H2",
+      "SentDate": "2026-12-29T13:44:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101262?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
