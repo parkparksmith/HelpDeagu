@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:29:12",
+  "created_date": "2026-12-30 10:29:16",
   "list": [
-    {
-      "No": 15100832,
-      "Title": "[몽베스트] 블랜딩 콤부차 달콤 40스틱 4가지맛, 10개입, 4개 / 2,000원 / 무배",
-      "ViewCount": 1310,
-      "LikeCount": 21,
-      "WroteDate": "2026-12-29T10:08:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5jXRMYDk\r\nhttps://shopping.naver.com/bridge/s/5jXRMYDk",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:35:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100832?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100823,
       "Title": "[쿠팡] 베네통키즈 아동용 퀄팅 보냉 크로스백 QCBGP1441 / 7,830원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jTne4MuqoC",
       "SentDate": "2026-12-30T10:29:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102516?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15102515,
+      "Title": "[쿠팡] 베베쥬 오운 터틀넥 티셔츠 / 4920원",
+      "ViewCount": 2742,
+      "LikeCount": 12,
+      "WroteDate": "2026-12-30T00:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTnfp4GMmG",
+      "SentDate": "2026-12-30T10:29:16",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102515?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
