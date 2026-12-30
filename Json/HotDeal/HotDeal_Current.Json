@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 11:06:58",
+  "created_date": "2026-12-30 11:16:55",
   "list": [
-    {
-      "No": 15100718,
-      "Title": "[네이버] 상생페스타 50%쿠폰 받으세요 / 10시 오픈",
-      "ViewCount": 4876,
-      "LikeCount": 104,
-      "WroteDate": "2026-12-29T09:22:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://app.shopping.naver.com/bridge/s/GXFZ663B\r\nhttps://shopping.naver.com/bridge/s/GXFZ663B",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:36:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100718?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15100639,
       "Title": "[쿠팡] 대형 마우스패드 2개 / 5400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8826288636&itemId=25720094938&vendorItemId=85068267775&traceid=V0-153-5a90cb87101a21ed&requestid=20261230103111670295522564&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-30T11:06:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102510?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15103007,
+      "Title": "[기타] 유기농 100% 레몬즙 / 20g 14포, 1개 / 2,000원",
+      "ViewCount": 783,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-30T11:01:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xfbvAOIN\r\nhttps://shopping.naver.com/bridge/s/xfbvAOIN",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T11:16:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103007?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
