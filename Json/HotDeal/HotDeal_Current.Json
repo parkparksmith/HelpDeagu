@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:47:06",
+  "created_date": "2026-12-30 10:56:55",
   "list": [
-    {
-      "No": 15100736,
-      "Title": "[지마켓] 퍼실 딥클린 세탁세제 2L*3(파워젤) / 17,580원",
-      "ViewCount": 869,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-29T09:32:00",
-      "GetUrl": "https://emart.kr/1o9Jg",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:35:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100736?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15100734,
       "Title": "[쿠팡] 모던하우스 원형접시 4종 세트 / 9950원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:47:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102736?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15102803,
+      "Title": "[뷰리티] 톰 글로우 레이어링 앰플 미스트 (73.8ml) / 7,900원 / 두개이상 무배",
+      "ViewCount": 576,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-30T09:40:00",
+      "GetUrl": "https://vurity.kr/products/03de097d-3f5b-47e5-9970-12339ecdfdcd",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T10:56:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102803?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
