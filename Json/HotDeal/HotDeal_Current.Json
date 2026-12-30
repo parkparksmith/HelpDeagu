@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:28:20",
+  "created_date": "2026-12-30 10:28:27",
   "list": [
-    {
-      "No": 15100462,
-      "Title": "카카오페이) 12월 첫결제 100원딜(메가,컴포즈)",
-      "ViewCount": 604,
-      "LikeCount": 67,
-      "WroteDate": "2026-12-29T00:05:00",
-      "GetUrl": "https://link.kakaopay.com/__/nqtoX2N\r\nhttps://link.kakaopay.com/__/auWAjbm",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T00:13:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100462?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100469,
       "Title": "[네이버] 지금배달 이마트몰, 트레이더스 / 30% 쿠폰 각 3장",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9536213705&itemId=22524815698&vendorItemId=96161732289&traceid=V0-153-fdd55059b294b466&requestid=20261230102820882265737237&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-30T10:28:19",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102631?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15102622,
+      "Title": "[기타] gs프레시 전단지",
+      "ViewCount": 1993,
+      "LikeCount": 46,
+      "WroteDate": "2026-12-30T07:50:00",
+      "GetUrl": "https://abr.ge/29pmwpw",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T10:28:27",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102622?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
