@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 15:06:57",
+  "created_date": "2026-12-30 15:36:56",
   "list": [
-    {
-      "No": 15101151,
-      "Title": "[지그재그] 누즈 무스 립추얼 / 누즈 케어 립추얼 / 3000원 / 무배",
-      "ViewCount": 632,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-29T12:26:00",
-      "GetUrl": "https://s.zigzag.kr/is1W53bh7l\r\nhttps://s.zigzag.kr/qa89FSoEtA",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T13:04:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101151?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101141,
       "Title": "[무신사] 무지개맨션 오브제 리퀴드 2종 택1 / 타이 업 커버 틴트 3종 택1 / 3000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T15:06:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103450?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103541,
+      "Title": "롯데홈쇼핑몰) 중목양말 3색 20켤레 7,900원 (무배)",
+      "ViewCount": 798,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-30T15:05:00",
+      "GetUrl": "https://m.lotteimall.com/common/appLoader.lotte?storeYn=N&returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301\r\nhttps://m.lotteimall.com/common/appLoader.lotte?storeYn=N&returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301&qlog=1804_a015&dispAdutCd=1804_a015\r\nhttps://m.lotteimall.com/common/appLoader.lotte?storeYn=N&#38;returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301&#38;qlog=1804_a015&#38;dispAdutCd=1804_a015",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T15:36:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103541?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
