@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-29 23:04:25",
+  "created_date": "2026-12-30 10:27:14",
   "list": [
-    {
-      "No": 15100008,
-      "Title": "[쿠팡] 르포스 남자 기모 레깅스 타이즈 내복 하의 2p / 12,000원 / 오름",
-      "ViewCount": 601,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-28T19:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8409693636&itemId=24314778630&vendorItemId=91330589945&traceid=V0-153-dc22bd597aead3d8&requestid=20261228193320669204059330&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-28T20:33:07",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100008?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100025,
       "Title": "[톡딜] 생활공작소 고무장갑 / 3개 / 5940원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9552651720&itemId=28530861770&vendorItemId=95476677336&traceid=V0-153-db7d70d26bb01061&requestid=20261229224441941324908500&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-29T23:04:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102341?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15102831,
+      "Title": "[이마트] 클래식 하트 우쿨렐레 / 4,130원",
+      "ViewCount": 1300,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-30T09:53:00",
+      "GetUrl": "http://ssg.li/sktcN0VhBT",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T10:27:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102831?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
