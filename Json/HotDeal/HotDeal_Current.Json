@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 14:56:57",
+  "created_date": "2026-12-30 14:57:00",
   "list": [
-    {
-      "No": 15100526,
-      "Title": "[네이버] 러브하우스365 2027 데스크 캘린더 치이카와 먼작귀, 탁상형 / 7,900원",
-      "ViewCount": 2622,
-      "LikeCount": 27,
-      "WroteDate": "2026-12-29T01:35:00",
-      "GetUrl": "https://naver.me/5c8RkcAg",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:37:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100526?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15101124,
       "Title": "[기타] 아빠식당 츄러스 / 220g (10개입) / 3725원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T14:56:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103422?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103507,
+      "Title": "[쿠팡] 코겔 조리용 찜기 1인 세트 22cm / 2개 / 9,900원",
+      "ViewCount": 917,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-30T14:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTGnHHHlcW",
+      "SentDate": "2026-12-30T14:57:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103507?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
