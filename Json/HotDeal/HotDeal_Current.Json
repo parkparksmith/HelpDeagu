@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 20:37:01",
+  "created_date": "2026-12-30 21:16:56",
   "list": [
-    {
-      "No": 15101289,
-      "Title": "[쿠팡] 네이처리퍼블릭 내추럴 메이드 데이 립 마스크, 핑크 / 12g, 1개 / 3220원",
-      "ViewCount": 870,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-29T13:40:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8991793897&itemId=26339714740&vendorItemId=93316816995&traceid=V0-153-540996362cee4e59&requestid=20261229134442916024447731&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-29T15:04:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101289?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101462,
       "Title": "[기타] 산해직송 시나노골드 가정용 꼬마과 / 2kg / 1900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T20:37:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104106?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104023,
+      "Title": "[쿠팡] 바세린 립 테라피 립밤, 로지립스 / 7g 3개 / 5,800원",
+      "ViewCount": 751,
+      "LikeCount": 4,
+      "WroteDate": "2026-12-30T19:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7673486&itemId=15596644309&vendorItemId=94055186966&traceid=V0-153-c76af78e8a7d53b8&requestid=20261230194709238153222915&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-30T21:16:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104023?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
