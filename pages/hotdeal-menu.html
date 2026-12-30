@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>핫딜 - 실시간 핫딜, 오늘의 핫딜 모음</title>
+    <meta name="description" content="지금 올라온 실시간 핫딜과 날짜별 오늘의 핫딜을 한곳에서 확인하세요.">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="../css/common.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header class="app-header">
+            <div class="title-with-logo">
+                <img src="../LOGO1.png" alt="Logo" class="header-logo">
+                <h1>핫딜</h1>
+            </div>
+            <a href="../index.html" id="back-btn">
+                <span class="material-icons-round">arrow_back</span>
+                메인으로
+            </a>
+        </header>
+
+        <main class="view active">
+            <div class="card-grid">
+                <a href="hotdeal-live.html" class="menu-card">
+                    <div class="icon-box">
+                        <span class="material-icons-round">bolt</span>
+                    </div>
+                    <h2>실시간 핫딜</h2>
+                    <p>방금 올라온 핫딜을 최신순으로 확인</p>
+                </a>
+
+                <a href="hotdeal.html" class="menu-card">
+                    <div class="icon-box">
+                        <span class="material-icons-round">local_fire_department</span>
+                    </div>
+                    <h2>오늘의 핫딜</h2>
+                    <p>날짜별로 모아 보는 초특가 쇼핑 정보</p>
+                </a>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

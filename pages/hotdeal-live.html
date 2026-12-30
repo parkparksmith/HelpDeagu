@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실시간 핫딜 - 방금 올라온 초특가 정보</title>
+    <meta name="description" content="방금 올라온 쇼핑 핫딜과 할인 정보를 최신순으로 확인하세요.">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/hotdeal.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container hotdeal-page">
+        <header class="app-header">
+            <div class="title-with-logo">
+                <img src="../LOGO1.png" alt="Logo" class="header-logo">
+                <h1>실시간 핫딜</h1>
+            </div>
+            <a href="hotdeal-menu.html" id="back-btn">
+                <span class="material-icons-round">arrow_back</span>
+                핫딜 메뉴
+            </a>
+        </header>
+
+        <main class="view active">
+            <div class="date-header">
+                <div>
+                    <h2>
+                        <span class="material-icons-round">bolt</span>
+                        <span id="live-count">핫딜</span>
+                    </h2>
+                    <div id="live-updated" class="live-updated"></div>
+                </div>
+                <button id="live-refresh-btn" class="icon-btn" type="button" title="새로고침" aria-label="새로고침">
+                    <span class="material-icons-round">refresh</span>
+                </button>
+            </div>
+
+            <input id="live-search" class="live-search" type="search" placeholder="상품명 검색" aria-label="상품명 검색">
+
+            <div id="live-sorts" class="live-sorts" role="group" aria-label="정렬">
+                <button class="live-sort" type="button" data-sort="latest" aria-pressed="true">최신순</button>
+                <button class="live-sort" type="button" data-sort="likes" aria-pressed="false">좋아요순</button>
+                <button class="live-sort" type="button" data-sort="score" aria-pressed="false" title="조회수와 좋아요를 합산한 인기 점수순">추천순</button>
+            </div>
+
+            <div id="live-filters" class="live-filters" role="group" aria-label="쇼핑몰 필터"></div>
+
+            <div id="live-list" class="live-list"></div>
+
+            <p class="live-notice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다</p>
+        </main>
+    </div>
+
+    <script src="../js/hotdeal-live.js"></script>
+</body>
+
+</html>
