@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:28:32",
+  "created_date": "2026-12-30 10:28:36",
   "list": [
-    {
-      "No": 15100411,
-      "Title": "[네이버] 트레이더스 마미손 고무장갑 / 6입 / 5,340원 / 50쿠폰종료, 유배",
-      "ViewCount": 818,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-28T23:30:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8e4d7Z\r\nhttps://shopping.naver.com/bridge/s/5c8e4d7Z",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T00:33:08",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100411?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100514,
       "Title": "[네이버] 컬리 불맛을 더한 강릉식 짬뽕순두부찌개 / 6,900원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:28:31",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102617?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15102612,
+      "Title": "[쿠팡] 피지 모락셀라 실내건조 냄새제거 세탁세제 화이트머스크향 본품 / 2.1L, 1개 / 12,850원",
+      "ViewCount": 1625,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-30T07:40:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTncrTh9xc",
+      "SentDate": "2026-12-30T10:28:36",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102612?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
