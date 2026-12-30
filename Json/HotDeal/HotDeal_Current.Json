@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 13:06:57",
+  "created_date": "2026-12-30 13:56:56",
   "list": [
-    {
-      "No": 15100589,
-      "Title": "[지마켓] 네파 키즈 겨울 신상 파격특가 BEST. 85% / 33,320",
-      "ViewCount": 7472,
-      "LikeCount": 71,
-      "WroteDate": "2026-12-29T07:18:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=1896130592",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1896130592",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:37:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100589?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15100588,
       "Title": "[쿠팡] 밀레 아동 볼패딩 / 20,420원 / 카드할인",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T13:06:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103275?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103367,
+      "Title": "[쿠팡] 유엔아이 티셔츠 / 4830원",
+      "ViewCount": 693,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-30T13:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTBn1AaOFE",
+      "SentDate": "2026-12-30T13:56:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103367?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
