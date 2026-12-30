@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:29:30",
+  "created_date": "2026-12-30 10:29:36",
   "list": [
-    {
-      "No": 15100794,
-      "Title": "[네이버] 블루본 KF94 블루본 클래식 10매 / 3,900원 !!(초소형~특대형)",
-      "ViewCount": 1526,
-      "LikeCount": 34,
-      "WroteDate": "2026-12-29T09:51:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xPYfVEw0\r\nhttps://shopping.naver.com/bridge/s/xPYfVEw0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:35:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100794?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100777,
       "Title": "[쿠팡] 뉴발란스키즈 아동용 코듀로이 돔형 버킷햇 / 14,850원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:29:29",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102496?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15102480,
+      "Title": "[네이버] 에잇세컨즈 리얼 와이드 데님 / 17000원",
+      "ViewCount": 6100,
+      "LikeCount": 99,
+      "WroteDate": "2026-12-30T00:17:00",
+      "GetUrl": "https://naver.me/xXnRy0J2",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T10:29:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102480?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
