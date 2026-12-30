@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 16:37:01",
+  "created_date": "2026-12-30 17:06:59",
   "list": [
-    {
-      "No": 15101104,
-      "Title": "[네이버] 옵티프리 공식스토어 에이오셉 / 360ml 1개 + 익스프레스 470ml 1개 / 17,900원",
-      "ViewCount": 734,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-29T12:04:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5wrR3mn2\r\nhttps://shopping.naver.com/bridge/s/5wrR3mn2",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T13:44:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101104?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101281,
       "Title": "[쿠팡] 센텔리안24 마데카 인텐시브 리프팅포뮬러 더마마스크 / 10개입, 3박스 / 17400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jTNwQJ7lhk",
       "SentDate": "2026-12-30T16:37:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103689?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103694,
+      "Title": "[기타] 비피 제노비스바질페스토 / 140g / x 6개 / 6990원",
+      "ViewCount": 632,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-30T16:28:00",
+      "GetUrl": "https://thirtymall.com/detail?id=122241651",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D122241651",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T17:06:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103694?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
