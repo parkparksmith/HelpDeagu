@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:29:41",
+  "created_date": "2026-12-30 10:29:45",
   "list": [
-    {
-      "No": 15100774,
-      "Title": "[쿠팡] 모던하우스 와우 자주쓰는 접시, 5개 / 10,130원",
-      "ViewCount": 2686,
-      "LikeCount": 17,
-      "WroteDate": "2026-12-29T09:45:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jRM5iMSx7A",
-      "SentDate": "2026-12-29T11:35:37",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100774?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100765,
       "Title": "[쿠팡] 휠라키즈 아동용 보아 방울 버킷햇 FK3CPE6342X / 13,870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jTnhdhhCZE",
       "SentDate": "2026-12-30T10:29:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102478?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15102475,
+      "Title": "[GS 홈쇼핑] 크리스마스 렌지가능 눈사람컵 2P SET / 5900원",
+      "ViewCount": 4171,
+      "LikeCount": 31,
+      "WroteDate": "2026-12-30T00:14:00",
+      "GetUrl": "https://m.gsshop.com/prd/prd.gs?prdid=1140854990&shareType=url_copy",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gseshop&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gsshop.com%2Fprd%2Fprd.gs%3Fprdid%3D1140854990%26shareType%3Durl_copy",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T10:29:44",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102475?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
