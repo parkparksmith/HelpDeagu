@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 15:36:56",
+  "created_date": "2026-12-30 15:46:56",
   "list": [
-    {
-      "No": 15101141,
-      "Title": "[무신사] 무지개맨션 오브제 리퀴드 2종 택1 / 타이 업 커버 틴트 3종 택1 / 3000원 / 무배",
-      "ViewCount": 828,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-29T12:22:00",
-      "GetUrl": "https://musinsa.onelink.me/PvkC/oihwon30\r\nhttps://musinsa.onelink.me/PvkC/gfk51k3z",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T13:04:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101141?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101134,
       "Title": "[무신사] 무지개맨션 원앤온리 섀도우 / 트위스트 팟 아이팔레트 / 3000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T15:36:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103541?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103442,
+      "Title": "쿠팡) 롯데웰푸드 초코파이 빅사이즈 실속팩 24p, 960g, 1개 6120원",
+      "ViewCount": 818,
+      "LikeCount": 3,
+      "WroteDate": "2026-12-30T14:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8169089818&itemId=28656399305&vendorItemId=95598702160&traceid=V0-153-803a6c43882e40ac&requestid=20261230142728012116406501&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-30T15:46:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103442?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
