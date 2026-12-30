@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 14:57:00",
+  "created_date": "2026-12-30 15:06:55",
   "list": [
-    {
-      "No": 15101124,
-      "Title": "[기타] 아빠식당 츄러스 / 220g (10개입) / 3725원 / 무배",
-      "ViewCount": 759,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-29T12:15:00",
-      "GetUrl": "https://m.brand.naver.com/papamall/products/8230298871",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T12:24:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101124?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101165,
       "Title": "[쿠팡] 쿠첸 브레인 IH 전기압력밥솥 / 6인용 / 142,630원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jTGnHHHlcW",
       "SentDate": "2026-12-30T14:57:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103507?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103511,
+      "Title": "[쿠팡] 도루코 리필 양면날 ST-300 / 10개입 / 6,000원",
+      "ViewCount": 1159,
+      "LikeCount": 2,
+      "WroteDate": "2026-12-30T14:55:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTGn1ywiM8",
+      "SentDate": "2026-12-30T15:06:55",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103511?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
