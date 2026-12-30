@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 18:56:56",
+  "created_date": "2026-12-30 19:56:56",
   "list": [
-    {
-      "No": 15101336,
-      "Title": "[기타] 베베앙 물티슈 캡형 / 75평량 70매 총20팩 / 10,500원 / (상생쿠폰필요)",
-      "ViewCount": 755,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-29T14:01:00",
-      "GetUrl": "https://naver.me/GXFZ2IO8",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T14:34:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101336?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101198,
       "Title": "[쿠팡] 비오레 U 키친 젤 핸드 솝 / 250ml / 3개 / 10510원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T18:56:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103897?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104024,
+      "Title": "[쿠팡] 풀무원 소고기버섯 비빔밥 / 424g 3개 / 9,900원",
+      "ViewCount": 1064,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-30T19:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jT062zCLC0",
+      "SentDate": "2026-12-30T19:56:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104024?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
