@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:28:06",
+  "created_date": "2026-12-30 10:28:10",
   "list": [
-    {
-      "No": 15100364,
-      "Title": "[네이버] 이마트 듀라셀 디럭스 건전지 AAA / 16입/AA 16입 / 4,950원",
-      "ViewCount": 676,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-28T23:00:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/5c8e4d7Z\r\nhttps://shopping.naver.com/bridge/s/5c8e4d7Z",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T23:23:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100364?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100381,
       "Title": "[쿠팡] 미닉스 더 플렌더 mini 건조분쇄 음식물처리기 / 256,160원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:28:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102655?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15102653,
+      "Title": "[쿠팡] 참크래커, 280g, 8개 / 16,480원",
+      "ViewCount": 529,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-30T08:14:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTnayd5nO0",
+      "SentDate": "2026-12-30T10:28:10",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102653?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
