@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 16:36:56",
+  "created_date": "2026-12-30 16:37:01",
   "list": [
-    {
-      "No": 15101262,
-      "Title": "[쿠팡] 오뚜기 컵밥 톡톡김치알밥 / 12개 / 18,690원",
-      "ViewCount": 651,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-29T13:29:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jRVAhl83H2",
-      "SentDate": "2026-12-29T13:44:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101262?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101104,
       "Title": "[네이버] 옵티프리 공식스토어 에이오셉 / 360ml 1개 + 익스프레스 470ml 1개 / 17,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T16:36:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103660?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103689,
+      "Title": "[쿠팡] 무지개맨션 타이 업 커버 립틴트 / 6g / 1개 / 3,000원",
+      "ViewCount": 1169,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-30T16:27:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTNwQJ7lhk",
+      "SentDate": "2026-12-30T16:37:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103689?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
