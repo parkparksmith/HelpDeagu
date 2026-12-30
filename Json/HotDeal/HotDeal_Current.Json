@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:27:57",
+  "created_date": "2026-12-30 10:28:01",
   "list": [
-    {
-      "No": 15100307,
-      "Title": "[지마켓] 삼다수 / 500ml / 40개 / 12960원",
-      "ViewCount": 892,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-28T22:22:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=2315170237",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2315170237",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-28T23:03:10",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100307?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100374,
       "Title": "[기타] 어제 못사신분 재입고 됐어요 2가지 / 4100원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:27:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102688?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15102656,
+      "Title": "[쿠팡] 바겐슈타이거 인덕션 포쿠스 IH 티타늄코팅 안눌러붙는 계란말이팬16cm 2개 / 18,880원",
+      "ViewCount": 3247,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-30T08:18:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTm9TRxSOi",
+      "SentDate": "2026-12-30T10:28:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102656?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
