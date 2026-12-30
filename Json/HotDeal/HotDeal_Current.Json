@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:28:36",
+  "created_date": "2026-12-30 10:28:40",
   "list": [
-    {
-      "No": 15100514,
-      "Title": "[네이버] 컬리 불맛을 더한 강릉식 짬뽕순두부찌개 / 6,900원 / 무배",
-      "ViewCount": 2288,
-      "LikeCount": 31,
-      "WroteDate": "2026-12-29T01:11:00",
-      "GetUrl": "https://naver.me/FmGosLIw",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:34:32",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100514?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15100499,
       "Title": "[쿠팡] 퀘이커 마시는 오트밀 찰옥수수 / 50g, 20개 / 12,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jTncrTh9xc",
       "SentDate": "2026-12-30T10:28:36",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102612?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15102605,
+      "Title": "[쿠팡] 웅진식품 초록매실 / 500ml, 20개 / 12,600원",
+      "ViewCount": 1485,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-30T07:13:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTncLJgnZs",
+      "SentDate": "2026-12-30T10:28:40",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102605?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
