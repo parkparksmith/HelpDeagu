@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 12:56:56",
+  "created_date": "2026-12-30 12:56:58",
   "list": [
-    {
-      "No": 15100611,
-      "Title": "[쿠팡] 스탠리 퀜처 H2.0 플로우 스테이트 텀블러 플라밍고 1.18L / 23,040원",
-      "ViewCount": 3571,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-29T07:57:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jRNabC134C",
-      "SentDate": "2026-12-29T11:36:43",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100611?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15100602,
       "Title": "[우체국] 달구지 옛날 생(生)막창 500g + 500g / 9,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T12:56:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103250?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15103208,
+      "Title": "[쿠팡] 립아이스 립밤 / 스트로베리 / 3.5g / 2개 / 4370원",
+      "ViewCount": 696,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-30T12:25:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTvFt2VYbY",
+      "SentDate": "2026-12-30T12:56:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103208?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
