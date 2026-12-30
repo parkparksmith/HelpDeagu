@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 22:26:55",
+  "created_date": "2026-12-30 23:17:02",
   "list": [
-    {
-      "No": 15101485,
-      "Title": "[네이버] 피지오겔 페이셜 크림 2개 / 37900원",
-      "ViewCount": 530,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-29T15:11:00",
-      "GetUrl": "https://naver.me/5PWXHs8S",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T16:04:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101485?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101488,
       "Title": "[지마켓] 워크북 한글수학 만3세~6세 단계별 3권 구성 / 17,500원 / 사은품",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T22:26:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104235?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104409,
+      "Title": "[기타] 멜론) 타겟 / 3개월만 / 110원씩",
+      "ViewCount": 506,
+      "LikeCount": 13,
+      "WroteDate": "2026-12-30T22:58:00",
+      "GetUrl": "https://m2.melon.com/onboarding/intro.htm",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-30T23:16:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104409?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
