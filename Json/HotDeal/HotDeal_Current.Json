@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-30 10:29:03",
+  "created_date": "2026-12-30 10:29:12",
   "list": [
-    {
-      "No": 15100855,
-      "Title": "[기타] CGV콤보 (팝콘L 1개 + 탄산M 2개) / 9,000원 / 무배",
-      "ViewCount": 911,
-      "LikeCount": 36,
-      "WroteDate": "2026-12-29T10:17:00",
-      "GetUrl": "https://kko.to/55Abk6bD1G",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T11:34:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15100855?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15100832,
       "Title": "[몽베스트] 블랜딩 콤부차 달콤 40스틱 4가지맛, 10개입, 4개 / 2,000원 / 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-30T10:29:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102590?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15102516,
+      "Title": "[쿠팡] 유라비 아동용 페이 홈 라운드넥 티셔츠 / 5,900원",
+      "ViewCount": 2597,
+      "LikeCount": 10,
+      "WroteDate": "2026-12-30T00:42:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jTne4MuqoC",
+      "SentDate": "2026-12-30T10:29:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102516?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
