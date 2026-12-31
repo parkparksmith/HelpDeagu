@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 12:00:05",
+  "created_date": "2026-12-31 12:20:01",
   "list": [
-    {
-      "No": 15102594,
-      "Title": "[쿠팡] 머리끈 100p / 3990원",
-      "ViewCount": 1155,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-30T06:53:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTnd1r4Kgm",
-      "SentDate": "2026-12-30T10:28:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102594?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15102590,
       "Title": "[지마켓] 삼원농산 새청무 쌀 20kg (10kg/2개) - 2026년산 햅쌀 상등급 / 55,800원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T12:00:05",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105184?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105217,
+      "Title": "[쿠팡] 청정원 직화짜장 분말 / 80g / 4개 / 4,400원",
+      "ViewCount": 730,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-31T12:03:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jU9lZqStMa",
+      "SentDate": "2026-12-31T12:20:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105217?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
