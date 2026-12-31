@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 11:59:59",
+  "created_date": "2026-12-31 12:00:05",
   "list": [
-    {
-      "No": 15102595,
-      "Title": "[쿠팡] 바겐슈타이거 스텐 사각트레이세트 소 2세트 / 15,260원",
-      "ViewCount": 2529,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-30T07:00:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTndH6rwRg",
-      "SentDate": "2026-12-30T10:28:53",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102595?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15102594,
       "Title": "[쿠팡] 머리끈 100p / 3990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T11:59:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105047?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105184,
+      "Title": "[기타] 알부자집 무항생제 계란 중란 / 60구 [30구 x 2판] / 8,900원",
+      "ViewCount": 579,
+      "LikeCount": 9,
+      "WroteDate": "2026-12-31T11:46:00",
+      "GetUrl": "https://egghome.kr/skin-skin8/product/%EC%A4%91%EB%9E%80-%EA%B8%88%ED%8F%AC%EC%A0%88-%ED%95%A0%EC%9D%B8%ED%96%89%EC%82%AC-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EA%B3%84%EB%9E%80-%EC%A4%91%EB%9E%80-60%EA%B5%AC-30%EA%B5%AC-x-2%ED%8C%90-%EC%82%B0%EB%9E%80-%ED%9B%84-%EB%A9%B0%EC%B9%A0%EC%A7%80%EB%82%A8/120/category/1/display/2/?icid=MAIN.product_listmain_1",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T12:00:05",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105184?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
