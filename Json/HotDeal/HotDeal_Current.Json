@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:40:11",
+  "created_date": "2026-12-31 09:40:20",
   "list": [
-    {
-      "No": 15101530,
-      "Title": "[기타] 테일러메이드 RBZ 합피장갑 / 2입(23사이즈) / 9940원",
-      "ViewCount": 748,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-29T15:33:00",
-      "GetUrl": "https://emart.kr/19owe",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T17:04:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101530?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101712,
       "Title": "[기타] 트레이더스 오프 조셉조셉 샐러드스피너 4p세트 / 11,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUkrRHZjwW",
       "SentDate": "2026-12-31T09:40:11",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104524?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15104809,
+      "Title": "[11번가] 파리바게뜨 NO.1 우유식빵 / 2,770원 / 무배 (10분러시/10시오픈)",
+      "ViewCount": 437,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-31T09:14:00",
+      "GetUrl": "http://www.11st.co.kr/products/9785439037/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785439037%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T09:40:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104809?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
