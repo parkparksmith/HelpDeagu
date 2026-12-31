@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 14:09:58",
+  "created_date": "2026-12-31 14:59:58",
   "list": [
-    {
-      "No": 15102480,
-      "Title": "[네이버] 에잇세컨즈 리얼 와이드 데님 / 17000원",
-      "ViewCount": 6100,
-      "LikeCount": 99,
-      "WroteDate": "2026-12-30T00:17:00",
-      "GetUrl": "https://naver.me/xXnRy0J2",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:29:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102480?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15102478,
       "Title": "[쿠팡] 일상을 담은 일회용 치실 고강도 휴대용 대용량 / 600개입 / 19mm / 1개 / 4,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jVbuRpUEqj",
       "SentDate": "2026-12-31T14:09:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105290?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105523,
+      "Title": "[기타] 드시모네 365 / 3박스 / 43250원",
+      "ViewCount": 462,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-31T14:34:00",
+      "GetUrl": "https://link.gmarket.co.kr/ku5x19pL1",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2Fku5x19pL1",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T14:59:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105523?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
