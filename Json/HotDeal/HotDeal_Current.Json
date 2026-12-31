@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:09",
+  "created_date": "2026-12-31 09:41:14",
   "list": [
-    {
-      "No": 15101942,
-      "Title": "[기타] 키즈 수플레얀 가디건 핫딜 / 12,900원",
-      "ViewCount": 641,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-29T18:48:00",
-      "GetUrl": "https://www.uniqlo.com/kr/ko/products/E492130-000/00?colorDisplayCode=07&sizeDisplayCode=130&pldDisplayCode=000&utm_medium=social&utm_source=appshare\r\nhttps://www.uniqlo.com/kr/ko/products/E492130-000/00?colorDisplayCode=07&#38;sizeDisplayCode=130&#38;pldDisplayCode=000&#38;utm_medium=social&#38;utm_source=appshare",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T19:14:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101942?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101944,
       "Title": "[네이버] 신의주 찹쌀 순댓국 / 5,850원 / 무배+천원딜",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYIeiAYJo",
       "SentDate": "2026-12-31T09:41:09",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104694?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104685,
+      "Title": "[쿠팡] 락앤락 스마트 킵 프레쉬 / 760ml 6개 / 8,020원",
+      "ViewCount": 4514,
+      "LikeCount": 24,
+      "WroteDate": "2026-12-31T07:27:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYIyOxwAu",
+      "SentDate": "2026-12-31T09:41:14",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104685?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
