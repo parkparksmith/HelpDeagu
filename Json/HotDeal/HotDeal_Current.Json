@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:14",
+  "created_date": "2026-12-31 09:41:20",
   "list": [
-    {
-      "No": 15101944,
-      "Title": "[네이버] 신의주 찹쌀 순댓국 / 5,850원 / 무배+천원딜",
-      "ViewCount": 595,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-29T18:48:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xrzmZ6pg\r\nhttps://shopping.naver.com/bridge/s/xrzmZ6pg",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T19:24:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101944?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101920,
       "Title": "[쿠팡] YISHENGTOYS 알파벳 사운드북 기린 카드 리더기, 옐로우 / 4080원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYIyOxwAu",
       "SentDate": "2026-12-31T09:41:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104685?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104683,
+      "Title": "[쿠팡] 랩신 풋샴푸 리필 / 400ml 3개 / 6,480원",
+      "ViewCount": 1545,
+      "LikeCount": 20,
+      "WroteDate": "2026-12-31T07:24:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYI2VC3UW",
+      "SentDate": "2026-12-31T09:41:20",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104683?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
