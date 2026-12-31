@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:40:25",
+  "created_date": "2026-12-31 09:40:29",
   "list": [
-    {
-      "No": 15101720,
-      "Title": "[SSF] 프라다 글로우밤 / 30,810원",
-      "ViewCount": 548,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-29T16:47:00",
-      "GetUrl": "http://ssg.li/gICv7rqU8n",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T17:14:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101720?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101791,
       "Title": "[토스] 뚜레쥬르 50% 12/31 (3만이상 1.5만)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T09:40:24",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104806?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104790,
+      "Title": "[네이버] 이마트몰 의성진쌀 10키로 상등급 / 19,980원 / 4만이상무배",
+      "ViewCount": 1680,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-31T09:02:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xm0ASGRd\r\nhttps://shopping.naver.com/bridge/s/xm0ASGRd\r\nhttps://app.shopping.naver.com/bridge/s/FpwEbwfp\r\nhttps://shopping.naver.com/bridge/s/FpwEbwfp",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T09:40:28",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104790?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
