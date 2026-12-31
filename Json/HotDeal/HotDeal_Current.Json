@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:59:58",
+  "created_date": "2026-12-31 10:00:03",
   "list": [
-    {
-      "No": 15102820,
-      "Title": "[쿠팡] 부케가르니 헤어앤바디미스트 바닐라머스크 145ml 1개 / 2,900원 / 품절",
-      "ViewCount": 1258,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-30T09:48:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTm64n4Dee",
-      "SentDate": "2026-12-30T10:27:23",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102820?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102759,
       "Title": "[쿠팡] 추론 비판 독해의 힘 3권 / 13,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYXVi8XIa",
       "SentDate": "2026-12-31T09:59:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104763?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104905,
+      "Title": "[톡딜] 어묵탕 / 3900원 / 10시오픈",
+      "ViewCount": 1306,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-31T09:54:00",
+      "GetUrl": "https://naver.me/5yhTuAiI",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T10:00:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104905?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
