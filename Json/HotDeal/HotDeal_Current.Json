@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 10:09:59",
+  "created_date": "2026-12-31 10:10:01",
   "list": [
-    {
-      "No": 15102747,
-      "Title": "[T데이] 아이디어스 1만원이상 5천원 할인쿠폰",
-      "ViewCount": 1656,
-      "LikeCount": 43,
-      "WroteDate": "2026-12-30T09:13:00",
-      "GetUrl": "https://m.sktmembership.co.kr/l/sxMHQr",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:27:38",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102747?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102712,
       "Title": "[11번가] 메가MGC커피 (ICE) 딸기라떼 / 2,770원 / 무배 (10분러시/10시오픈)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T10:09:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104893?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104803,
+      "Title": "[롯데온] 덴트릭스 키즈칫솔 / 20개 / 13,020원 / 2만무배",
+      "ViewCount": 543,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-31T09:09:00",
+      "GetUrl": "https://on.lotteon.com/v5j9zg7\r\nhttps://lotteon.com/v5j9zg7",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=lotteon&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fon.lotteon.com%2Fv5j9zg7",
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T10:09:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104803?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
