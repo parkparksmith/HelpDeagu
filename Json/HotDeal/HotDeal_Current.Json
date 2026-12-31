@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:42:49",
+  "created_date": "2026-12-31 09:59:58",
   "list": [
-    {
-      "No": 15102822,
-      "Title": "[톡딜] 일리윤 세라마이드 아토 여행용 3종 키트 / 6,900원 / 무배 (10시 오픈)",
-      "ViewCount": 1643,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-30T09:50:00",
-      "GetUrl": "https://store.kakao.com/amorepacific/products/827957906?ref=SHARE",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:27:18",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102822?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102820,
       "Title": "[쿠팡] 부케가르니 헤어앤바디미스트 바닐라머스크 145ml 1개 / 2,900원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYPy0Jt24",
       "SentDate": "2026-12-31T09:42:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104537?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15104763,
+      "Title": "[쿠팡] 오뚜기 토마토 케챂 / 800g / 3,300원",
+      "ViewCount": 552,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-31T08:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYXVi8XIa",
+      "SentDate": "2026-12-31T09:59:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104763?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
