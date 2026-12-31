@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:46",
+  "created_date": "2026-12-31 09:41:50",
   "list": [
-    {
-      "No": 15102080,
-      "Title": "[쿠팡] 넛츠피아 오후에 마카다미아 하루견과 / 20g 25개 / 10,300원",
-      "ViewCount": 1223,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-29T20:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jSoaZLQXcG",
-      "SentDate": "2026-12-29T20:24:26",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102080?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101904,
       "Title": "[쿠팡] 식자재왕 파스타 비노 링귀니 / 500g 4개 / 5,680원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYKVh7P8C",
       "SentDate": "2026-12-31T09:41:46",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104658?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15104655,
+      "Title": "[쿠팡] 세탁조 크리너 세탁기 통세척세제, 15g, 24개 / 4,900원",
+      "ViewCount": 1163,
+      "LikeCount": 23,
+      "WroteDate": "2026-12-31T06:42:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYLeEHXcO",
+      "SentDate": "2026-12-31T09:41:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104655?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
