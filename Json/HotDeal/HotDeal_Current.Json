@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 17:00:01",
+  "created_date": "2026-12-31 17:29:58",
   "list": [
-    {
-      "No": 15103000,
-      "Title": "[기타] 분다버그 데코폰만다린/버건디 크리미소다 / 1+1 / 3,180원",
-      "ViewCount": 803,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-30T10:59:00",
-      "GetUrl": "http://ssg.li/bnytqKd1By\r\nhttp://ssg.li/ps9FJ3ENNG",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T11:36:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103000?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102904,
       "Title": "[쿠팡] 주니 뚜껑일체형 자기주도컵 / 15,750원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jVnE3Tzg4W",
       "SentDate": "2026-12-31T16:59:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105636?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105078,
+      "Title": "[네이버] 클로란 퀴닌두피세럼100ml+샴푸100ml / 100ml+샴푸100ml / 16,000원",
+      "ViewCount": 707,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-31T11:06:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xoG6d2zE\r\nhttps://shopping.naver.com/bridge/s/xoG6d2zE",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T17:29:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105078?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
