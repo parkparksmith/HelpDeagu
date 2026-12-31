@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 12:20:03",
+  "created_date": "2026-12-31 12:20:07",
   "list": [
-    {
-      "No": 15102516,
-      "Title": "[쿠팡] 유라비 아동용 페이 홈 라운드넥 티셔츠 / 5,900원",
-      "ViewCount": 2597,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-30T00:42:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTne4MuqoC",
-      "SentDate": "2026-12-30T10:29:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102516?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15102515,
       "Title": "[쿠팡] 베베쥬 오운 터틀넥 티셔츠 / 4920원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T12:20:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105207?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105245,
+      "Title": "[쿠팡] 바리스타룰스 에스프레소/로어슈거 라떼 / 250ml / 3개 / 3,820원",
+      "ViewCount": 702,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-31T12:15:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jU94uTJVkG",
+      "SentDate": "2026-12-31T12:20:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105245?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
