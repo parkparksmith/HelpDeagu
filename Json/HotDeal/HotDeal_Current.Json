@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 21:39:57",
+  "created_date": "2026-12-31 21:49:58",
   "list": [
-    {
-      "No": 15103359,
-      "Title": "[기타] 금보 국내산 냉장 통닭다리 장각 이북식 찜닭용 / 1kg+1kg 총2kg / 14800원",
-      "ViewCount": 508,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-30T13:34:00",
-      "GetUrl": "https://naver.me/x0OgE6AB",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T14:26:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103359?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15103453,
       "Title": "[쿠팡] 비비고 단짠단짠 김 팝콘 / 80g / 15개 / 8620원 / (1.5이상 무배)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7006313988&itemId=19225632398&vendorItemId=86342273742&traceid=V0-153-ee07ee37c02d3f33&requestid=20261231204010608015278232&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2026-12-31T21:39:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106145?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106003,
+      "Title": "[쿠팡] 에스앤비골든 카레 매운맛 / 220g 2개 / 4,980원 / 와우무배",
+      "ViewCount": 673,
+      "LikeCount": 5,
+      "WroteDate": "2026-12-31T18:54:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=2166512128&itemId=266636515&vendorItemId=87612470706&traceid=V0-153-f8c750fea230d6d7&requestid=20261231190021924015279382&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-31T21:49:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106003?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
