@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 16:19:57",
+  "created_date": "2026-12-31 16:19:59",
   "list": [
-    {
-      "No": 15102736,
-      "Title": "[GS우동앱] 더프레시 사전예약 GSpay 결제시 버드와이저 740ml 개당 / 2,180원",
-      "ViewCount": 694,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-30T09:09:00",
-      "GetUrl": "https://abr.ge/j37j88w",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:47:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102736?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102803,
       "Title": "[뷰리티] 톰 글로우 레이어링 앰플 미스트 (73.8ml) / 7,900원 / 두개이상 무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jVqwoJoin6",
       "SentDate": "2026-12-31T16:19:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105729?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105723,
+      "Title": "[쿠팡] 동원 미니 돈까스 (냉동) / 900g / 2개 / 9,480원",
+      "ViewCount": 594,
+      "LikeCount": 6,
+      "WroteDate": "2026-12-31T16:04:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jVqwpLxDMG",
+      "SentDate": "2026-12-31T16:19:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105723?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
