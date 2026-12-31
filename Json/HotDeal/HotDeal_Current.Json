@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 00:10:05",
+  "created_date": "2027-01-01 00:10:09",
   "list": [
-    {
-      "No": 15103541,
-      "Title": "롯데홈쇼핑몰) 중목양말 3색 20켤레 7,900원 (무배)",
-      "ViewCount": 798,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-30T15:05:00",
-      "GetUrl": "https://m.lotteimall.com/common/appLoader.lotte?storeYn=N&returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301\r\nhttps://m.lotteimall.com/common/appLoader.lotte?storeYn=N&returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301&qlog=1804_a015&dispAdutCd=1804_a015\r\nhttps://m.lotteimall.com/common/appLoader.lotte?storeYn=N&#38;returnUrl=/goods/viewGoodsDetail.lotte?goods_no=5004573895301&#38;qlog=1804_a015&#38;dispAdutCd=1804_a015",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T15:36:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103541?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15103442,
       "Title": "쿠팡) 롯데웰푸드 초코파이 빅사이즈 실속팩 24p, 960g, 1개 6120원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T00:10:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106511?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106493,
+      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
+      "ViewCount": 1652,
+      "LikeCount": 34,
+      "WroteDate": "2027-01-01T00:01:00",
+      "GetUrl": "https://get.toss.im/_m/ZDY6KNS4\r\nhttps://toss.im/_m/ZDY6KNS4",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T00:10:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106493?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
