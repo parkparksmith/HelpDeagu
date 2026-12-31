@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:57",
+  "created_date": "2026-12-31 09:42:02",
   "list": [
-    {
-      "No": 15101918,
-      "Title": "[기타] 순종듀록대패목심 / 350g / 4494원",
-      "ViewCount": 688,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-29T18:33:00",
-      "GetUrl": "http://ssg.li/6Y9uxEgjn9",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T20:54:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101918?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102051,
       "Title": "[쿠팡] 벨르아망 베이비 잔망루피 넥타이 피규어 차량용 방향제, 화이트 머스크 / 4개 / 23,170원 / 품절",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYLKxJ6aa",
       "SentDate": "2026-12-31T09:41:57",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104654?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15104652,
+      "Title": "[쿠팡] 백설 허니머스터드 소스 / 250g 2개 / 2,980원",
+      "ViewCount": 1282,
+      "LikeCount": 24,
+      "WroteDate": "2026-12-31T06:30:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYL57fY4a",
+      "SentDate": "2026-12-31T09:42:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104652?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
