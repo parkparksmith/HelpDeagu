@@ -416,3 +416,49 @@
         display: none;
     }
 }
+
+/* 핫딜 카톡방 배너 (가격 기준표와 같은 모양, 카카오 노랑은 브랜드 색) */
+.kakao-room {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: #fee500;
+    color: #191600;
+    text-decoration: none;
+}
+
+.kakao-room-text {
+    min-width: 0;
+    font-size: 14px;
+}
+
+.kakao-room-text b {
+    margin-right: 6px;
+    font-family: 'Black Han Sans', 'Pretendard', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.kakao-room-btn {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #191600;
+    color: #fee500;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.kakao-room:hover .kakao-room-btn {
+    background: #3a3300;
+}
+
+.kakao-room:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
