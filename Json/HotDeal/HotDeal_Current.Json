@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:33",
+  "created_date": "2026-12-31 09:41:41",
   "list": [
-    {
-      "No": 15102033,
-      "Title": "[쿠팡] 국민. 하나. 삼성. 햇반 / 210g x 36개 / 30,550원",
-      "ViewCount": 485,
-      "LikeCount": 1,
-      "WroteDate": "2026-12-29T19:47:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jSmJLakFtA",
-      "SentDate": "2026-12-29T19:54:30",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102033?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102053,
       "Title": "[쿠팡] 엄마 조끼 / 6,930원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jUYJXio6wu",
       "SentDate": "2026-12-31T09:41:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104668?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104660,
+      "Title": "[쿠팡] 오뚜기 카레 순한맛, 100g, 3개 / 4,470원",
+      "ViewCount": 823,
+      "LikeCount": 14,
+      "WroteDate": "2026-12-31T06:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=4005453&itemId=29054181519&vendorItemId=85067947825&traceid=V0-153-373e5d141938ff0d&requestid=20261231094142192283450162&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2026-12-31T09:41:41",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104660?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
