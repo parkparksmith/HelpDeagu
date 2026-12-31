@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 12:20:01",
+  "created_date": "2026-12-31 12:20:03",
   "list": [
-    {
-      "No": 15102590,
-      "Title": "[지마켓] 삼원농산 새청무 쌀 20kg (10kg/2개) - 2026년산 햅쌀 상등급 / 55,800원",
-      "ViewCount": 1240,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-30T06:49:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4569612034",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569612034",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:29:03",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102590?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15102516,
       "Title": "[쿠팡] 유라비 아동용 페이 홈 라운드넥 티셔츠 / 5,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jU9lZqStMa",
       "SentDate": "2026-12-31T12:20:00",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105217?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15105207,
+      "Title": "[기타] 딸기 1팩 방토1kg / 6990원, 5590원",
+      "ViewCount": 853,
+      "LikeCount": 8,
+      "WroteDate": "2026-12-31T11:55:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/FyA4Dz7L\r\nhttps://shopping.naver.com/bridge/s/FyA4Dz7L",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T12:20:00",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105207?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
