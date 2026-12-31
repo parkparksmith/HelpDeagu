@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:41:01",
+  "created_date": "2026-12-31 09:41:09",
   "list": [
-    {
-      "No": 15101874,
-      "Title": "[떠리몰] 훈제 족발 / 200g*5팩 / 9900원 / 무료배송",
-      "ViewCount": 674,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-29T18:08:00",
-      "GetUrl": "https://thirtymall.com/detail?id=131703750",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D131703750",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T18:54:27",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101874?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101942,
       "Title": "[기타] 키즈 수플레얀 가디건 핫딜 / 12,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T09:41:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104737?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104694,
+      "Title": "[쿠팡] 백설 핫케익믹스 / 500g 2개 / 2,980원",
+      "ViewCount": 2700,
+      "LikeCount": 39,
+      "WroteDate": "2026-12-31T07:35:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYIeiAYJo",
+      "SentDate": "2026-12-31T09:41:09",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104694?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
