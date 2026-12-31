@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 10:10:01",
+  "created_date": "2026-12-31 10:30:00",
   "list": [
-    {
-      "No": 15102712,
-      "Title": "[11번가] 메가MGC커피 (ICE) 딸기라떼 / 2,770원 / 무배 (10분러시/10시오픈)",
-      "ViewCount": 1657,
-      "LikeCount": 20,
-      "WroteDate": "2026-12-30T08:58:00",
-      "GetUrl": "http://www.11st.co.kr/products/9785253743/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785253743%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:27:42",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102712?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102708,
       "Title": "[네이버] 상생페스타 50% 쿠폰 받으세요 / 10시 오픈",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T10:09:59",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104803?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104915,
+      "Title": "[기타] 오케이캐시백) 쿠팡이츠 쿠팡캐시 교환권 / 1만원권 / 9300원 / 무배",
+      "ViewCount": 532,
+      "LikeCount": 7,
+      "WroteDate": "2026-12-31T10:00:00",
+      "GetUrl": "https://m.okcashbag.com/g/w/v2/shopping/group-purchase/1654",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T10:29:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104915?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
