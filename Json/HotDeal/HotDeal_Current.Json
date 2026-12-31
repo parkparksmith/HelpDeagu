@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:40:53",
+  "created_date": "2026-12-31 09:41:01",
   "list": [
-    {
-      "No": 15101870,
-      "Title": "[떠리몰] 마시는 요거트 / 1.8L x 2팩 / 7990원 / 무료배송",
-      "ViewCount": 512,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-29T18:06:00",
-      "GetUrl": "https://thirtymall.com/detail?id=137184496",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D137184496",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T18:44:25",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101870?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101874,
       "Title": "[떠리몰] 훈제 족발 / 200g*5팩 / 9900원 / 무료배송",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T09:40:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104756?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15104737,
+      "Title": "[이마트] 잘풀리는집 리얼실키 미용티슈 / 220매 12입 / 9,500원",
+      "ViewCount": 794,
+      "LikeCount": 18,
+      "WroteDate": "2026-12-31T08:29:00",
+      "GetUrl": "https://emart.kr/163DC",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T09:41:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104737?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
