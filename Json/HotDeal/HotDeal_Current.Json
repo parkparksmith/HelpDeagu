@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:42:45",
+  "created_date": "2026-12-31 09:42:49",
   "list": [
-    {
-      "No": 15102831,
-      "Title": "[이마트] 클래식 하트 우쿨렐레 / 4,130원",
-      "ViewCount": 1300,
-      "LikeCount": 10,
-      "WroteDate": "2026-12-30T09:53:00",
-      "GetUrl": "http://ssg.li/sktcN0VhBT",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T10:27:14",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102831?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102822,
       "Title": "[톡딜] 일리윤 세라마이드 아토 여행용 3종 키트 / 6,900원 / 무배 (10시 오픈)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T09:42:44",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104542?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15104537,
+      "Title": "[쿠팡]락앤락 로즈골드 세라믹 IH 웍 핑크, 프라이팬 28cm 20,230 / 18,830",
+      "ViewCount": 2269,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-31T00:18:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jUYPy0Jt24",
+      "SentDate": "2026-12-31T09:42:48",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104537?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
