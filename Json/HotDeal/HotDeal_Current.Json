@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 09:40:29",
+  "created_date": "2026-12-31 09:40:38",
   "list": [
-    {
-      "No": 15101791,
-      "Title": "[토스] 뚜레쥬르 50% 12/31 (3만이상 1.5만)",
-      "ViewCount": 662,
-      "LikeCount": 39,
-      "WroteDate": "2026-12-29T17:17:00",
-      "GetUrl": "https://m.tlj.co.kr:8008/community/event_tpl/view.asp?eventkey=922",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-29T17:24:29",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15101791?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15101837,
       "Title": "[지마켓] 세타필 로션 / 473ml 3개 118ml로션 2개+50g크림+샤워글러브 / 25,410",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T09:40:28",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104790?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104782,
+      "Title": "[기타] 포멀비 키즈 3in1 복숭아향+사과향 / 1,000ml (2개이상) / 10,950원",
+      "ViewCount": 647,
+      "LikeCount": 11,
+      "WroteDate": "2026-12-31T08:56:00",
+      "GetUrl": "https://emart.kr/165OT",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T09:40:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104782?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
