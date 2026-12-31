@@ -1,18 +1,6 @@
 {
-  "created_date": "2026-12-31 10:00:03",
+  "created_date": "2026-12-31 10:09:59",
   "list": [
-    {
-      "No": 15102759,
-      "Title": "[쿠팡] 추론 비판 독해의 힘 3권 / 13,500원",
-      "ViewCount": 1306,
-      "LikeCount": 35,
-      "WroteDate": "2026-12-30T09:21:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9707289863&itemId=29042112868&vendorItemId=95969221868&traceid=V0-153-2e43d067cea4caa8&requestid=20261230102736217145438392&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-30T10:27:34",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15102759?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15102747,
       "Title": "[T데이] 아이디어스 1만원이상 5천원 할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2026-12-31T10:00:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104905?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15104893,
+      "Title": "[톡딜] 푸짐한 만능어묵 1kg (어묵 + 어묵스프) / 3900원 / 무배 (10시 오픈)",
+      "ViewCount": 1095,
+      "LikeCount": 19,
+      "WroteDate": "2026-12-31T09:50:00",
+      "GetUrl": "https://store.kakao.com/rita/products/827515904?ref=SHARE",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2026-12-31T10:09:59",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104893?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
