@@ -1,30 +1,6 @@
 {
-  "created_date": "2027-01-01 12:00:03",
+  "created_date": "2027-01-01 12:00:05",
   "list": [
-    {
-      "No": 15104683,
-      "Title": "[쿠팡] 랩신 풋샴푸 리필 / 400ml 3개 / 6,480원",
-      "ViewCount": 1545,
-      "LikeCount": 20,
-      "WroteDate": "2026-12-31T07:24:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYI2VC3UW",
-      "SentDate": "2026-12-31T09:41:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104683?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
-    {
-      "No": 15104679,
-      "Title": "[쿠팡] 종로 할머니도 모르는 고추지짐맛의 비밀만두 / 370g, 4개 / 10,280원",
-      "ViewCount": 2535,
-      "LikeCount": 26,
-      "WroteDate": "2026-12-31T07:13:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYJl3fU0i",
-      "SentDate": "2026-12-31T09:41:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104679?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104669,
       "Title": "오름/쿠팡)리큐 퍼퓸파워 올인원 실내건조 캡슐세제 핑크블라썸 45개 6,950원",
@@ -1200,6 +1176,30 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T12:00:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106942?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106939,
+      "Title": "[기타] 이즈니 가염버터 / 10g / 60개입 / 26,130원",
+      "ViewCount": 475,
+      "LikeCount": 10,
+      "WroteDate": "2027-01-01T11:46:00",
+      "GetUrl": "https://naver.me/GprEqm1c",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T12:00:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106939?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106892,
+      "Title": "[쿠팡] 세겹 초코틴인틴 9p / 200g, 2개 / 4,290원",
+      "ViewCount": 872,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-01T11:18:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7737894843&itemId=20993570283&vendorItemId=88057920370&traceid=V0-153-d993c767cfd29d89&requestid=20270101112016755116409442&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-01T12:00:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106892?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
