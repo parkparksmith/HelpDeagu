@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:50:05",
+  "created_date": "2027-01-01 10:00:07",
   "list": [
-    {
-      "No": 15104809,
-      "Title": "[11번가] 파리바게뜨 NO.1 우유식빵 / 2,770원 / 무배 (10분러시/10시오픈)",
-      "ViewCount": 437,
-      "LikeCount": 11,
-      "WroteDate": "2026-12-31T09:14:00",
-      "GetUrl": "http://www.11st.co.kr/products/9785439037/share",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9785439037%2Fshare",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T09:40:20",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104809?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104806,
       "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요 (10시 오픈)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T09:50:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106752?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106762,
+      "Title": "[트레이더스] 스모어 빌리지 키트 / 673g / 4440원",
+      "ViewCount": 904,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-01T09:33:00",
+      "GetUrl": "https://emart.kr/1le1c",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T10:00:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106762?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
