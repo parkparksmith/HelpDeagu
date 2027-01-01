@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:41:19",
+  "created_date": "2027-01-01 09:41:24",
   "list": [
-    {
-      "No": 15103897,
-      "Title": "[기타] 유한락스 제로&클리어 바이칸 기획 / 900ml*2(욕실용) / 14,900 / 오프)",
-      "ViewCount": 582,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-30T18:09:00",
-      "GetUrl": "https://emart.kr/1n5z8",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T18:56:55",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103897?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104024,
       "Title": "[쿠팡] 풀무원 소고기버섯 비빔밥 / 424g 3개 / 9,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jWDCYnHa1I",
       "SentDate": "2027-01-01T09:41:18",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106664?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15106661,
+      "Title": "[쿠팡] 그린핑거포레스트 마일드 너츠 바디워시, 500ml, 1개 / 4,450원",
+      "ViewCount": 1101,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-01T07:19:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jWDDm4Y4Pc",
+      "SentDate": "2027-01-01T09:41:24",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106661?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
