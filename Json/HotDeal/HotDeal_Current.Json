@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 14:10:02",
+  "created_date": "2027-01-01 14:50:08",
   "list": [
-    {
-      "No": 15104559,
-      "Title": "쿠팡) 백설 초코칩쿠키믹스, 290g, 2개 2,980원",
-      "ViewCount": 2536,
-      "LikeCount": 34,
-      "WroteDate": "2026-12-31T00:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7420499538&itemId=18856475595&vendorItemId=3007562504&traceid=V0-153-4af8c9be44458dcb&requestid=20261231094236591179924808&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-31T09:42:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104559?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15104558,
       "Title": "쿠팡)맑은물에 국산콩 100% 촌두부, 550g, 4개 6,560원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T14:10:02",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107118?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107172,
+      "Title": "[쿠팡] 의성군농협 2026년산 햅쌀 바른고을 의성진쌀 백미 상등급, 상등급 / 10kg / 25,980원",
+      "ViewCount": 733,
+      "LikeCount": 7,
+      "WroteDate": "2027-01-01T14:41:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8238734773&itemId=23711550036&vendorItemId=95727010211&traceid=V0-153-2c182cf4b59b860c&requestid=20270101145010071223976945&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-01T14:50:08",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107172?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
