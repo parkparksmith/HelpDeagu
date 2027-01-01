@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 11:20:03",
+  "created_date": "2027-01-01 11:40:02",
   "list": [
-    {
-      "No": 15104694,
-      "Title": "[쿠팡] 백설 핫케익믹스 / 500g 2개 / 2,980원",
-      "ViewCount": 2700,
-      "LikeCount": 39,
-      "WroteDate": "2026-12-31T07:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYIeiAYJo",
-      "SentDate": "2026-12-31T09:41:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104694?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104685,
       "Title": "[쿠팡] 락앤락 스마트 킵 프레쉬 / 760ml 6개 / 8,020원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jWJZRIQT4m",
       "SentDate": "2027-01-01T11:20:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106879?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106880,
+      "Title": "[쿠팡] 키볼리 2way 모던 라이스키퍼 쌀통, 그린, 325 x 288 1개 / 6,910원",
+      "ViewCount": 844,
+      "LikeCount": 3,
+      "WroteDate": "2027-01-01T11:10:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8329261618&itemId=24046813347&vendorItemId=91066895027&traceid=V0-153-ed8b9c3c24e7652a&requestid=20270101112016993322728211&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-01T11:40:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106880?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
