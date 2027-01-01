@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:41:40",
+  "created_date": "2027-01-01 09:41:51",
   "list": [
-    {
-      "No": 15104067,
-      "Title": "[기타] 키즈패딩 / 29900-49900원",
-      "ViewCount": 815,
-      "LikeCount": 15,
-      "WroteDate": "2026-12-30T20:09:00",
-      "GetUrl": "https://www.uniqlo.com/kr/ko/products/E478123-000/00\r\nhttps://www.uniqlo.com/kr/ko/products/E486624-000/00\r\nhttps://www.uniqlo.com/kr/ko/products/E491181-000/00\r\nhttps://www.uniqlo.com",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T20:17:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104067?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104106,
       "Title": "[기타] 오늘은끝.20시27분 롯백 f&b 1만이상 5천할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jWDEy9Wm3U",
       "SentDate": "2027-01-01T09:41:40",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106656?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15106640,
+      "Title": "[오름] 쿠팡] 크라운 인기스낵 세트 / 5950원",
+      "ViewCount": 1269,
+      "LikeCount": 8,
+      "WroteDate": "2027-01-01T05:00:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=324850631&itemId=19533441251&vendorItemId=82139774282&traceid=V0-153-ddfecd83475a0f7e&requestid=20270101094151859235778567&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-01T09:41:50",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106640?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
