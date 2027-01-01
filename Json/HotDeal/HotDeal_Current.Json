@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 11:00:03",
+  "created_date": "2027-01-01 11:20:03",
   "list": [
-    {
-      "No": 15104737,
-      "Title": "[이마트] 잘풀리는집 리얼실키 미용티슈 / 220매 12입 / 9,500원",
-      "ViewCount": 794,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-31T08:29:00",
-      "GetUrl": "https://emart.kr/163DC",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T09:41:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104737?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104694,
       "Title": "[쿠팡] 백설 핫케익믹스 / 500g 2개 / 2,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T11:00:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106835?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106879,
+      "Title": "[쿠팡] 초등폰 사주실분 삼성전자 갤럭시 A18 자급제 SM-A185N / 318,420원",
+      "ViewCount": 748,
+      "LikeCount": 13,
+      "WroteDate": "2027-01-01T11:09:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jWJZRIQT4m",
+      "SentDate": "2027-01-01T11:20:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106879?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
