@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:41:04",
+  "created_date": "2027-01-01 09:41:13",
   "list": [
-    {
-      "No": 15103888,
-      "Title": "[기타] 노브랜드 고래잇페스타 전단지",
-      "ViewCount": 500,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-30T18:04:00",
-      "GetUrl": "https://chatbot.emart.com/flyers",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T18:16:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103888?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15103440,
       "Title": "쿠팡) 몽크슈 저당 저칼로리 만능 감칠맛 굴소스 330g 4140원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T09:41:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106700?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106665,
+      "Title": "오름/쿠팡)케라시스 두피 비듬케어 딥클린 쿨링 단백질 샴푸 600ml 2개 4,760원",
+      "ViewCount": 1850,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-01T07:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jWDCARgaIe",
+      "SentDate": "2027-01-01T09:41:13",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106665?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
