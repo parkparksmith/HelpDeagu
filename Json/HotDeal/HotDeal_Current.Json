@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 14:50:08",
+  "created_date": "2027-01-01 16:10:02",
   "list": [
-    {
-      "No": 15104558,
-      "Title": "쿠팡)맑은물에 국산콩 100% 촌두부, 550g, 4개 6,560원",
-      "ViewCount": 1591,
-      "LikeCount": 18,
-      "WroteDate": "2026-12-31T00:35:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYOVelfdQ",
-      "SentDate": "2026-12-31T09:42:40",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104558?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15104542,
       "Title": "떠리몰)마벨슈슈 내복 5900원(3장 이상 구매 필요)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8238734773&itemId=23711550036&vendorItemId=95727010211&traceid=V0-153-2c182cf4b59b860c&requestid=20270101145010071223976945&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2027-01-01T14:50:08",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107172?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107215,
+      "Title": "[지마켓] 질레트 프로쉴드 면도날 / 16입 / 49,000원 / 카드7%할인 시",
+      "ViewCount": 372,
+      "LikeCount": 10,
+      "WroteDate": "2027-01-01T15:08:00",
+      "GetUrl": "https://link.gmarket.co.kr/Jt3VFtjMu",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Flink.gmarket.co.kr%2FJt3VFtjMu",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T16:10:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107215?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
