@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:41:13",
+  "created_date": "2027-01-01 09:41:19",
   "list": [
-    {
-      "No": 15103440,
-      "Title": "쿠팡) 몽크슈 저당 저칼로리 만능 감칠맛 굴소스 330g 4140원",
-      "ViewCount": 603,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-30T14:18:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9036668110&itemId=26510566340&vendorItemId=93485139746&traceid=V0-153-887eee54300f3a73&requestid=20261230142728116147505808&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-30T18:46:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103440?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15103897,
       "Title": "[기타] 유한락스 제로&클리어 바이칸 기획 / 900ml*2(욕실용) / 14,900 / 오프)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jWDCARgaIe",
       "SentDate": "2027-01-01T09:41:13",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106665?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15106664,
+      "Title": "[쿠팡] 도브 센서티브 모이스처라이징 크림 뷰티 바, 106g, 16개입 / 15,740 초핫딜",
+      "ViewCount": 1984,
+      "LikeCount": 18,
+      "WroteDate": "2027-01-01T07:21:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jWDCYnHa1I",
+      "SentDate": "2027-01-01T09:41:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106664?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
