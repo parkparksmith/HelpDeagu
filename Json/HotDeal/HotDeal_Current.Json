@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 23:30:03",
+  "created_date": "2027-01-01 23:40:09",
   "list": [
-    {
-      "No": 15104960,
-      "Title": "[쿠팡] 롯데 꼬깔콘 트러플베이컨맛 / 68g 4봉 / 3500원",
-      "ViewCount": 661,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-31T10:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9837625966&itemId=29490317385&vendorItemId=96398148798&traceid=V0-153-5fdac7638a8bfcc4&requestid=20261231102007049073950037&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-31T10:49:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104960?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104942,
       "Title": "[쿠팡] 오뚜기 스위트콘 / 340g 3개 / 3,870원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7420499538&itemId=18856475595&vendorItemId=3007562504&traceid=V0-153-4af8c9be44458dcb&requestid=20270101230027420157869518&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2027-01-01T23:30:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107754?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107838,
+      "Title": "[쿠팡] 라꽁비에뜨 AOP 가염버터 / 150g / 11,200원",
+      "ViewCount": 271,
+      "LikeCount": 0,
+      "WroteDate": "2027-01-01T23:38:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jXBzzdxOjA",
+      "SentDate": "2027-01-01T23:40:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107838?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
