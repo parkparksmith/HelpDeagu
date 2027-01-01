@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:40:16",
+  "created_date": "2027-01-01 09:40:36",
   "list": [
-    {
-      "No": 15103689,
-      "Title": "[쿠팡] 무지개맨션 타이 업 커버 립틴트 / 6g / 1개 / 3,000원",
-      "ViewCount": 1169,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-30T16:27:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTNwQJ7lhk",
-      "SentDate": "2026-12-30T16:37:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103689?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15103694,
       "Title": "[기타] 비피 제노비스바질페스토 / 140g / x 6개 / 6990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T09:40:13",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106532?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15106735,
+      "Title": "[트레이더스] 네이처하이크 디스펜서 20L / 7440원!!!",
+      "ViewCount": 1363,
+      "LikeCount": 10,
+      "WroteDate": "2027-01-01T09:08:00",
+      "GetUrl": "https://emart.kr/1iaqY\r\nhttps://emart.kr/1kcr8",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T09:40:35",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106735?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
