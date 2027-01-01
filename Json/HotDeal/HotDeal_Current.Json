@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:43:01",
+  "created_date": "2027-01-01 09:50:05",
   "list": [
-    {
-      "No": 15104524,
-      "Title": "[쿠팡] 다향 1등급 훈제 오리 슬라이스 / 600g, 2개 / 11780원",
-      "ViewCount": 2689,
-      "LikeCount": 38,
-      "WroteDate": "2026-12-31T00:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUkrRHZjwW",
-      "SentDate": "2026-12-31T09:40:11",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104524?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
-    },
     {
       "No": 15104809,
       "Title": "[11번가] 파리바게뜨 NO.1 우유식빵 / 2,770원 / 무배 (10분러시/10시오픈)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T09:43:01",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106548?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15106752,
+      "Title": "[트레이더스] 락앤락 아이스볼메이커 6조 / 5940원",
+      "ViewCount": 594,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-01T09:26:00",
+      "GetUrl": "https://emart.kr/1j15q",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T09:50:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106752?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
