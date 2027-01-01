@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 17:30:03",
+  "created_date": "2027-01-01 18:50:04",
   "list": [
-    {
-      "No": 15104763,
-      "Title": "[쿠팡] 오뚜기 토마토 케챂 / 800g / 3,300원",
-      "ViewCount": 552,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-31T08:47:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYXVi8XIa",
-      "SentDate": "2026-12-31T09:59:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104763?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104905,
       "Title": "[톡딜] 어묵탕 / 3900원 / 10시오픈",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jXaqJX5ASi",
       "SentDate": "2027-01-01T17:30:03",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107356?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107392,
+      "Title": "[지마켓] 설성목장 사골스틱 / 10개입*5개 / 16,480원",
+      "ViewCount": 439,
+      "LikeCount": 10,
+      "WroteDate": "2027-01-01T17:46:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4569279047",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4569279047",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T18:50:04",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107392?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
