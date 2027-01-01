@@ -98,6 +98,12 @@
     opacity: 1;
 }
 
+/* 상품 사진 대신 보여주는 쇼핑몰 로고 */
+.hotdeal-image.store-logo {
+    object-fit: contain;
+    padding: 50px;
+}
+
 .hotdeal-image-placeholder {
     position: absolute;
     color: var(--text-muted);

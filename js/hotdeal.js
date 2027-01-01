@@ -22,88 +22,62 @@ document.addEventListener('DOMContentLoaded', () => {
         return `${yyyy}년 ${mm}월 ${dd}일 핫딜`;
     }
 
-    const ogImageCache = {};
-
-    async function loadOgImage(url, imgElement, placeholderElement) {
-        if (!url || url === '#') {
-            placeholderElement.innerHTML = `<span class="material-icons-round">shopping_bag</span><span>이미지 없음</span>`;
+    // 상품 사진을 보여준다. 쿠팡처럼 사진을 가져올 수 없는 곳은 쇼핑몰 로고로 대신한다.
+    async function loadDealImage(item, imgElement, placeholderElement) {
+        const pageUrl = (item.GetUrl || '').split(/\s+/).find(u => /^https?:\/\//i.test(u));
+        if (!pageUrl) {
+            showStoreLogo(hostOf(extractBestUrl(item)), imgElement, placeholderElement);
             return;
         }
 
-        if (ogImageCache[url]) {
-            if (ogImageCache[url] !== 'none') {
-                imgElement.src = ogImageCache[url];
-                imgElement.onload = () => imgElement.classList.add('loaded');
-                placeholderElement.style.display = 'none';
-            } else {
-                setFallbackFavicon(url, imgElement, placeholderElement);
-            }
-            return;
-        }
-
-        // 빠른 타임아웃 설정을 위한 AbortController (2.5초)
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 2500);
-
+        let result = {};
         try {
-            // 안정적이고 빠른 CORS 프록시 사용 (codetabs api)
-            const proxyUrl = `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(url)}`;
-            const response = await fetch(proxyUrl, { signal: controller.signal });
-            const htmlText = await response.text();
-            clearTimeout(timeoutId);
-
-            let ogImage = null;
-
-            // 정규식으로 og:image 메타 태그의 URL을 초고속 추출
-            const match1 = htmlText.match(/<meta[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["']/i);
-            const match2 = htmlText.match(/<meta[^>]*content=["']([^"']+)["'][^>]*property=["']og:image["']/i);
-
-            if (match1 && match1[1]) {
-                ogImage = match1[1];
-            } else if (match2 && match2[1]) {
-                ogImage = match2[1];
-            }
-
-            if (ogImage) {
-                let imageUrl = ogImage;
-                if (imageUrl.startsWith('/')) {
-                    try {
-                        const urlObj = new URL(url);
-                        imageUrl = `${urlObj.origin}${imageUrl}`;
-                    } catch (e) { }
-                }
-
-                ogImageCache[url] = imageUrl;
-                imgElement.src = imageUrl;
-                imgElement.onload = () => imgElement.classList.add('loaded');
-                placeholderElement.style.display = 'none';
-                return;
-            }
-
-            // og:image를 못 찾은 경우
-            ogImageCache[url] = 'none';
-            setFallbackFavicon(url, imgElement, placeholderElement);
+            const response = await fetch(`/api/deal-image?date=${formatDateToString(currentDate)}&no=${item.No}`);
+            if (response.ok) result = await response.json();
         } catch (e) {
-            clearTimeout(timeoutId);
-            ogImageCache[url] = 'none';
-            setFallbackFavicon(url, imgElement, placeholderElement);
+            // 서버 API 를 쓸 수 없으면 로고로 대신한다
+        }
+
+        const showLogo = () => showStoreLogo(result.host || hostOf(pageUrl), imgElement, placeholderElement);
+        if (result.image) {
+            showImage(result.image, imgElement, placeholderElement, showLogo);
+        } else {
+            showLogo();
         }
     }
 
-    // 대체 이미지로 쇼핑몰 로고(Favicon) 사용 함수
-    function setFallbackFavicon(url, imgElement, placeholderElement) {
+    function hostOf(url) {
         try {
-            const domain = new URL(url).hostname;
-            // 구글 Favicon API를 사용해 고해상도 로고 이미지 확보 (네트워크 지연 없음)
-            const faviconUrl = `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
-            imgElement.src = faviconUrl;
-            imgElement.style.objectFit = 'contain';
-            imgElement.style.padding = '20px'; // 아이콘이 너무 차지 않게 패딩 추가
-            imgElement.onload = () => imgElement.classList.add('loaded');
-            placeholderElement.style.display = 'none';
+            return new URL(url).hostname;
         } catch (e) {
-            placeholderElement.innerHTML = `<span class="material-icons-round">shopping_bag</span><span>이미지 없음</span>`;
+            return '';
         }
+    }
+
+    function showImage(src, imgElement, placeholderElement, onFail) {
+        imgElement.onload = () => {
+            imgElement.classList.add('loaded');
+            placeholderElement.style.display = 'none';
+        };
+        imgElement.onerror = onFail;
+        imgElement.src = src;
+    }
+
+    function showStoreLogo(host, imgElement, placeholderElement) {
+        const showNone = () => {
+            placeholderElement.innerHTML = `<span class="material-icons-round">shopping_bag</span><span>이미지 없음</span>`;
+        };
+        if (!host) {
+            showNone();
+            return;
+        }
+        // 네이버 쇼핑 앱 주소에는 로고가 따로 없어 네이버 로고를 쓴다
+        const logoHost = /(^|\.)naver\.com$/.test(host) ? 'www.naver.com' : host;
+        imgElement.classList.add('store-logo');
+        showImage(`https://www.google.com/s2/favicons?domain=${logoHost}&sz=128`, imgElement, placeholderElement, showNone);
+        const showLoaded = imgElement.onload;
+        // 로고가 없는 곳은 16px 지구본 그림이 온다
+        imgElement.onload = () => (imgElement.naturalWidth <= 16 ? showNone() : showLoaded());
     }
 
     // Attempt to load the most recent file starting from givenDate
@@ -232,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <span class="material-icons-round">image</span>
                         <span>이미지 불러오는 중...</span>
                     </div>
-                    <img id="${imageId}" class="hotdeal-image" src="" alt="미리보기" />
+                    <img id="${imageId}" class="hotdeal-image" alt="" referrerpolicy="no-referrer" />
                 </div>
                 <div class="hotdeal-card-content">
                     <div class="hotdeal-category">
@@ -271,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const imgEl = document.getElementById(imageId);
                 const phEl = document.getElementById(placeholderId);
                 if (imgEl && phEl) {
-                    loadOgImage(bestUrl, imgEl, phEl);
+                    loadDealImage(item, imgEl, phEl);
                 }
             }, 50 + (index * 15));
         });
