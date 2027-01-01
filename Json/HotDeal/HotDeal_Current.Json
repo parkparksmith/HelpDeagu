@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 10:10:04",
+  "created_date": "2027-01-01 11:00:03",
   "list": [
-    {
-      "No": 15104756,
-      "Title": "[알라딘] 적립금 모으실 분! 12월 2차 퀴즈 적립금 등등 받아두세요. 최대 4,700원 + a",
-      "ViewCount": 1469,
-      "LikeCount": 82,
-      "WroteDate": "2026-12-31T08:43:00",
-      "GetUrl": "https://aladin.kr/ei/gFrVa\r\nhttps://aladin.kr/ei/mFrXM\r\nhttps://aladin.kr/ei/ZFrta\r\nhttps://aladin.kr/ei/CFrtx\r\nhttps://aladin.kr/ei/dFrta",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T09:40:52",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104756?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104737,
       "Title": "[이마트] 잘풀리는집 리얼실키 미용티슈 / 220매 12입 / 9,500원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T10:10:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106729?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106835,
+      "Title": "[기타] 뚜주런 10시부터 선착 40퍼 쿠폰",
+      "ViewCount": 827,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-01T10:33:00",
+      "GetUrl": "https://app.tlj.co.kr/applink/appLinkMain.do?taskDetailPage=FO_EV%2FFO_EV010100G.html&taskDetailJsonParams=%7B%22eventId%22%3A%22EVT20261229000001%22%7D",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T11:00:03",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106835?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
