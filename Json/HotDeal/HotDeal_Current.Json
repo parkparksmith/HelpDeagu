@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 20:40:04",
+  "created_date": "2027-01-01 21:20:05",
   "list": [
-    {
-      "No": 15104867,
-      "Title": "[쿠팡] 오뚜기 마요네즈 / 500ml 2개 / 7,280원",
-      "ViewCount": 512,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-31T09:38:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUYXTq4imy",
-      "SentDate": "2026-12-31T10:30:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104867?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104977,
       "Title": "[기타] 지오다노 공홈 주니어 롱패딩 미들패딩 덕다운 / 73950원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9708448279&itemId=29046075512&vendorItemId=96000323649&traceid=V0-153-28645e395a4cde98&requestid=20270101200012090201918294&token=31850C%7CMIXED&pt=0&slot=6",
       "SentDate": "2027-01-01T20:40:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107528?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107603,
+      "Title": "[기타] 트레이더스 오프) 슈퍼라이트 드라잉 스테이션(멀티건조대) / 19940원",
+      "ViewCount": 702,
+      "LikeCount": 8,
+      "WroteDate": "2027-01-01T20:57:00",
+      "GetUrl": "https://emart.kr/1cRXI\r\nhttps://m.ssg.com/item/itemView.ssg?itemId=1000765466154",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T21:20:04",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107603?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
