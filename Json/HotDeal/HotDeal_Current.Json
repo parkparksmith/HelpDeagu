@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:42:57",
+  "created_date": "2027-01-01 09:43:01",
   "list": [
-    {
-      "No": 15104409,
-      "Title": "[기타] 멜론) 타겟 / 3개월만 / 110원씩",
-      "ViewCount": 506,
-      "LikeCount": 13,
-      "WroteDate": "2026-12-30T22:58:00",
-      "GetUrl": "https://m2.melon.com/onboarding/intro.htm",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-30T23:16:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104409?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104524,
       "Title": "[쿠팡] 다향 1등급 훈제 오리 슬라이스 / 600g, 2개 / 11780원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9682272318&itemId=28958360797&vendorItemId=95888635740&traceid=V0-153-9fad9ecf77907658&clickBeacon=49413340-057c-11f2-8d66-8ef0b93f6963%7E3&requestid=20270101094256343001535540&token=31850C%7CMIXED&pt=1&slot=3",
       "SentDate": "2027-01-01T09:42:55",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106552?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15106548,
+      "Title": "[네이버] xsquare] 카카오프렌즈 KF실리콘 터치 무드등 데일리 라이언 + 스탠드톡 / 7,400원",
+      "ViewCount": 2014,
+      "LikeCount": 33,
+      "WroteDate": "2027-01-01T00:43:00",
+      "GetUrl": "https://naver.me/GjyNbejl\r\nhttps://naver.me/FVFrspug",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T09:43:01",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106548?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
