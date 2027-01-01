@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 18:50:04",
+  "created_date": "2027-01-01 19:00:03",
   "list": [
-    {
-      "No": 15104905,
-      "Title": "[톡딜] 어묵탕 / 3900원 / 10시오픈",
-      "ViewCount": 1306,
-      "LikeCount": 7,
-      "WroteDate": "2026-12-31T09:54:00",
-      "GetUrl": "https://naver.me/5yhTuAiI",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T10:00:03",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104905?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104893,
       "Title": "[톡딜] 푸짐한 만능어묵 1kg (어묵 + 어묵스프) / 3900원 / 무배 (10시 오픈)",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T18:50:04",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107392?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107458,
+      "Title": "[쿠팡] 닛신 돈베이 토쿠모리 오모리 텐푸라 소바 / 142g / 12개 / 19,010원",
+      "ViewCount": 935,
+      "LikeCount": 1,
+      "WroteDate": "2027-01-01T18:48:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9447768983&itemId=28104050077&vendorItemId=92141257659&traceid=V0-153-cab5eb524ad6fd46&requestid=20270101185014606314970682&token=31850C%7CMIXED&pt=0&slot=6",
+      "SentDate": "2027-01-01T19:00:02",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107458?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
