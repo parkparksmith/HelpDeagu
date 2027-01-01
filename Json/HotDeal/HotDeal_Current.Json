@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 09:40:45",
+  "created_date": "2027-01-01 09:40:57",
   "list": [
-    {
-      "No": 15103769,
-      "Title": "[쿠팡] 듀이트리 클렌징 밀크 본품 200ml + 리필 200ml / 9,680원",
-      "ViewCount": 972,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-30T17:09:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jTQo2bLzG0",
-      "SentDate": "2026-12-30T17:26:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15103769?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15103449,
       "Title": "[기타] 남양딸기에몽 / 190ml / 24팩 / 9990원 / 무료배송",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T09:40:44",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106728?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106717,
+      "Title": "[네이버] 주말배송 쿠폰 받으세요 (9시 오픈)",
+      "ViewCount": 1863,
+      "LikeCount": 20,
+      "WroteDate": "2027-01-01T08:55:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T09:40:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106717?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
