@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 10:00:09",
+  "created_date": "2027-01-01 10:00:12",
   "list": [
-    {
-      "No": 15104790,
-      "Title": "[네이버] 이마트몰 의성진쌀 10키로 상등급 / 19,980원 / 4만이상무배",
-      "ViewCount": 1680,
-      "LikeCount": 19,
-      "WroteDate": "2026-12-31T09:02:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xm0ASGRd\r\nhttps://shopping.naver.com/bridge/s/xm0ASGRd\r\nhttps://app.shopping.naver.com/bridge/s/FpwEbwfp\r\nhttps://shopping.naver.com/bridge/s/FpwEbwfp",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T09:40:28",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104790?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104782,
       "Title": "[기타] 포멀비 키즈 3in1 복숭아향+사과향 / 1,000ml (2개이상) / 10,950원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T10:00:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106756?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106784,
+      "Title": "[기타] 메가MGC커피 (ICE)아메리카노 / 900원 / 무배 (10시 오픈)",
+      "ViewCount": 1209,
+      "LikeCount": 32,
+      "WroteDate": "2027-01-01T09:50:00",
+      "GetUrl": "https://kko.to/kDUxsP0fBB",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T10:00:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106784?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
