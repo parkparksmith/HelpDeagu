@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 10:00:07",
+  "created_date": "2027-01-01 10:00:09",
   "list": [
-    {
-      "No": 15104806,
-      "Title": "[네이버] 상생페스타 / 50% 쿠폰 받으세요 (10시 오픈)",
-      "ViewCount": 985,
-      "LikeCount": 37,
-      "WroteDate": "2026-12-31T09:10:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/GEdoNeDi\r\nhttps://shopping.naver.com/bridge/s/GEdoNeDi",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T09:40:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104806?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104790,
       "Title": "[네이버] 이마트몰 의성진쌀 10키로 상등급 / 19,980원 / 4만이상무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-01T10:00:06",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106762?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15106756,
+      "Title": "[트레이더스] 글락스락 글라스락 수박 야채 보관용기 2종 세트 / 8340원",
+      "ViewCount": 742,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-01T09:29:00",
+      "GetUrl": "https://emart.kr/1gFFK",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-01T10:00:06",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106756?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
