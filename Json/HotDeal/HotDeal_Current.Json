@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:19:48",
+  "created_date": "2027-01-02 11:19:52",
   "list": [
-    {
-      "No": 15105047,
-      "Title": "[기타] 떠리몰 마루와유지 크림브륄레/플로랑탱맛 / 130g / 5970원 / 3개 이상 구매가능 27.01.17.",
-      "ViewCount": 724,
-      "LikeCount": 4,
-      "WroteDate": "2026-12-31T10:55:00",
-      "GetUrl": "https://thirtymall.com/detail?id=137728479",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=thirtymall&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fthirtymall.com%2Fdetail%3Fid%3D137728479",
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T11:59:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105047?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15105184,
       "Title": "[기타] 알부자집 무항생제 계란 중란 / 60구 [30구 x 2판] / 8,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T11:19:48",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108072?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108055,
+      "Title": "[쿠팡] 크린랩 플러스 크린장갑, 500개입, 1개 / 10,250원",
+      "ViewCount": 793,
+      "LikeCount": 7,
+      "WroteDate": "2027-01-02T08:51:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7871935374&itemId=24140639585&vendorItemId=88560434978&traceid=V0-153-0750aa43d1c37d6b&requestid=20270102111954371140756294&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-02T11:19:52",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108055?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
