@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:19:33",
+  "created_date": "2027-01-02 11:19:37",
   "list": [
-    {
-      "No": 15104880,
-      "Title": "쿠팡)조문용 장례식 자동 넥타이 1410원",
-      "ViewCount": 516,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-31T09:45:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jUZqxslxvM",
-      "SentDate": "2026-12-31T11:50:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104880?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15104994,
       "Title": "[쿠팡] 로또 남성용 논쿠션 스니커즈 양말 / 10켤레, 250~280mm, 화이트, 10개 / 4990원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9858592653&itemId=29527719967&vendorItemId=91051908767&traceid=V0-153-fec9220cac035ef4&requestid=20270102111934659092094823&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2027-01-02T11:19:32",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108146?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108122,
+      "Title": "[톡딜] 공차 블랙 밀크티+펄 L / 3100원",
+      "ViewCount": 2399,
+      "LikeCount": 55,
+      "WroteDate": "2027-01-02T09:50:00",
+      "GetUrl": "https://kko.to/lL8LcjAfRH",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T11:19:37",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108122?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
