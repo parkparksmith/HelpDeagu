@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:21:14",
+  "created_date": "2027-01-02 11:21:18",
   "list": [
-    {
-      "No": 15105646,
-      "Title": "[쿠팡] 토니모리 딜라이트 토니 틴트 01체리핑크 / 1690원 / 15000원이상 무배",
-      "ViewCount": 864,
-      "LikeCount": 2,
-      "WroteDate": "2026-12-31T15:24:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jVnE1BCzbU",
-      "SentDate": "2026-12-31T16:59:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105646?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15105636,
       "Title": "[쿠팡] 니베아 리치 케어 & 컬러 립 시어 레드 / 2g / 씨어레드 2개 / 8420원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jYpFNvbLdk",
       "SentDate": "2027-01-02T11:21:14",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107970?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
+    },
+    {
+      "No": 15107966,
+      "Title": "[지마켓] 각질케어 실리콘 샤워장갑 라지1+미니1 핑크 / 1+1 / 7730원",
+      "ViewCount": 1580,
+      "LikeCount": 29,
+      "WroteDate": "2027-01-02T04:25:00",
+      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4015065109",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4015065109",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T11:21:18",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107966?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
