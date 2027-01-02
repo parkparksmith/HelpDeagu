@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 16:08:53",
+  "created_date": "2027-01-02 18:08:54",
   "list": [
-    {
-      "No": 15106511,
-      "Title": "[가시제거연구소] 고등어밥상 핑크라벨 / 500g 1팩 / 12,900원",
-      "ViewCount": 273,
-      "LikeCount": 2,
-      "WroteDate": "2027-01-01T00:07:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FuNHxmU0\r\nhttps://shopping.naver.com/bridge/s/FuNHxmU0",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T00:10:04",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106511?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106493,
       "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jYJwjSghVs",
       "SentDate": "2027-01-02T16:08:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108580?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108726,
+      "Title": "[쿠팡] 사계절 양념 듬뿍 쌈장 / 300g / 2개 / 1980원",
+      "ViewCount": 833,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-02T17:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYRofFpKV2",
+      "SentDate": "2027-01-02T18:08:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108726?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
