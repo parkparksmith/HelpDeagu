@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:28:54",
+  "created_date": "2027-01-02 11:38:55",
   "list": [
-    {
-      "No": 15105787,
-      "Title": "[기타] 이지드롭 변기크리너 핸들1+리필 / 36입 / 4,940원",
-      "ViewCount": 653,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-31T16:33:00",
-      "GetUrl": "https://emart.kr/19ZPy",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T19:59:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105787?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106080,
       "Title": "[쿠팡] 동원 JUST 노슈가 스위트콘 / 340g / 4개 / 4,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T11:28:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108148?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108216,
+      "Title": "[쿠팡] 미원맛소금250g*3개 / 3,930원",
+      "ViewCount": 851,
+      "LikeCount": 3,
+      "WroteDate": "2027-01-02T10:59:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYpNSNEgxw",
+      "SentDate": "2027-01-02T11:38:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108216?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
