@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 14:48:54",
+  "created_date": "2027-01-02 14:58:54",
   "list": [
-    {
-      "No": 15106366,
-      "Title": "[쿠팡] 바릴라 나폴레타나 스파게티소스 / 400g / 2개 / 6,980원",
-      "ViewCount": 967,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-31T22:31:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jVSnCOGYLc",
-      "SentDate": "2026-12-31T22:49:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106366?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106422,
       "Title": "[쿠팡] 보르니에르 홀그레인 머스타드 / 210g / 2개 / 5,880원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T14:48:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108475?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108514,
+      "Title": "[기타] 파지숏바디 / 500그람 / 15000원",
+      "ViewCount": 994,
+      "LikeCount": 3,
+      "WroteDate": "2027-01-02T14:38:00",
+      "GetUrl": "https://naver.me/GT6FF1ey",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T14:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108514?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
