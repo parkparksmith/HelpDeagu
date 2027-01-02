@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:20:07",
+  "created_date": "2027-01-02 11:20:11",
   "list": [
-    {
-      "No": 15105207,
-      "Title": "[기타] 딸기 1팩 방토1kg / 6990원, 5590원",
-      "ViewCount": 853,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-31T11:55:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/FyA4Dz7L\r\nhttps://shopping.naver.com/bridge/s/FyA4Dz7L",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T12:20:00",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105207?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15105245,
       "Title": "[쿠팡] 바리스타룰스 에스프레소/로어슈거 라떼 / 250ml / 3개 / 3,820원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8144410150&itemId=23272190716&vendorItemId=91577623350&traceid=V0-153-f20b10a9650a6af1&requestid=20270102112008820056860056&token=31850C%7CGM&pt=0&slot=3",
       "SentDate": "2027-01-02T11:20:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108038?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15108037,
+      "Title": "[쿠팡] 듀라셀 알카라인 딜리버리팩 AAA 건전지, 12개입, 1개 / 8,310원",
+      "ViewCount": 534,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-02T08:34:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224&traceid=V0-153-a288cfa2bb3e4d06&requestid=20270102112013220002528164&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-02T11:20:11",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108037?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
