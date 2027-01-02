@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 18:48:59",
+  "created_date": "2027-01-02 19:38:54",
   "list": [
-    {
-      "No": 15106540,
-      "Title": "[지마켓] 애슐리 핫도그 / 30개 / 19490원",
-      "ViewCount": 901,
-      "LikeCount": 24,
-      "WroteDate": "2027-01-01T00:28:00",
-      "GetUrl": "https://item.gmarket.co.kr/Item?goodscode=4443140981",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=gmarket&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4443140981",
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T09:40:13",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106540?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15106533,
       "Title": "[지마켓] 두메산골 냉장 닭다리살 / 2kg / 17700원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jYVFDnqN3I",
       "SentDate": "2027-01-02T18:48:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108813?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108855,
+      "Title": "[쿠팡] 멀티 카드 케이스 / 5550원",
+      "ViewCount": 758,
+      "LikeCount": 4,
+      "WroteDate": "2027-01-02T19:23:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYYxEUqubs",
+      "SentDate": "2027-01-02T19:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108855?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
