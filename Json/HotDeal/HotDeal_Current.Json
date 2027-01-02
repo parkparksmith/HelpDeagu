@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:21:50",
+  "created_date": "2027-01-02 11:28:54",
   "list": [
-    {
-      "No": 15106001,
-      "Title": "[쿠팡] 서울우유치즈 뽀로로 칼슘왕 치즈 / 10개입 2개 / 4,580원",
-      "ViewCount": 759,
-      "LikeCount": 5,
-      "WroteDate": "2026-12-31T18:52:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jVDmLdThIa",
-      "SentDate": "2026-12-31T19:10:01",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106001?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15105787,
       "Title": "[기타] 이지드롭 변기크리너 핸들1+리필 / 36입 / 4,940원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T11:21:50",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107869?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
+    },
+    {
+      "No": 15108148,
+      "Title": "[11번가] 10분러시 새우표 완도 도시락김 4g x 72봉 / 14,760원",
+      "ViewCount": 655,
+      "LikeCount": 5,
+      "WroteDate": "2027-01-02T10:04:00",
+      "GetUrl": "http://www.11st.co.kr/products/3612705215/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3612705215%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T11:28:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108148?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
