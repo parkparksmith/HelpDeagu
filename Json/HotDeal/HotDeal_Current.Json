@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 14:58:54",
+  "created_date": "2027-01-02 16:08:53",
   "list": [
-    {
-      "No": 15106422,
-      "Title": "[쿠팡] 보르니에르 홀그레인 머스타드 / 210g / 2개 / 5,880원",
-      "ViewCount": 1003,
-      "LikeCount": 14,
-      "WroteDate": "2026-12-31T23:08:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jVUwuRisz6",
-      "SentDate": "2026-12-31T23:19:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106422?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106511,
       "Title": "[가시제거연구소] 고등어밥상 핑크라벨 / 500g 1팩 / 12,900원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T14:58:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108514?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108580,
+      "Title": "쿠팡)풀무원 평양왕만두 (냉동), 490g, 4개12.810원",
+      "ViewCount": 680,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-02T15:37:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYJwjSghVs",
+      "SentDate": "2027-01-02T16:08:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108580?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
