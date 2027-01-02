@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 19:38:57",
+  "created_date": "2027-01-02 19:48:56",
   "list": [
-    {
-      "No": 15106532,
-      "Title": "[지마켓] 하남쭈꾸미쭈꾸미볶음 / 500g 5팩 / 42,320원",
-      "ViewCount": 2502,
-      "LikeCount": 25,
-      "WroteDate": "2027-01-01T00:20:00",
-      "GetUrl": "https://mobile.auction.co.kr/ego.aspx?t=vp&p=F264418341\r\nhttps://mobile.auction.co.kr/ego.aspx?t=vp&#38;p=F264418341",
-      "ProfitLink": "https://click.linkprice.com/click.php?m=auction&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fmobile.auction.co.kr%2Fego.aspx%3Ft%3Dvp%26p%3DF264418341",
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T09:40:13",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106532?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15106735,
       "Title": "[트레이더스] 네이처하이크 디스펜서 20L / 7440원!!!",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T19:38:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108790?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108860,
+      "Title": "[쿠팡] 드로즈 3종 세트 / 5900원",
+      "ViewCount": 793,
+      "LikeCount": 3,
+      "WroteDate": "2027-01-02T19:26:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYYxDHKlKm",
+      "SentDate": "2027-01-02T19:48:56",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108860?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
