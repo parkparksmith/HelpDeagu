@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 18:38:53",
+  "created_date": "2027-01-02 18:48:59",
   "list": [
-    {
-      "No": 15106541,
-      "Title": "[기타] 파리바게뜨 7만원권 / 56000원",
-      "ViewCount": 1813,
-      "LikeCount": 36,
-      "WroteDate": "2027-01-01T00:28:00",
-      "GetUrl": "https://kko.to/Do1vlxXfkb",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T09:40:13",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106541?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
-    },
     {
       "No": 15106540,
       "Title": "[지마켓] 애슐리 핫도그 / 30개 / 19490원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T18:38:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108785?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108813,
+      "Title": "[쿠팡] 오뚜기 3일 숙성카레 쇠고기 순한맛 / 200g 2개 / 3,380원",
+      "ViewCount": 706,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-02T18:39:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYVFDnqN3I",
+      "SentDate": "2027-01-02T18:48:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108813?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
