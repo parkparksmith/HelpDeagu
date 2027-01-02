@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 20:08:59",
+  "created_date": "2027-01-02 20:38:54",
   "list": [
-    {
-      "No": 15106717,
-      "Title": "[네이버] 주말배송 쿠폰 받으세요 (9시 오픈)",
-      "ViewCount": 1863,
-      "LikeCount": 20,
-      "WroteDate": "2027-01-01T08:55:00",
-      "GetUrl": "https://app.shopping.naver.com/bridge/s/xHEdd6cY\r\nhttps://shopping.naver.com/bridge/s/xHEdd6cY",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T09:40:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106717?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106700,
       "Title": "[토스] 새해 윳 던지기 코카콜라",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T20:08:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108903?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108938,
+      "Title": "[기타] 8seconds에잇세컨즈 리본 쿠션키링 실버 / 4400원",
+      "ViewCount": 979,
+      "LikeCount": 2,
+      "WroteDate": "2027-01-02T20:21:00",
+      "GetUrl": "https://app.shopping.naver.com/bridge/s/xpjt8UBv\r\nhttps://shopping.naver.com/bridge/s/xpjt8UBv",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T20:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108938?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
