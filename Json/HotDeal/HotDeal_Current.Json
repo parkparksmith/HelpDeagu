@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 19:48:56",
+  "created_date": "2027-01-02 19:58:53",
   "list": [
-    {
-      "No": 15106735,
-      "Title": "[트레이더스] 네이처하이크 디스펜서 20L / 7440원!!!",
-      "ViewCount": 1363,
-      "LikeCount": 10,
-      "WroteDate": "2027-01-01T09:08:00",
-      "GetUrl": "https://emart.kr/1iaqY\r\nhttps://emart.kr/1kcr8",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T09:40:35",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106735?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106728,
       "Title": "[11번가] 10시 10분러시/메가MGC커피 (HOT)아메리카노 / 1,270원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jYYxDHKlKm",
       "SentDate": "2027-01-02T19:48:56",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108860?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108887,
+      "Title": "[쿠팡] 돌 스위티오 바나나 / 1kg 내외 / 4개 / 6,720원",
+      "ViewCount": 1120,
+      "LikeCount": 7,
+      "WroteDate": "2027-01-02T19:47:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/a/jYZYrFXBQG",
+      "SentDate": "2027-01-02T19:58:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108887?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
