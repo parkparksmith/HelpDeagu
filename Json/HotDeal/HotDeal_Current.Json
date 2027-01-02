@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 13:48:58",
+  "created_date": "2027-01-02 14:08:53",
   "list": [
-    {
-      "No": 15106273,
-      "Title": "[쿠팡] 벨르아망 에스더버니 빅페이스 차량용 방향제 본품 라벤더, 블랙체리 / 1개 / 9.910원 / 가격오름",
-      "ViewCount": 816,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-31T21:43:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=8785940728&itemId=22700013682&vendorItemId=89735645004&traceid=V0-153-d43a9b956c2d8c6d&requestid=20261231215005351325573889&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-31T22:09:58",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106273?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104648,
       "Title": "[쿠팡] 백설 와플믹스 / 500g 2개 / 4,980원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T13:48:58",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108449?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107989,
+      "Title": "[쿠팡] 티젠 콤부차 블루베리 / 30개 / 6900원",
+      "ViewCount": 1094,
+      "LikeCount": 13,
+      "WroteDate": "2027-01-02T07:11:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9782722277&itemId=29287863198&vendorItemId=96204229456&traceid=V0-153-2f134a6e7647c29f&requestid=20270102112305735044465952&token=31850C%7CMIXED&pt=0&slot=6",
+      "SentDate": "2027-01-02T14:08:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107989?boardtype=L&menuid=2&referrerAllArticles=false&page=3"
     }
   ]
 }
