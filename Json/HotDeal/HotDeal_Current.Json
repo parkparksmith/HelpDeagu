@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-01 23:40:09",
+  "created_date": "2027-01-02 11:19:08",
   "list": [
-    {
-      "No": 15104942,
-      "Title": "[쿠팡] 오뚜기 스위트콘 / 340g 3개 / 3,870원",
-      "ViewCount": 532,
-      "LikeCount": 8,
-      "WroteDate": "2026-12-31T10:12:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jU1uNS2kLY",
-      "SentDate": "2026-12-31T10:59:59",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15104942?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15104840,
       "Title": "[쿠팡] 테이크얼라이브 망고 멸균 / 200ml 24개 / 8,560원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jXBzzdxOjA",
       "SentDate": "2027-01-01T23:40:07",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107838?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15107849,
+      "Title": "[메가마트] 호주산 냉장 소 찜갈비 / 4키로 / 76,600원 / 행사카드할인",
+      "ViewCount": 1002,
+      "LikeCount": 26,
+      "WroteDate": "2027-01-01T23:54:00",
+      "GetUrl": "https://www.megamart.com/product/09005266",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T11:19:07",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15107849?boardtype=L&menuid=2&referrerAllArticles=false&page=4"
     }
   ]
 }
