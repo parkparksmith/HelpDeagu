@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 13:18:55",
+  "created_date": "2027-01-02 13:28:53",
   "list": [
-    {
-      "No": 15106145,
-      "Title": "[쿠팡] 풀무원 특등급 국산콩 네컵연두부 / 360g / 2개 / 2,780원",
-      "ViewCount": 593,
-      "LikeCount": 6,
-      "WroteDate": "2026-12-31T20:34:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7006313988&itemId=19225632398&vendorItemId=86342273742&traceid=V0-153-ee07ee37c02d3f33&requestid=20261231204010608015278232&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-31T21:39:56",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106145?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106003,
       "Title": "[쿠팡] 에스앤비골든 카레 매운맛 / 220g 2개 / 4,980원 / 와우무배",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T13:18:54",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108113?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
+    },
+    {
+      "No": 15108408,
+      "Title": "[쿠팡] 폰타나 이탈리아 스파게티 / 1kg 2개 / 5,980원",
+      "ViewCount": 762,
+      "LikeCount": 5,
+      "WroteDate": "2027-01-02T12:59:00",
+      "GetUrl": null,
+      "ProfitLink": null,
+      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=9218881013&itemId=27247808205&vendorItemId=94214723171&traceid=V0-153-9620077ce558342a&requestid=20270102130903960238188752&token=31850C%7CGM&pt=0&slot=1",
+      "SentDate": "2027-01-02T13:28:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108408?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
