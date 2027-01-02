@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 11:19:52",
+  "created_date": "2027-01-02 11:19:57",
   "list": [
-    {
-      "No": 15105184,
-      "Title": "[기타] 알부자집 무항생제 계란 중란 / 60구 [30구 x 2판] / 8,900원",
-      "ViewCount": 579,
-      "LikeCount": 9,
-      "WroteDate": "2026-12-31T11:46:00",
-      "GetUrl": "https://egghome.kr/skin-skin8/product/%EC%A4%91%EB%9E%80-%EA%B8%88%ED%8F%AC%EC%A0%88-%ED%95%A0%EC%9D%B8%ED%96%89%EC%82%AC-%EB%AC%B4%ED%95%AD%EC%83%9D%EC%A0%9C-%EA%B3%84%EB%9E%80-%EC%A4%91%EB%9E%80-60%EA%B5%AC-30%EA%B5%AC-x-2%ED%8C%90-%EC%82%B0%EB%9E%80-%ED%9B%84-%EB%A9%B0%EC%B9%A0%EC%A7%80%EB%82%A8/120/category/1/display/2/?icid=MAIN.product_listmain_1",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2026-12-31T12:00:05",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105184?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15105217,
       "Title": "[쿠팡] 청정원 직화짜장 분말 / 80g / 4개 / 4,400원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=7871935374&itemId=24140639585&vendorItemId=88560434978&traceid=V0-153-0750aa43d1c37d6b&requestid=20270102111954371140756294&token=31850C%7CGM&pt=0&slot=1",
       "SentDate": "2027-01-02T11:19:52",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108055?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108054,
+      "Title": "[11번가] 메가MGC커피 (HOT)카페라떼 / 2170원",
+      "ViewCount": 1426,
+      "LikeCount": 13,
+      "WroteDate": "2027-01-02T08:50:00",
+      "GetUrl": "http://www.11st.co.kr/products/9866422860/share",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9866422860%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T11:19:57",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108054?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
