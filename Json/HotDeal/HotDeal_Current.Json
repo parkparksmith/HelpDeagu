@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 12:28:53",
+  "created_date": "2027-01-02 13:18:55",
   "list": [
-    {
-      "No": 15105869,
-      "Title": "[쿠팡] 세이프 천연미네랄 주방세제 오리지널 리필 / 1L / 3개 / 11.930원",
-      "ViewCount": 791,
-      "LikeCount": 3,
-      "WroteDate": "2026-12-31T17:20:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=53667649&itemId=21401502415&vendorItemId=88458118323&traceid=V0-153-23c987a9c1c48860&requestid=20261231175004715116407575&token=31850C%7CGM&pt=0&slot=1",
-      "SentDate": "2026-12-31T21:29:57",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15105869?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106145,
       "Title": "[쿠팡] 풀무원 특등급 국산콩 네컵연두부 / 360g / 2개 / 2,780원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": null,
       "SentDate": "2027-01-02T12:28:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108231?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108113,
+      "Title": "[11번가] 슈팅배송타임딜 오리온 고래송이미니 20입, 1개 / 8,300원",
+      "ViewCount": 797,
+      "LikeCount": 3,
+      "WroteDate": "2027-01-02T09:43:00",
+      "GetUrl": "http://www.11st.co.kr/products/8509988086/share\r\nhttps://www.11st.co.kr",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=11st&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8509988086%2Fshare",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T13:18:54",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108113?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
     }
   ]
 }
