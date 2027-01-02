@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 18:08:54",
+  "created_date": "2027-01-02 18:38:53",
   "list": [
-    {
-      "No": 15106493,
-      "Title": "[토스] 배달의민족 랜덤 할인쿠폰",
-      "ViewCount": 1652,
-      "LikeCount": 34,
-      "WroteDate": "2027-01-01T00:01:00",
-      "GetUrl": "https://get.toss.im/_m/ZDY6KNS4\r\nhttps://toss.im/_m/ZDY6KNS4",
-      "ProfitLink": null,
-      "ShortenUrl": null,
-      "SentDate": "2027-01-01T00:10:09",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106493?boardtype=L&menuid=2&referrerAllArticles=false"
-    },
     {
       "No": 15106541,
       "Title": "[기타] 파리바게뜨 7만원권 / 56000원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/a/jYRofFpKV2",
       "SentDate": "2027-01-02T18:08:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108726?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15108785,
+      "Title": "[기타] 삼다수2L X 6병 / 1850원 / (웰컴적립금5000원)",
+      "ViewCount": 613,
+      "LikeCount": 6,
+      "WroteDate": "2027-01-02T18:14:00",
+      "GetUrl": "https://m.gsshop.com/prd/prd.gs?prdid=94884051&shareType=url_copy\r\nhttps://event.gsshop.com/event/welcome?utm_source=url&utm_medium=sns&utm_campaign=event_welcome2027_share_url\r\nhttps://gsshop.com/event/welcome?utm_source=url&utm_medium=sns&utm_campaign=event_welcome2027_share_url\r\nhttps://m.gsshop.com/prd/prd.gs?prdid=94884051&#38;shareType=url_copy\r\nhttps://event.gsshop.com/event/welcome?utm_source=url&#38;utm_medium=sns&#38;utm_campaign=event_welcome2027_share_url\r\nhttps://gsshop.com/event/welcome?utm_source=url&#38;utm_medium=sns&#38;utm_campaign=event_welcome2027_share_url",
+      "ProfitLink": "https://click.linkprice.com/click.php?m=gseshop&a=A100701889&l=9999&l_cd1=3&l_cd2=q&tu=https%3A%2F%2Fm.gsshop.com%2Fprd%2Fprd.gs%3Fprdid%3D94884051%26shareType%3Durl_copy",
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T18:38:53",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108785?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
