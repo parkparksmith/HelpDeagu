@@ -1,18 +1,6 @@
 {
-  "created_date": "2027-01-02 21:18:54",
+  "created_date": "2027-01-02 21:48:59",
   "list": [
-    {
-      "No": 15106661,
-      "Title": "[쿠팡] 그린핑거포레스트 마일드 너츠 바디워시, 500ml, 1개 / 4,450원",
-      "ViewCount": 1101,
-      "LikeCount": 4,
-      "WroteDate": "2027-01-01T07:19:00",
-      "GetUrl": null,
-      "ProfitLink": null,
-      "ShortenUrl": "https://link.coupang.com/a/jWDDm4Y4Pc",
-      "SentDate": "2027-01-01T09:41:24",
-      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15106661?boardtype=L&menuid=2&referrerAllArticles=false&page=2"
-    },
     {
       "No": 15106657,
       "Title": "[쿠팡] 풀무원 스팀쿡 마스터플러스 듀얼스팀 오븐 / 20L / 220,570원",
@@ -1200,6 +1188,18 @@
       "ShortenUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF2931125&pageKey=6996662756&itemId=17143623619&vendorItemId=84316438524&traceid=V0-153-1c82fd06b3e1a0fb&requestid=20270102194915018121856384&token=31850C%7CMIXED&pt=0&slot=7",
       "SentDate": "2027-01-02T21:18:53",
       "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15108884?boardtype=L&menuid=2&referrerAllArticles=false"
+    },
+    {
+      "No": 15109094,
+      "Title": "[기타] 알뜰요금제 / 125기가+5mbps, 통화무제한 / 22900원 / (평생)",
+      "ViewCount": 341,
+      "LikeCount": 17,
+      "WroteDate": "2027-01-02T21:44:00",
+      "GetUrl": "https://www.uplusmvno.com/plan/plan-list/detail?mvnopPpId=CP0000005790&mvnopPtnId=PC0000000017\r\nhttps://www.uplusmvno.com\r\nhttps://www.uplusmvno.com/plan/plan-list/detail?mvnopPpId=CP0000005790&#38;mvnopPtnId=PC0000000017",
+      "ProfitLink": null,
+      "ShortenUrl": null,
+      "SentDate": "2027-01-02T21:48:58",
+      "Path": "https://cafe.naver.com/f-e/cafes/29434212/articles/15109094?boardtype=L&menuid=2&referrerAllArticles=false"
     }
   ]
 }
